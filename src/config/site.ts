@@ -111,7 +111,7 @@ export const site = {
     /** Always "22+ Years". Never 21. */
     experience: '22+ Years',
     experienceYears: 22,
-    statesLicensed: 18,
+    statesLicensed: 17,
   },
 
   /** Where we are */

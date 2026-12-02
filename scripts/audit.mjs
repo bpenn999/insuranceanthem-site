@@ -421,7 +421,7 @@ for (const f of htmls) {
     if (!footer.includes('1-hour')) note(`FOOTER: no 1-hour call CTA on ${r}`);
 
     // Compliance block
-    if (!footer.includes('Licensed in 18 states')) note(`FOOTER: no licensing line on ${r}`);
+    if (!footer.includes('Licensed in 17 states')) note(`FOOTER: no licensing line on ${r}`);
     if (!/&copy; 2026|© 2026/.test(footer)) note(`FOOTER: no 2026 copyright on ${r}`);
   }
 
