@@ -111,7 +111,7 @@ export const site = {
     /** Always "22+ Years". Never 21. */
     experience: '22+ Years',
     experienceYears: 22,
-    statesLicensed: 16,
+    statesLicensed: 13,
   },
 
   /** Where we are */
@@ -182,7 +182,7 @@ export const site = {
   /** Trust bar — rendered on the home page and in the footer. */
   trust: [
     '22+ Years',
-    'Licensed in 18 States',
+    'Licensed in 13 States',
     'NPN 8206556',
   ],
 
