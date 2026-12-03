@@ -1,0 +1,210 @@
+---
+/**
+ * RateCheckFunnel — the Brock "rate check" funnel, copied step for step (2026-12-03).
+ * Brian: "keep the funnel exactly like insurewithbrock.com/rate-check — that converts, we know
+ * this at 4 to 1." Same intro screen, same 8 questions in the same words, same contact step and
+ * consent line; only the brand name changes. Bare single-column page, no handbook/FAQ/calendar.
+ *
+ * Lead → /api/lead → X. Source "Medigap Rate Check — <site> — HEALTH YES|Health clear" routes to
+ * the two X workflows (GOGURUX_MEDIGAP_WEBHOOK_URL / _UW_). Pixel/CAPI Lead on submit.
+ */
+interface Props {
+  brand: string;
+  siteKey: string;
+  phone: string;
+  phoneHref: string;
+  npn: string;
+  endpoint?: string;
+  /** Site's required TPMO / non-affiliation text, shown in the fine print. */
+  fine?: string;
+}
+const { brand, siteKey, phone, phoneHref, npn, endpoint = "/api/lead", fine = "" } = Astro.props;
+---
+<div class="rc" data-rc data-endpoint={endpoint} data-site={siteKey}>
+  <p class="rc__brand">{brand}</p>
+
+  <section data-step="intro">
+    <h1>Your Medigap plan could cost less. Let’s find out how much.</h1>
+    <p class="rc__lede">Medicare sets the benefits for every Medigap plan, so the same plan letter covers the same things at every insurance company. What companies charge for it can differ by a lot. A licensed agent in our office can compare it for you.</p>
+    <div class="rc__stats">
+      <div><strong>2 min</strong><span>to see your lower price</span></div>
+      <div><strong>$0</strong><span>no cost, no obligation</span></div>
+    </div>
+    <ul class="rc__checks">
+      <li>Your benefits stay the same. Keep any doctor who takes Medicare.</li>
+      <li>We shop the companies we represent in your state</li>
+      <li>One real person calls you. No call centers.</li>
+    </ul>
+    <button type="button" class="rc__btn" data-go>Find My Lower Price</button>
+  </section>
+
+  <section data-step="zip" hidden>
+    <h2>First, what’s your ZIP code?</h2>
+    <p class="rc__help">Prices are different from one area to the next.</p>
+    <input class="rc__in" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="5-digit ZIP" aria-label="5-digit ZIP" />
+    <p class="rc__err" data-err hidden>Please enter a 5-digit ZIP.</p>
+    <button type="button" class="rc__btn" data-next>Next</button>
+  </section>
+
+  <section data-step="plan" hidden>
+    <h2>What plan letter is on your Medigap card?</h2>
+    <p class="rc__help">Not sure? Pick the last option. We’ll figure it out together.</p>
+    <div class="rc__opts"><button type="button" data-val="Plan G">Plan G</button><button type="button" data-val="Plan N">Plan N</button><button type="button" data-val="Plan F">Plan F</button><button type="button" data-val="Other / Not sure">Other / Not sure</button></div>
+  </section>
+
+  <section data-step="pay" hidden>
+    <h2>What’s your monthly payment for that plan?</h2>
+    <p class="rc__help">Check your bank statement, or give us your best guess.</p>
+    <label class="rc__lbl">Monthly payment ($)<input class="rc__in" name="pay" inputmode="numeric" maxlength="4" aria-label="Monthly payment ($)" /></label>
+    <p class="rc__err" data-err hidden>Please enter your monthly payment.</p>
+    <button type="button" class="rc__btn" data-next>Next</button>
+  </section>
+
+  <section data-step="age" hidden>
+    <h2>Which age range are you in?</h2>
+    <div class="rc__opts"><button type="button" data-val="65–69">65–69</button><button type="button" data-val="70–74">70–74</button><button type="button" data-val="75–79">75–79</button><button type="button" data-val="80+">80+</button></div>
+  </section>
+
+  <section data-step="sex" hidden>
+    <h2>Insurance companies price by sex. Which applies to you?</h2>
+    <div class="rc__opts"><button type="button" data-val="Female">Female</button><button type="button" data-val="Male">Male</button></div>
+  </section>
+
+  <section data-step="tobacco" hidden>
+    <h2>Any cigarettes, cigars, vaping or chewing tobacco in the past year?</h2>
+    <div class="rc__opts"><button type="button" data-val="No">No</button><button type="button" data-val="Yes">Yes</button></div>
+  </section>
+
+  <section data-step="household" hidden>
+    <h2>Are you married or living with a partner?</h2>
+    <p class="rc__help">Couples can sometimes get a lower price.</p>
+    <div class="rc__opts"><button type="button" data-val="Yes">Yes</button><button type="button" data-val="No">No</button></div>
+  </section>
+
+  <section data-step="health" hidden>
+    <h2>Last question. Is anything on this list true for you right now, or in the past 24 months?</h2>
+    <ul class="rc__list"><li>Cancer (other than skin cancer)</li><li>Heart attack, heart failure or stroke</li><li>COPD or using oxygen</li><li>Diabetes treated with insulin</li><li>Kidney failure or dialysis</li></ul>
+    <p class="rc__help">Switching companies usually means answering health questions. This helps your agent know which companies to try.</p>
+    <div class="rc__opts rc__opts--1"><button type="button" data-val="None">Nothing on this list</button><button type="button" data-val="Yes">Yes, at least one</button></div>
+  </section>
+
+  <section data-step="contact" hidden>
+    <h2>Who should your agent ask for?</h2>
+    <p class="rc__help">Your agent will compare prices and call you with what they find. The call takes about 10 minutes.</p>
+    <form data-rc-form novalidate>
+      <label class="rc__lbl">First name<input class="rc__in" name="first" autocomplete="given-name" /></label>
+      <label class="rc__lbl">Last name<input class="rc__in" name="last" autocomplete="family-name" /></label>
+      <label class="rc__lbl">Best phone number<input class="rc__in" name="phone" type="tel" inputmode="tel" autocomplete="tel" /></label>
+      <label class="rc__lbl">Email (optional)<input class="rc__in" name="email" type="email" autocomplete="email" /></label>
+      <input type="text" name="hp" tabindex="-1" autocomplete="off" class="rc__hp" aria-hidden="true" />
+      <p class="rc__err" data-err hidden></p>
+      <button type="submit" class="rc__btn">Get My Lower Rate</button>
+      <p class="rc__consent">By clicking “Get My Lower Rate,” I agree that {brand} and its licensed agents may contact me at the number provided by phone call, text message (including by automated means) or email about Medicare Supplement insurance. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out.</p>
+    </form>
+  </section>
+
+  <section data-step="done" hidden>
+    <h2 data-rc-thanks>Thank you. We’re on it.</h2>
+    <p class="rc__help">Your agent is comparing prices now and will call you soon, usually within one business day. Questions before then? Call or text <a href={phoneHref}>{phone}</a>.</p>
+  </section>
+
+  <p class="rc__count" data-rc-count hidden></p>
+  <button type="button" class="rc__back" data-back hidden>← Back</button>
+
+  <p class="rc__fine">{brand} is an independent insurance agency (NPN {npn}), not connected with or endorsed by the U.S. government or the federal Medicare program. We do not offer every plan available in your area. Switching may require health underwriting; not everyone qualifies. Savings vary by person and are not guaranteed.{fine && <> {fine}</>}</p>
+</div>
+
+<script is:inline>
+(function () {
+  var root = document.querySelector('[data-rc]'); if (!root || root.__rc) return; root.__rc = 1;
+  var order = ['intro','zip','plan','pay','age','sex','tobacco','household','health','contact','done'];
+  var labels = { zip:'ZIP', plan:'Plan', pay:'Pays', age:'Age', sex:'Sex', tobacco:'Tobacco', household:'Married/partner', health:'Health conditions (5-item screen)' };
+  var a = {}, i = 0, steps = {};
+  root.querySelectorAll('[data-step]').forEach(function (s) { steps[s.dataset.step] = s; });
+  var count = root.querySelector('[data-rc-count]'), back = root.querySelector('[data-back]');
+  function summary() { return order.slice(1, 9).filter(function (k) { return a[k]; }).map(function (k) { var v = a[k]; if (k === 'pay' && /^\d+$/.test(v)) v = '$' + v + '/mo'; return labels[k] + ': ' + v; }).join(' | '); }
+  function show(n) {
+    i = n; var key = order[i];
+    order.forEach(function (k) { steps[k].hidden = k !== key; });
+    count.hidden = key === 'intro' || key === 'done';
+    count.textContent = key === 'contact' ? 'Last step: your details' : 'Question ' + i + ' of 8';
+    back.hidden = key === 'intro' || key === 'done';
+    var f = steps[key].querySelector('input:not(.rc__hp)'); if (f) setTimeout(function () { f.focus({ preventScroll: true }); }, 30);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function err(step, msg) { var e = steps[step].querySelector('[data-err]'); if (msg) e.textContent = msg; e.hidden = false; }
+  function next() { steps[order[i]].querySelectorAll('[data-err]').forEach(function (e) { e.hidden = true; }); show(i + 1); }
+  root.addEventListener('click', function (e) {
+    var t = e.target.closest('button'); if (!t || !root.contains(t)) return; var key = order[i];
+    if (t.hasAttribute('data-go')) { show(1); return; }
+    if (t.hasAttribute('data-back')) { show(Math.max(0, i - 1)); return; }
+    if (t.hasAttribute('data-val')) { a[key] = t.dataset.val; next(); return; }
+    if (t.hasAttribute('data-next')) {
+      var v = (steps[key].querySelector('input').value || '').replace(/[^\d]/g, '');
+      if (key === 'zip' && v.length !== 5) return err('zip');
+      if (key === 'pay' && (!v || +v < 1)) return err('pay');
+      a[key] = v; next();
+    }
+  });
+  root.addEventListener('keydown', function (e) { if (e.key === 'Enter' && e.target.matches('[name=zip],[name=pay]')) { e.preventDefault(); steps[order[i]].querySelector('[data-next]').click(); } });
+  var form = root.querySelector('[data-rc-form]');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var d = new FormData(form), btn = form.querySelector('[type=submit]');
+    var first = String(d.get('first') || '').trim(), last = String(d.get('last') || '').trim(), phone = String(d.get('phone') || '').trim(), email = String(d.get('email') || '').trim();
+    if (!first || !last) return err('contact', 'Please enter your first and last name.');
+    if (phone.replace(/\D/g, '').length < 10) return err('contact', 'Please enter a 10-digit phone number.');
+    steps.contact.querySelector('[data-err]').hidden = true; btn.disabled = true; btn.textContent = 'Sending…';
+    var sum = summary(), yes = a.health === 'Yes';
+    fetch(root.dataset.endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
+      first: first, last: last, phone: phone, email: email, zip: a.zip, tool: 'medigap-rate-check', site: location.hostname, page: location.pathname + location.search,
+      source: 'Medigap Rate Check — ' + root.dataset.site + (yes ? ' — HEALTH YES' : ' — Health clear'),
+      message: (yes ? 'MEDIGAP RATE CHECK (HEALTH YES — check GI/underwriting options) — ' : 'MEDIGAP RATE CHECK — ') + sum,
+      tags: ['medigap-rate-check', 'medigap-rate-lead', yes ? 'medigap-uw-flag' : 'medigap-uw-clear'], consent: true, hp: String(d.get('hp') || '') }) })
+      .then(function (r) { if (!r.ok) throw new Error('lead ' + r.status); })
+      .then(function () {
+        var id = 'rc-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+        try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Medigap rate check' }, { eventID: 'lead-' + id }); } catch (x) {}
+        try { if (typeof window.__capi === 'function') window.__capi('Lead', 'lead-' + id, { email: email, phone: phone, first: first, last: last, zip: a.zip }, 'Medigap rate check'); } catch (x) {}
+        root.querySelector('[data-rc-thanks]').textContent = 'Thank you, ' + first + '. We’re on it.';
+        show(order.indexOf('done'));
+      })
+      .catch(function () { btn.disabled = false; btn.textContent = 'Get My Lower Rate'; err('contact', 'Something went wrong. Please call or text us at ' + root.querySelector('[data-step=done] a').textContent + '.'); });
+  });
+})();
+</script>
+
+<style>
+  .rc { --rc-ink: #1f2933; --rc-blue: #1f5f8b; --rc-muted: #5b6672; --rc-line: #e3e1db;
+    max-width: 540px; margin: 0 auto; padding: 1.4rem 1.1rem 3rem; color: var(--rc-ink); font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+  .rc [hidden] { display: none !important; }
+  .rc__brand { margin: 0 0 1.4rem; font-weight: 700; font-size: 1rem; color: var(--rc-blue); }
+  .rc h1 { font-size: clamp(1.75rem, 5.5vw, 2.15rem); line-height: 1.15; margin: 0 0 0.9rem; font-weight: 800; color: var(--rc-ink); letter-spacing: -0.01em; font-family: inherit; }
+  .rc h2 { font-size: clamp(1.4rem, 4.6vw, 1.7rem); line-height: 1.2; margin: 0 0 0.6rem; font-weight: 800; color: var(--rc-ink); font-family: inherit; }
+  .rc__lede { font-size: 1.08rem; line-height: 1.6; color: var(--rc-muted); margin: 0 0 1.2rem; }
+  .rc__stats { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; margin: 0 0 1.3rem; }
+  .rc__stats div { background: #fff; border: 1px solid var(--rc-line); border-radius: 10px; padding: 0.9rem 0.5rem; text-align: center; }
+  .rc__stats strong { display: block; font-size: 1.45rem; color: var(--rc-blue); }
+  .rc__stats span { font-size: 0.9rem; color: var(--rc-muted); }
+  .rc__checks { list-style: none; margin: 0 0 1.4rem; padding: 0; display: grid; gap: 0.7rem; }
+  .rc__checks li { position: relative; padding-left: 1.7rem; font-size: 1.05rem; line-height: 1.4; }
+  .rc__checks li::before { content: '✓'; position: absolute; left: 0.2rem; color: #2f8a4d; font-weight: 800; }
+  .rc__btn { display: block; width: 100%; min-height: 58px; border: 0; border-radius: 10px; background: var(--rc-blue); color: #fff; font: inherit; font-weight: 700; font-size: 1.2rem; cursor: pointer; margin-top: 0.4rem; }
+  .rc__btn:hover { filter: brightness(0.92); }
+  .rc__btn[disabled] { opacity: 0.6; cursor: wait; }
+  .rc__help { font-size: 1.05rem; line-height: 1.5; color: var(--rc-muted); margin: 0 0 1.1rem; }
+  .rc__help a { color: var(--rc-blue); font-weight: 700; }
+  .rc__in { display: block; width: 100%; box-sizing: border-box; min-height: 56px; padding: 0 0.9rem; border: 1.5px solid #c9cdd2; border-radius: 10px; font-size: 1.2rem; background: #fff; color: var(--rc-ink); margin: 0.3rem 0 0.9rem; }
+  .rc__in:focus { outline: 3px solid rgba(31, 95, 139, 0.35); border-color: var(--rc-blue); }
+  .rc__lbl { display: block; font-weight: 600; font-size: 1rem; }
+  .rc__opts { display: grid; gap: 0.7rem; }
+  .rc__opts button { min-height: 62px; border: 1.5px solid #c9cdd2; border-radius: 10px; background: #fff; font: inherit; font-weight: 700; font-size: 1.15rem; color: var(--rc-ink); cursor: pointer; text-align: left; padding: 0 1.1rem; }
+  .rc__opts button:hover, .rc__opts button:focus-visible { border-color: var(--rc-blue); background: #eef4f8; outline: none; }
+  .rc__list { margin: 0 0 1rem; padding-left: 1.3rem; font-size: 1.05rem; line-height: 1.7; }
+  .rc__err { margin: -0.4rem 0 0.8rem; color: #b42318; font-weight: 700; }
+  .rc__hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+  .rc__consent { font-size: 0.78rem; line-height: 1.45; color: var(--rc-muted); margin: 0.9rem 0 0; }
+  .rc__count { margin: 1.2rem 0 0; font-size: 0.92rem; color: var(--rc-muted); text-align: center; }
+  .rc__back { display: block; margin: 0.4rem auto 0; min-height: 44px; background: none; border: 0; font: inherit; font-size: 1rem; color: var(--rc-muted); cursor: pointer; }
+  .rc__fine { margin: 1.8rem 0 0; font-size: 0.75rem; line-height: 1.5; color: #8a929b; text-align: center; }
+</style>

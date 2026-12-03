@@ -48,6 +48,7 @@ const STANDALONE_DOCS = new Set([
   '/medicare-101-class/',             // evergreen class registration (2026-11-19): noindex, own slim chrome
   '/medicare-101-class/watch/',       // class room (2026-11-19): noindex, own slim chrome
   '/medicare-supplement-quote/',      // Medigap rate-check landing (2026-11-19): noindex, own slim chrome
+  '/rate-check/',                     // Brock-style Medigap rate-check funnel (2026-12-03): noindex, bare page
   '/medicare-101-seminar/',           // in-person seminar registration (2026-11-11): noindex, own slim chrome
 ]);
 const isStandaloneDoc = (f) =>
