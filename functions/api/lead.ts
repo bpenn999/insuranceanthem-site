@@ -33,6 +33,10 @@ interface Env extends TrackEnv {
   /** Seminar RSVPs (source "602 Medicare 101 Seminar") go to their own GoGuruX
    *  workflow, which sends the confirmation and the day-before reminder. Secret. */
   GOGURUX_SEMINAR_WEBHOOK_URL?: string;
+  /** Medigap rate-check quiz (MedigapRateQuiz.astro, 12/2026): health screen all clear → this X workflow. */
+  GOGURUX_MEDIGAP_WEBHOOK_URL?: string;
+  /** …and health screen answered YES → its own X workflow / opportunity. */
+  GOGURUX_MEDIGAP_UW_WEBHOOK_URL?: string;
 }
 
 /** The slice of Pages' EventContext this function actually uses. */
@@ -231,7 +235,11 @@ export const onRequest = async (context: Context): Promise<Response> => {
     notes: buildNotes(fields, attributionNote(attr)),
   };
 
+  // Medigap quiz leads carry the health answer in the source ("… — HEALTH YES"),
+  // so a Yes can open a different X opportunity. Unset secrets fall back to the general hook.
+  const medigap = payload.source.startsWith('Medigap Rate Check');
   const webhook = (payload.source === '602 Medicare 101 Seminar' && env.GOGURUX_SEMINAR_WEBHOOK_URL)
+    || (medigap && (/HEALTH YES/.test(payload.source) ? env.GOGURUX_MEDIGAP_UW_WEBHOOK_URL : env.GOGURUX_MEDIGAP_WEBHOOK_URL))
     || env.GOGURUX_WEBHOOK_URL;
   if (!webhook) {
     // Answering 200 here would tell the browser the lead landed when nothing

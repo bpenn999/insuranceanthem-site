@@ -111,11 +111,11 @@ const nav = [
       </a>
 
       {/* 11/20/26 (Brian): the Medicare Intake button is gone from the header; a
-          Medigap quote button takes its slot (the Same Letter ads point people at
+          Medigap quote button takes its slot (12/3/26: relabeled "Medigap Rate Check" — the page is for people who already have a supplement, not new-to-Medicare) (the Same Letter ads point people at
           602medicare.com). The intake link still lives in the mobile panel and footer. */}
       <a href="/medicare-supplement-quote/" class="btn btn--sm btn--ghost header__intake"
          data-cta="header-quote">
-        Get a Quote
+        Medigap Rate Check
       </a>
 
       <button class="nav-toggle" data-nav-toggle aria-expanded="false"
@@ -137,14 +137,14 @@ const nav = [
       <li><a href="/about/">About Brian</a></li>
       <li><a href="/why-602medicare/">Why 602Medicare</a></li>
       <li><a href="/contact/">Contact</a></li>
-      <li><a href="/medicare-supplement-quote/" data-cta="header-quote">Get a Medigap Quote</a></li>
+      <li><a href="/medicare-supplement-quote/" data-cta="header-quote">Medigap Rate Check</a></li>
       <li><a href={site.intake.url} target="_blank" rel="noopener" data-cta="header-intake">Medicare Intake</a></li>
       <li><a href={site.enroll.url} target="_blank" rel="noopener nofollow" data-cta="header-enroll">Enroll Online</a></li>
     </ul>
     <div class="nav-mobile__foot">
       <a href={site.phone.href} class="btn btn--block btn--lg">Call {site.phone.display}</a>
       <a href="/medicare-supplement-quote/" class="btn btn--block btn--lg btn--ghost"
-         data-cta="header-quote">Get a Medigap Quote</a>
+         data-cta="header-quote">Medigap Rate Check</a>
       <p class="nav-mobile__note">{site.hours.display}</p>
     </div>
   </nav>
