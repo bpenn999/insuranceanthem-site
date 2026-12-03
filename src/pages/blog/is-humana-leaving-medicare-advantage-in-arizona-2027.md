@@ -6,6 +6,7 @@ description: 'No. All 2026 Humana Medicare Advantage plans in Arizona continue i
 summary: 'Humana is releasing about 600,000 Medicare Advantage members nationally for 2027, and by the CMS file none of them are in Arizona: every Humana plan sold here this year is sold again next year under the same contract number, in the same counties, and a new PPO joins the Maricopa list. What a Peoria Humana household gets this month is an Annual Notice of Change, and there is real movement in it — a $500 higher cap on the county''s largest Humana HMO, two plans renamed, the Regional PPO premium nearly tripled, and all three Humana drug plans moving up. Here is the plan-by-plan picture and what to check before December 7.'
 category: Medicare Advantage
 publishedAt: 2026-10-07
+updatedAt: 2026-12-03
 readMinutes: 11
 image: /blog/is-humana-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'An older man with a white beard and round glasses reads a book outdoors in a pale yellow shirt.'
@@ -137,6 +138,7 @@ That matters to a specific kind of Peoria household: the one with a summer place
 
 - **Late September.** The Annual Notice of Change arrives. It is the only document an Arizona Humana member needs to read this month; there is no non-renewal letter coming.
 - **October 15 to December 7, 2026.** Annual Enrollment. The only window with a clean January 1 start, for Advantage and drug plans alike.
+- **Missed December 7?** If your plan is ending (no Humana Arizona plan is), you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 - **January 1 to March 31, 2027.** The Medicare Advantage open enrollment period, one switch to another Advantage plan or back to Original Medicare, for anyone who finds in January that the 2027 version of their plan does not fit.
 
 ## The short version

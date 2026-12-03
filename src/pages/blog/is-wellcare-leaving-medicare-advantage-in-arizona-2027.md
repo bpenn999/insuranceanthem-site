@@ -6,6 +6,7 @@ description: 'No. Wellcare keeps 1 of 3 Maricopa County general plans for 2027, 
 summary: 'Wellcare is staying in Arizona for 2027, but with a much smaller map: one general plan in Maricopa, Pima and Pinal instead of three, the two statewide rural HMOs gone from all eleven counties they covered, seven counties with no general Wellcare plan at all, and both Wellcare drug plans moving off $0. Here is what that means for a Peoria household holding a Wellcare letter, which plan continues, and when the Medicare Supplement door is the better one.'
 category: Medicare Advantage
 publishedAt: 2026-10-06
+updatedAt: 2026-12-03
 readMinutes: 9
 image: /blog/is-wellcare-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'A dirt road curves through open desert lined with saguaro and prickly pear cactus under a clear sky.'
@@ -50,6 +51,8 @@ sources:
 ---
 
 **No. Wellcare is selling Medicare Advantage in Arizona for 2027, but on a much smaller map. In Maricopa County, one Wellcare general plan continues where three were sold this year; the two statewide HMOs it sold in eleven rural counties are gone from all eleven; seven Arizona counties have no general Wellcare plan at all next year; and both Wellcare stand-alone drug plans move off $0. Nationally, Wellcare's parent is making the largest county pullback of any insurer for 2027, but the three states it leaves outright are Hawaii, Oklahoma and Tennessee, not Arizona. If your letter is dated October 2, your plan ends December 31 and you have three doors and three dates.**
+
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
 I am writing this for Peoria, and for north Peoria in particular, because Wellcare's Maricopa plans sat in a specific niche there. Wellcare Giveback was the plan a lot of 85383 households chose for the Part B reduction, and Wellcare Simple Value was the one chosen for its low cap. Both end. The plan that continues, plain Wellcare Simple, has a lower cap than either of them, which makes the in-house move look obvious on paper — and the network check that follows is where the actual decision lives.
 
@@ -118,9 +121,9 @@ Wellcare's rural exit lands on a specific kind of Peoria household: the one with
 
 ## The dates
 
-- **October 15 to December 7, 2026.** Annual Enrollment. The only window with a clean January 1 start.
+- **October 15 to December 7, 2026.** Annual Enrollment. A choice made here starts January 1.
 - **November 1, 2026 to March 4, 2027.** The Medigap guaranteed-issue window for a discontinued plan.
-- **December 8, 2026 to February 28, 2027.** The special period for a non-renewed plan, starting the first of the month after you enroll, with Original Medicare in between.
+- **December 8, 2026 to February 28, 2027.** The special period for a non-renewed plan, starting the first of the month after you enroll: a December choice starts January 1, and a January choice starts February 1 with Original Medicare in between.
 
 [What to do when your plan is discontinued](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) walks the whole calendar week by week.
 

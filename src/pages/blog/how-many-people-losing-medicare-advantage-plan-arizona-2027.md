@@ -6,6 +6,7 @@ description: 'About 26,000 Arizonans are in Advantage plans ending Dec. 31, 2026
 summary: 'KFF reported on October 27 that 4.3 million Americans will have a Medicare Advantage or drug plan terminated at the end of 2026. KFF did not break that out by state, so I matched the CMS files for Arizona: about 32,700 people, far below the national rate, but unevenly spread. Maricopa County is at 3%, Cochise County at 33%. Another 13,500 are being moved into a different plan automatically, and that group has fewer rights.'
 category: Medicare Advantage
 publishedAt: 2026-11-06
+updatedAt: 2026-12-03
 readMinutes: 7
 image: /blog/how-many-people-losing-medicare-advantage-plan-arizona-2027-photo.jpg
 imageAlt: 'A smiling older woman in a red top and glasses reads a sheet of paper with a white-haired man in a navy jacket on a sofa.'
@@ -42,6 +43,8 @@ sources:
 ---
 
 **Nationally, KFF estimates 4.3 million people will have a Medicare Advantage or stand-alone drug plan terminated at the end of 2026: 3.1 million in Advantage drug plans and 1.2 million in drug plans. KFF did not publish state figures. Matching the CMS files for Arizona gives about 32,700 people: roughly 26,300 in Advantage plans and 6,400 in a drug plan. That works out to about 5% of Arizona's general Advantage drug-plan members, against 14% nationally.**
+
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
 The Arizona count is my own arithmetic rather than a CMS or KFF statistic, so here is how it was done. I took each 2026 Arizona plan, county by county, from CMS's landscape file, checked whether it or a successor is offered in that county in 2027 using CMS's crosswalk, and added up CMS's September 2026 enrollment. KFF used June enrollment and a similar method, so treat the comparison as close rather than exact. CMS hides any county count under 11, so the real totals run slightly higher.
 
@@ -156,7 +159,7 @@ KFF's 1.2 million figure is dominated by SilverScript Choice, which ends in 13 r
 
 The Arizona plan ending is HealthSpring Extra Rx, with 6,398 members statewide in September. A separate 42,624 Arizonans are in HealthSpring Assurance Rx, which continues under a new contract number, S5715-045. Its premium goes from $0 to $9.30 and its deductible from $615 to $700, so it is a change to read about, not a termination. The [Arizona drug plan post](/blog/medicare-part-d-plans-arizona-2027/) has the whole list.
 
-If you have a stand-alone plan that is ending and you do nothing, you can end up with no drug coverage in January, while Original Medicare carries on. Picking a new plan by December 7 avoids the gap.
+If you have a stand-alone plan that is ending and you do nothing, you can end up with no drug coverage in January, while Original Medicare carries on. Picking a new plan by December 31 avoids the gap.
 
 ## What to do this week
 

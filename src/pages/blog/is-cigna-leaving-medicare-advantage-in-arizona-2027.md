@@ -6,6 +6,7 @@ description: 'No. Cigna sold its Medicare plans to HCSC in March 2025; they are 
 summary: 'Cigna left Medicare Advantage everywhere on March 19, 2025, when it sold the business to Health Care Service Corporation, and since January the same plans have been sold as HealthSpring. For 2027 HealthSpring stays in Maricopa, Pima and Pinal counties with four general plans instead of five: HealthSpring Preferred H0354-001, about 11,000 Maricopa members, is not in the CMS file, while the much larger Alliance HMO continues under the Preferred name at a $900 higher cap. Both HealthSpring drug plans leave their old contract too. Here is the plan-by-plan picture for a Peoria household holding a HealthSpring letter, which letter it is, and where the Medicare Supplement door beats another plan.'
 category: Medicare Advantage
 publishedAt: 2026-10-08
+updatedAt: 2026-12-03
 readMinutes: 11
 image: /blog/is-cigna-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'An older woman with a sweater over her shoulders sits on a sofa and types on a laptop at home.'
@@ -62,6 +63,8 @@ sources:
 ---
 
 **No, and the question is a year late. Cigna left Medicare Advantage on March 19, 2025, when it finished selling its Medicare Advantage, Part D and Medicare supplement businesses to Health Care Service Corporation, and since January 1, 2026 those same plans have been sold as HealthSpring. There is no Cigna-branded Medicare plan anywhere for 2027. The company that now owns them is making the largest county pullback of any carrier in the 2027 CMS file, but in Arizona the map barely moves: HealthSpring keeps four of its five general plans in Maricopa, Pima and Pinal counties. One plan ends, HealthSpring Preferred H0354-001, about 11,000 Maricopa members. The much larger Alliance HMO continues, and continues under the name Preferred, which is why so many kitchen-table conversations this month start with the wrong letter.**
+
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
 I am writing this for Peoria, and I am writing it because "Cigna" is still what people say. The card in the drawer may say HealthSpring, the bills may say HealthSpring, and the household still calls it the Cigna plan, which means the first question I get is whether Cigna is pulling out of Arizona. The honest answer has three parts: Cigna is gone, HealthSpring is staying, and one specific contract is ending while another is borrowing its name. Those three facts need keeping apart, so here they are in order.
 
@@ -141,9 +144,9 @@ Nine dollars a month is not the question for an Assurance Rx household in Vistan
 - **Late September.** The Annual Notice of Change arrives for the continuing plans.
 - **October 2.** The non-renewal letter is dated, for H0354-001 members. Federal rules require it at least 90 days before the plan ends.
 - **On or around October 8.** CMS posts the 2027 Star Ratings. Until then, every rating you see is 2026's.
-- **October 15 to December 7, 2026.** Annual Enrollment. The only window with a clean January 1 start, for Advantage and drug plans alike.
+- **October 15 to December 7, 2026.** Annual Enrollment. A choice made here starts January 1, for Advantage and drug plans alike.
 - **November 1, 2026 to March 4, 2027.** The guaranteed-issue Medigap window, for members of the ended plan only.
-- **December 8, 2026 to February 28, 2027.** The special enrollment period for members of the ended plan.
+- **December 8, 2026 to February 28, 2027.** The special enrollment period for members of the ended plan. A choice made by December 31 starts January 1; a January choice starts February 1.
 - **January 1 to March 31, 2027.** The Medicare Advantage open enrollment period, one switch, for anyone who finds in January that the 2027 version of their plan does not fit.
 
 ## The short version

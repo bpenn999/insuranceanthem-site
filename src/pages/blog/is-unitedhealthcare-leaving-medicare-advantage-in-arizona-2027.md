@@ -6,6 +6,7 @@ description: 'No. All 4 Maricopa County AARP plans continue for 2027 and only 2 
 summary: 'UnitedHealthcare is sending non-renewal letters dated October 2 to about 390,000 members nationally, and almost none of them are in Arizona: every AARP Medicare Advantage plan sold in Maricopa County this year is sold again in 2027, and the two plans that ended carried about 700 members between them in rural counties. What Peoria households get instead is an Annual Notice of Change with real movement in it — a $600 higher cap on the county''s largest AARP plan, a Part D deductible rising from $440 to $685, and a new drug-free plan on the list. Here is the plan-by-plan picture and what to check before December 7.'
 category: Medicare Advantage
 publishedAt: 2026-10-06
+updatedAt: 2026-12-03
 readMinutes: 9
 image: /blog/is-unitedhealthcare-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'Golfers putt on a green lined with tall palm trees beside a pond, with low homes and a desert mountain behind.'
@@ -119,7 +120,9 @@ There are two exceptions worth knowing. The first is the trial right: if this is
 
 ## If you are one of the 700
 
-For Access AZ-15 or CareFlex AZ-17 members, and for the Peoria household with a parent in Prescott or Lake Havasu on one of them, the rules are the discontinued-plan rules. Coverage ends December 31. Annual Enrollment, **October 15 to December 7**, is the clean path to a January 1 start on another plan; UnitedHealthcare's FAQ says affected members may enroll in another plan between October 15 and December 31 for a January 1 date, and the federal special period for a non-renewed plan runs to **February 28, 2027**, with Original Medicare in between. The Medigap guaranteed-issue window is **November 1, 2026 to March 4, 2027** for Plans A, B, D, G, K and L. Do nothing and you are in Original Medicare on January 1 with no drug plan and no cap. [What to do when your plan is discontinued](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) walks the calendar week by week.
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
+
+For Access AZ-15 or CareFlex AZ-17 members, and for the Peoria household with a parent in Prescott or Lake Havasu on one of them, the rules are the discontinued-plan rules. Coverage ends December 31. Annual Enrollment, **October 15 to December 7**, is the clean path to a January 1 start on another plan; UnitedHealthcare's FAQ says affected members may enroll in another plan between October 15 and December 31 for a January 1 date, and the federal special period for a non-renewed plan runs to **February 28, 2027**; a choice made in January or February starts the first of the next month, with Original Medicare in between. The Medigap guaranteed-issue window is **November 1, 2026 to March 4, 2027** for Plans A, B, D, G, K and L. Do nothing and you are in Original Medicare on January 1 with no drug plan and no cap. [What to do when your plan is discontinued](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) walks the calendar week by week.
 
 ## The dates
 

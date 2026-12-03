@@ -6,6 +6,7 @@ description: 'No. Aetna keeps 5 general plans in Maricopa County for 2027, but 4
 summary: 'Aetna is staying in Arizona for 2027, but smaller and leaning toward HMOs: five general plans in Maricopa County against eight this year, the 4.5-star Elite PPO gone, a new Prime HMO under a different contract number, and three rural counties with no Aetna plan at all. Here is the plan-by-plan picture for Peoria, what the Elite PPO members do next, and when the Medicare Supplement door beats another PPO.'
 category: Medicare Advantage
 publishedAt: 2026-10-05
+updatedAt: 2026-12-03
 readMinutes: 9
 image: /blog/is-aetna-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'Tall saguaro cactus stand against a soft sunrise sky with desert mountains on the horizon.'
@@ -48,6 +49,8 @@ sources:
 ---
 
 **No. Aetna is selling Medicare Advantage in Arizona for 2027, but a smaller and more HMO-shaped version of it. In Maricopa County, five Aetna general plans continue or arrive against eight sold this year; four 2026 plans end, including the 4.5-star Aetna Medicare Elite (PPO); and Aetna has no general plan in Coconino, Yavapai or Mohave counties next year. Nationally it goes from 43 states to 41. If your letter is dated October 2, your plan ends December 31 and you have three doors and three dates.**
+
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
 I am writing this for north Peoria specifically, because that is where the question has been coming from. The 85383 corridor and Vistancia hold a lot of households who arrived in the last few years from a state where a PPO is the normal shape of a health plan, looked at the Maricopa menu on arrival, and chose an Aetna PPO because it felt familiar. A fair number of them are holding the Elite PPO's non-renewal letter this week, and the first thing they ask is whether Aetna is leaving. It is not. The second thing they ask is whether "the other Aetna plan" is the answer, and that is the part worth slowing down on.
 
@@ -126,9 +129,9 @@ If you are on Signature HMO, Signature PPO, Value Care or Eagle, you got an Annu
 
 ## The dates
 
-- **October 15 to December 7, 2026.** Annual Enrollment. The only window with a clean January 1 start.
+- **October 15 to December 7, 2026.** Annual Enrollment. A choice made here starts January 1.
 - **November 1, 2026 to March 4, 2027.** The Medigap guaranteed-issue window for a discontinued plan.
-- **December 8, 2026 to February 28, 2027.** The special period for a non-renewed plan, starting the first of the month after you enroll, with Original Medicare in between.
+- **December 8, 2026 to February 28, 2027.** The special period for a non-renewed plan, starting the first of the month after you enroll: a December choice starts January 1, and a January choice starts February 1 with Original Medicare in between.
 
 [What to do when your plan is discontinued](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) walks the whole calendar week by week.
 

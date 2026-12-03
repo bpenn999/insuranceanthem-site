@@ -6,6 +6,7 @@ description: 'You keep Medicare. Choose a new plan October 15 to December 7 for 
 summary: 'A non-renewal letter dated October 2 means your plan stops on December 31, not that your Medicare does. You have three doors and three deadlines, and in Peoria the first question is not which plan but which network reaches the doctors you actually use in Sun City, at Arrowhead and along Happy Valley Road. Here is the order to check things in, and where the Medigap door beats another Advantage plan.'
 category: Medicare Advantage
 publishedAt: 2026-10-04
+updatedAt: 2026-12-03
 readMinutes: 10
 image: /blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027-photo.jpg
 imageAlt: 'A woman with long gray hair leans on a sunlit kitchen counter reading a booklet beside a cutting board.'
@@ -15,7 +16,7 @@ faqs:
   - q: Will I automatically be enrolled in another Medicare Advantage plan?
     a: Usually not. When a plan is non-renewed, the default is Original Medicare, not another plan from the same company. UnitedHealthcare's own 2027 guidance says members who do not enroll elsewhere return to Original Medicare on January 1. A few carriers do name a replacement plan in the letter and move members into it unless they opt out, so read your letter for the words "you will be enrolled" — but do not assume it. If your letter names no replacement, nothing happens until you act.
   - q: Do I get a Special Enrollment Period if my plan is discontinued?
-    a: Yes. Federal rules give you a Special Enrollment Period from December 8, 2026 through February 28, 2027 to join another Medicare Advantage or Part D plan. A plan you pick in that window starts the first of the following month, so a January choice starts February 1 and a February choice starts March 1, with Original Medicare in between. The ordinary Annual Enrollment Period, October 15 through December 7, is the one that gets you a January 1 start, so treat the special period as a safety net.
+    a: Yes. Federal rules give you a Special Enrollment Period from December 8, 2026 through February 28, 2027 to join another Medicare Advantage or Part D plan. A plan you pick in that window starts the first of the following month, so a January choice starts February 1 and a February choice starts March 1, with Original Medicare in between. A choice made by December 31 still starts January 1.
   - q: Can I get a Medicare Supplement if my Medicare Advantage plan is discontinued?
     a: Generally, yes, without health questions. A plan leaving Medicare is a guaranteed-issue situation, and Medicare.gov says you can apply from 60 days before your coverage ends until 63 days after — November 1, 2026 through March 4, 2027 for a December 31 end. Federal law guarantees Plans A, B, D, G, K and L in this situation, plus C and F if you were eligible for Medicare before 2020; Medicare.gov's current guidance reads "any Medigap policy that's sold by an insurance company in your state," and some carriers will issue more than the federal minimum. Confirm in writing which plans a carrier accepts on this right before you count on one. Arizona has no birthday rule, so this window is the exception to underwriting, not the norm.
   - q: Can I keep my doctor if my Medicare Advantage plan is discontinued?
@@ -49,6 +50,8 @@ sources:
 
 **You keep Medicare. The letter dated October 2 means your Medicare Advantage plan stops paying on December 31, 2026, and you choose how Medicare is delivered to you from January 1. You have three doors — another Advantage plan, Original Medicare with a supplement and a drug plan, or doing nothing, which is a door too — and three dates: December 7 for a clean January 1 start, February 28 for the special period that follows, and March 4 for a Medicare Supplement without health questions.**
 
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
+
 Yesterday I listed [which Arizona plans are ending for 2027](/blog/medicare-advantage-plans-ending-arizona-2027/). This is the next question, the one that comes by phone the day the letter lands: *what do I actually do?* The answer in Peoria has a local shape, because the plan you pick next matters less than whether its network reaches the doctors you already drive to — in Sun City, at Arrowhead, along Happy Valley Road — and because a city stitched across the Peoria–Glendale–Sun City seam is exactly where "my neighbor switched to X" is the wrong research method.
 
 ## First, read which letter you have
@@ -70,8 +73,8 @@ One trap. Some ended plans have a 2027 plan with the **same name** under a new n
     <tr><th scope="col">Window</th><th scope="col">Dates</th><th scope="col">What it gets you</th><th scope="col">Watch for</th></tr>
   </thead>
   <tbody>
-    <tr><td>Annual Enrollment Period</td><td>October 15 – December 7, 2026</td><td>Any Advantage or Part D plan in your county, starting January 1</td><td>The only window with a clean January 1 start</td></tr>
-    <tr><td>Special Enrollment Period for a non-renewed plan</td><td>December 8, 2026 – February 28, 2027</td><td>One more chance to join an Advantage or Part D plan</td><td>Starts the first of the month after you enroll — a January pick starts February 1, with Original Medicare in between</td></tr>
+    <tr><td>Annual Enrollment Period</td><td>October 15 – December 7, 2026</td><td>Any Advantage or Part D plan in your county, starting January 1</td><td>Starts January 1</td></tr>
+    <tr><td>Special Enrollment Period for a non-renewed plan</td><td>December 8, 2026 – February 28, 2027</td><td>One more chance to join an Advantage or Part D plan</td><td>Starts the first of the month after you enroll — a December pick starts January 1; a January pick starts February 1, with Original Medicare in between</td></tr>
     <tr><td>Medigap guaranteed-issue window</td><td>November 1, 2026 – March 4, 2027</td><td>A Medicare Supplement with no health questions</td><td>60 days before your coverage ends to 63 days after; Arizona has no other door around underwriting</td></tr>
   </tbody>
 </table>
@@ -111,7 +114,7 @@ Who this door tends to fit:
 
 What it costs, structurally: the Part B premium of {{partB.premium}} a month in {{figYear}} that you already pay, plus the supplement's premium, plus a stand-alone Part D plan's premium. Supplement premiums are set by carrier, age and ZIP and I am not going to type one here; what I will say is that Peoria ZIPs price in the same Maricopa rating area, so the number does not change between 85383 and 85345.
 
-One sequencing note. The supplement application can go in from November 1 and be dated to start January 1; the Part D plan has to be chosen in the Annual Enrollment Period for a January 1 start. Do them together in November, and do not disenroll from your Advantage plan yourself — it ends on its own on December 31, and enrolling in a stand-alone Part D plan is what formally completes the move to Original Medicare.
+One sequencing note. The supplement application can go in from November 1 and be dated to start January 1; the Part D plan has to be chosen by December 31 for a January 1 start. Do them together in November, and do not disenroll from your Advantage plan yourself — it ends on its own on December 31, and enrolling in a stand-alone Part D plan is what formally completes the move to Original Medicare.
 
 ## Door three: doing nothing
 
@@ -140,7 +143,7 @@ A forced plan change does not touch the income-related surcharge. IRMAA is set b
 ## The short version
 
 - **You keep Medicare.** The plan ends December 31; Parts A and B do not.
-- **December 7 is the date that matters** for a January 1 start. December 8 to February 28 is the safety net, with a gap month if you use it.
+- **December 7 is the date to aim for** for a January 1 start. December 8 to February 28 is the safety net: a pick by December 31 still starts January 1, and a later pick leaves a gap month.
 - **In Peoria, check the network specialists first**, then the hospital and the groups inside it, then the 2027 directory, then the prescriptions, then your own ZIP.
 - **The Medigap door is open November 1 to March 4 with no health questions**, and Arizona offers no other way around underwriting. It fits people who travel, whose specialists are scattered, or who would rather budget a premium than carry a cap.
 - **Doing nothing means Original Medicare on January 1 with no drug plan and no cap.** It is only a plan if a supplement and a Part D plan are already arranged.

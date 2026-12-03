@@ -6,6 +6,7 @@ description: 'Only in some cases. Advantage members get one switch January 1 to 
 summary: 'December 7 is a hard stop for some Peoria households and a soft one for others. It depends on which kind of Medicare you have. Advantage members get a second, smaller window from January through March. People on a Medicare Supplement with a stand-alone drug plan get nothing until next October, and in Arizona that is the year every drug plan premium went up. Here is who gets which window, why the five-star exception reaches almost nobody in Maricopa County for 2027, and what to settle in the next four weeks.'
 category: Enrollment
 publishedAt: 2026-11-10
+updatedAt: 2026-12-03
 readMinutes: 8
 image: /blog/can-i-change-my-medicare-plan-after-december-7-photo.jpg
 imageAlt: 'A bald older man in glasses and a pale yellow shirt sits at a wooden patio table reading a small book in soft daylight.'
@@ -115,7 +116,9 @@ Higher-income households have one more reason to get this right: the Part D inco
 
 ## If your plan is ending
 
-A non-renewal letter dated October 2 means your plan stops on December 31, and federal rules give you a Special Enrollment Period from December 8, 2026 through February 28, 2027. It is a safety net, not a second open enrollment. A plan picked in that period starts the first of the following month, so waiting past December 7 means at least one month on Original Medicare with no Advantage plan and possibly no drug coverage. The [step-by-step for a discontinued plan](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) has the full sequence, including the Medigap guaranteed-issue window that runs to March 4.
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
+
+A non-renewal letter dated October 2 means your plan stops on December 31, and federal rules give you a Special Enrollment Period from December 8, 2026 through February 28, 2027. It is a safety net, not a second open enrollment. A plan picked in that period starts the first of the following month, so a December pick still starts January 1, while waiting until January means at least one month on Original Medicare with no Advantage plan and possibly no drug coverage. The [step-by-step for a discontinued plan](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) has the full sequence, including the Medigap guaranteed-issue window that runs to March 4.
 
 ## The five-star exception barely reaches Peoria for 2027
 
@@ -138,7 +141,7 @@ A move out of your plan's service area opens its own Special Enrollment Period. 
 1. **Work out which row of the table is yours.** If it is the supplement-and-drug-plan row, December 7 is your only routine deadline for the year.
 2. **Read your Part D plan's 2027 premium on the Annual Notice of Change.** If it went up sharply, price your prescriptions against the other eight Arizona plans now, not in January.
 3. **In an Advantage plan, check the doctors first.** Look up each doctor and the hospital you would use in the 2027 provider directory, then call the offices to confirm, because directories are wrong more often than they should be.
-4. **If you got a non-renewal letter, decide by December 7** so the new plan starts January 1 and the February 28 date stays a backstop.
+4. **If you got a non-renewal letter, decide by December 31** so the new plan starts January 1 and the February 28 date stays a backstop.
 5. **Thinking about a supplement?** Apply now, while you can still choose a matching drug plan before the window closes.
 
 If you would rather go through it together, bring your drug list and your 2027 notice. I am an independent advisor in Anthem, about 25 minutes from north Peoria out the Carefree Highway and down Lake Pleasant Parkway, and I compare plans from several companies side by side. You can [book a time here](/book/) or call **(602) 844-6002**. By calling, you agree that a licensed insurance agent may discuss Medicare options with you. There is no cost and no obligation, and if the plan you already have is still the right one for 2027, I will tell you so.

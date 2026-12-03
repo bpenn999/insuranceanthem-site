@@ -6,6 +6,7 @@ description: '21 Arizona Medicare Advantage plans from 2026 are not offered for 
 summary: 'Arizona gained plans overall for 2027 — 148 against 133 — and still, 21 plans sold here in 2026 are not offered anywhere next year, including eight general plans in Maricopa County from Aetna, Wellcare, HealthSpring and eternalHealth. The letters are dated October 2. Here is which plans, what replaced them, why rural counties feel it more, and the three doors a discontinued plan opens.'
 category: Medicare Advantage
 publishedAt: 2026-10-03
+updatedAt: 2026-12-03
 readMinutes: 11
 image: /blog/medicare-advantage-plans-ending-arizona-2027-photo.jpg
 imageAlt: 'Tall saguaro cactuses stand across the Sonoran desert under a golden sunset sky filled with soft clouds.'
@@ -21,7 +22,7 @@ faqs:
   - q: Can I get a Medicare Supplement without health questions if my plan ends?
     a: Generally, yes. A Medicare Advantage plan leaving Medicare or leaving your area is one of the situations Medicare lists as a guaranteed-issue right for buying a Medigap policy — Plan A, B, D, G, K or L, or C and F if you were eligible for Medicare before 2020 — with no medical underwriting. Medicare.gov says you can apply as early as 60 days before your coverage ends and no later than 63 days after, which for a December 31 end means November 1, 2026 through March 4, 2027. That matters in Arizona, where there is no birthday rule and an ordinary supplement application is underwritten.
   - q: When can I switch if my plan is ending?
-    a: The Annual Enrollment Period, October 15 through December 7, 2026, for a January 1 start. If you miss it, a discontinued plan gives you a Special Enrollment Period from December 8 through February 28, 2027 to join another Advantage plan — but a plan chosen in January starts February 1, so you would spend January in Original Medicare. Treat the special period as a safety net, not a plan.
+    a: The Annual Enrollment Period, October 15 through December 7, 2026, for a January 1 start. If you miss it, a discontinued plan gives you a Special Enrollment Period from December 8 through February 28, 2027 to join another Advantage plan. A plan chosen by December 31 still starts January 1; one chosen in January starts February 1, so you would spend January in Original Medicare. Treat the special period as a safety net, not a plan.
 sources:
   - label: 'CMS — CY2027 Medicare Advantage / Part D Landscape file (zip; data last updated September 22, 2026)'
     url: https://www.cms.gov/files/zip/cy2027-landscape-202609-1.zip
@@ -50,6 +51,8 @@ sources:
 ---
 
 **Twenty-one Medicare Advantage plans sold in Arizona in 2026 are not offered anywhere for 2027, and eight of them are general plans in Maricopa County.** That is the result of laying the CMS landscape file for 2027 — the federal spreadsheet of every plan in every county, published September 28 — next to the 2026 edition and matching plan numbers. The members of those plans are getting a letter dated October 2 telling them so. Everyone else in Arizona is getting a different letter, the Annual Notice of Change, which says the plan continues and here is what changed.
+
+**Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
 The headline from CMS is the opposite of alarming: Arizona has 148 Medicare Advantage plans available for 2027 against 133 this year, the average plan premium fell from $4.47 to $2.81, and every one of the state's 1,560,534 people with Medicare has access to a $0-premium plan. Both things are true at once. The menu grew; particular dishes came off it. If yours is one of them, the statewide average is no comfort, so here is the list.
 
@@ -156,7 +159,7 @@ The **non-renewal notice** comes only from a plan that is ending. Federal rules 
 2. **Original Medicare plus a Medicare Supplement plus a stand-alone drug plan.** This is the door the exit opens that nothing else does. A plan leaving Medicare is a guaranteed-issue situation: Medicare.gov says you may buy Plan A, B, D, G, K or L with no health questions, applying as early as 60 days before and no later than 63 days after your coverage ends — **November 1, 2026 through March 4, 2027**. Arizona has no birthday rule and an ordinary supplement application is underwritten, so for many people this is the one window in years when that door is open. [Switching from Advantage to a supplement in Arizona](/blog/can-i-switch-from-medicare-advantage-to-medigap-in-arizona/) covers the trade-offs; [Plan G versus Plan N](/tools/plan-g-vs-plan-n/) prices the two most common choices. Arizona has nine stand-alone drug plans for 2027, from $5.30 a month.
 3. **Original Medicare plus a drug plan, no supplement.** Lowest premium, no network, no annual cap on your 20% share. Price it against your own health before accepting it.
 
-If December 7 passes, a discontinued plan gives you a **Special Enrollment Period from December 8 through February 28, 2027** to join another Advantage plan. The catch is the start date: a plan chosen in January starts February 1, and you spend January in Original Medicare — with no drug coverage if your old plan had Part D. [Special Enrollment Periods](/learn/special-enrollment-periods/) explains the clock; treat this one as a safety net.
+If December 7 passes, a discontinued plan gives you a **Special Enrollment Period from December 8 through February 28, 2027** to join another Advantage plan. The catch is the start date: a plan chosen by December 31 starts January 1, but a plan chosen in January starts February 1, and you spend January in Original Medicare — with no drug coverage if your old plan had Part D. [Special Enrollment Periods](/learn/special-enrollment-periods/) explains the clock; treat this one as a safety net.
 
 ## The numbers that do not change with your plan
 
