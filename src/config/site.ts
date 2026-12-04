@@ -240,7 +240,7 @@ export const site = {
    * link. If it ever moves, it moves in all four places.
    */
   intake: {
-    url: 'https://retireflo.com/brian-scott-penner',
+    url: 'https://my.gogurux.com/f/ypfeoie6fdppazyn6j7g/intake-survey',
     label: 'Medicare Intake Form',
     /**
      * Brian's own words for the ask (2026-08-26), lightly formalised for a
@@ -269,7 +269,7 @@ export const site = {
    * step switched off (?noProviders=true), for Medigap and drug-plan-only clients. Footer only.
    */
   partDIntake: {
-    url: 'https://app.retireflo.com/brian-scott-penner?noProviders=true',
+    url: 'https://my.gogurux.com/f/ypfeoie6fdppazyn6j7g/intake-survey',
     label: 'Medigap & Part D Intake Form',
   },
 
