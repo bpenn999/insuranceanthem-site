@@ -38,6 +38,8 @@ interface Env extends TrackEnv {
   GOGURUX_MEDIGAP_WEBHOOK_URL?: string;
   /** …and health screen answered YES → its own X workflow / opportunity. */
   GOGURUX_MEDIGAP_UW_WEBHOOK_URL?: string;
+  /** In-article Cheat Sheet capture (source "Cheat Sheet …") → its own X workflow. Secret. */
+  GOGURUX_CHEATSHEET_WEBHOOK_URL?: string;
 }
 
 /** The slice of Pages' EventContext this function actually uses. */
