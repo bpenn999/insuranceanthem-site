@@ -20,25 +20,30 @@
 import site from "../config/site";
 const intakeCfg = site.intake;
 
-interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string }
-const { variant = "end", intake = false, id = `cso-${variant}` } = Astro.props;
+interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string }
+const { variant = "end", intake = false, id = `cso-${variant}`, place } = Astro.props;
 const brand = "602Medicare";
 const pdf = "/guides/602medicare-medicare-cheat-sheet.pdf";
 const phone = site.phone.display;
 const phoneHref = site.phone.href;
 ---
-<section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} id={id} aria-label="Free Medicare Cheat Sheet">
+<section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} data-place={place} id={id} aria-label="Free Medicare Cheat Sheet">
   <div class="cso__card">
     <div class="cso__ask" data-cso-ask>
-      <img class="cso__cover" src="/guides/cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, by Brian Penner" width="210" height="272" loading="lazy" decoding="async" />
+      <picture class="cso__coverwrap">
+        <source srcset="/guides/602-cheat-sheet-cover.webp" type="image/webp" />
+        <img class="cso__cover" src="/guides/602-cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, from 602Medicare" width="480" height="619" loading="lazy" decoding="async" />
+      </picture>
       <div class="cso__body">
-        <p class="cso__eyebrow">Free · 10-page PDF · 2027 edition</p>
-        <h2 class="cso__h">{variant === "inline" ? "Get the free Medicare Cheat Sheet" : "Want the short version? Get the free Medicare Cheat Sheet"}</h2>
+        <p class="cso__eyebrow"><span>Free</span> 2027 edition · 10-page PDF</p>
+        <h2 class="cso__h">{(variant === "inline" || place) ? <>Get the free Medicare <em>Cheat Sheet</em></> : <>Want the short version? Get the <em>Cheat Sheet</em></>}</h2>
+        <p class="cso__tag">The short, simple guide to Medicare decisions</p>
         <ul class="cso__list">
-          <li>Every deadline, including the ones that only open once</li>
-          <li>The penalties that last for life, and how to avoid them</li>
+          <li>Key deadlines you can't miss</li>
           <li>Medicare Advantage vs. Medigap, side by side</li>
-          {variant === "end" && <li>The hidden gap most people miss: care at home</li>}
+          <li>The penalties that can last for life</li>
+          {variant === "end" && <li>The hidden benefits many people miss</li>}
+          {variant === "end" && <li>How to fill the gaps in care, like at home</li>}
         </ul>
         <form class="cso__form" data-cso-form novalidate>
           <div class="cso__row">
@@ -47,7 +52,7 @@ const phoneHref = site.phone.href;
           </div>
           <div class="cso__row">
             <label>Mobile phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required /></label>
-            <label>Email <span class="cso__opt">(optional)</span><input name="email" type="email" autocomplete="email" /></label>
+            <label><span>Email <span class="cso__opt">(optional)</span></span><input name="email" type="email" autocomplete="email" /></label>
           </div>
           <input type="text" name="hp" tabindex="-1" autocomplete="off" class="cso__hp" aria-hidden="true" />
           <p class="cso__err" data-cso-err hidden></p>
@@ -80,37 +85,52 @@ const phoneHref = site.phone.href;
 
 <style>
   .cso[hidden],.cso [hidden]{display:none !important}
-  .cso{margin:2rem auto;max-width:860px;padding:0 1rem}
-  .cso--end{margin:2.5rem auto}
-  .cso__card{background:linear-gradient(180deg,#fff 0%,#EEF1F9 100%);border:1px solid var(--line,#e3e8ef);border-left:5px solid #011459;border-radius:14px;padding:1.3rem 1.4rem;box-shadow:0 8px 24px rgba(11,31,58,.08)}
-  .cso__ask{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;align-items:start}
-  .cso--inline .cso__ask{grid-template-columns:120px 1fr}
-  .cso__cover{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 22px rgba(11,31,58,.28);transform:rotate(-2deg);margin-top:.3rem}
-  .cso__eyebrow{margin:0 0 .25rem;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A00A0E}
-  .cso__h{margin:0 0 .5rem;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.25}
-  .cso__list{margin:0 0 .9rem;padding-left:1.1rem;font-size:.98rem;line-height:1.45}
-  .cso__list li{margin:.15rem 0}
-  .cso__row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.6rem}
-  .cso__form label{display:flex;flex-direction:column;gap:.2rem;font-size:.85rem;font-weight:700;color:var(--ink,#1b2440)}
-  .cso__form input{font:inherit;font-weight:400;font-size:1.05rem;min-height:48px;padding:.55rem .7rem;border:1.5px solid #c9d3e0;border-radius:8px;background:#fff}
-  .cso__form input:focus{outline:3px solid rgba(26,111,212,.35);border-color:#1a6fd4}
-  .cso__opt{font-weight:400;color:var(--text-muted,#5a6b82)}
+  .cso{margin:2.2rem auto;max-width:880px;padding:0 1rem}
+  .cso--end{margin:2.8rem auto}
+  .cso__card{position:relative;overflow:hidden;border-radius:18px;padding:1.6rem 1.7rem;color:#fff;
+    background:radial-gradient(120% 90% at 100% 0%,rgba(209,10,15,.22) 0%,rgba(209,10,15,0) 55%),linear-gradient(160deg,#0a2470 0%,#011459 55%,#000c3a 100%);
+    box-shadow:0 18px 40px rgba(1,20,89,.28)}
+  .cso__card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#D10A0F,#ff3b3f 60%,#D10A0F)}
+  .cso__ask{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start}
+  .cso--inline .cso__ask{grid-template-columns:170px 1fr}
+  .cso__coverwrap{display:block;margin-top:.6rem}
+  .cso__cover{display:block;width:100%;height:auto;border-radius:6px;transform:rotate(-3deg);box-shadow:0 2px 0 rgba(255,255,255,.25),0 22px 38px rgba(0,0,0,.45)}
+  .cso__eyebrow{display:flex;align-items:center;gap:.5rem;margin:0 0 .45rem;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c9d3f2}
+  .cso__eyebrow span{background:#D10A0F;color:#fff;padding:.18rem .55rem;border-radius:4px;letter-spacing:.12em}
+  .cso__h{margin:0 0 .25rem;color:#fff;font-size:clamp(1.45rem,3vw,2rem);line-height:1.12;font-weight:800}
+  .cso__h em{font-style:italic;color:#fff;background:linear-gradient(transparent 58%,#D10A0F 58%,#D10A0F 92%,transparent 92%);padding:0 .1em}
+  .cso__tag{margin:0 0 .8rem;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9fb0e6}
+  .cso__list{list-style:none;margin:0 0 1.1rem;padding:0;font-size:1.02rem;line-height:1.4}
+  .cso__list li{position:relative;margin:.35rem 0;padding-left:1.9rem;font-weight:600}
+  .cso__list li::before{content:"";position:absolute;left:0;top:.08em;width:1.25rem;height:1.25rem;border:2px solid #ff4a4f;border-radius:3px;background:#fff}
+  .cso__list li::after{content:"";position:absolute;left:.38rem;top:.12em;width:.42rem;height:.78rem;border:solid #D10A0F;border-width:0 3px 3px 0;transform:rotate(40deg)}
+  .cso__row{display:grid;grid-template-columns:1fr 1fr;gap:.65rem;margin-bottom:.65rem}
+  .cso__form label{display:flex;flex-direction:column;gap:.25rem;font-size:.86rem;font-weight:700;color:#e6ebfa}
+  .cso__form input{font:inherit;font-weight:400;font-size:1.05rem;min-height:50px;padding:.55rem .75rem;border:2px solid transparent;border-radius:9px;background:#fff;color:#0b1a3a}
+  .cso__form input:focus{outline:3px solid rgba(255,74,79,.55);border-color:#ff4a4f}
+  .cso__opt{font-weight:400;color:#9fb0e6}
   .cso__hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
-  .cso__btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.3rem;border:0;border-radius:10px;background:#D10A0F;color:#fff !important;font:inherit;font-weight:800;font-size:1.08rem;text-decoration:none;cursor:pointer;width:100%}
-  .cso__btn:hover{filter:brightness(1.06)}
+  .cso__btn{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:.75rem 1.3rem;border:0;border-radius:10px;background:linear-gradient(180deg,#ef1a20,#C8090E);color:#fff !important;font:inherit;font-weight:800;font-size:1.12rem;letter-spacing:.01em;text-decoration:none;cursor:pointer;width:100%;box-shadow:0 8px 18px rgba(209,10,15,.4)}
+  .cso__btn:hover{filter:brightness(1.07)}
   .cso__btn[disabled]{opacity:.7;cursor:wait}
-  .cso__btn--alt{background:#011459}
-  .cso__fine{margin:.6rem 0 0;font-size:.72rem;line-height:1.45;color:var(--text-muted,#5a6b82)}
-  .cso__err{margin:.2rem 0 .5rem;color:#b4232a;font-weight:700;font-size:.92rem}
-  .cso__sub{margin:0 0 .9rem}
-  .cso__video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0b1f3a;margin-bottom:.9rem}
+  .cso__btn--alt{background:#fff;color:#011459 !important;box-shadow:none}
+  .cso__fine{margin:.7rem 0 0;font-size:.72rem;line-height:1.45;color:#aab7e0}
+  .cso__fine a{color:#fff}
+  .cso__err{margin:.2rem 0 .5rem;padding:.45rem .65rem;border-radius:6px;background:#fff;color:#b4232a;font-weight:700;font-size:.92rem}
+  .cso__done .cso__h{font-size:clamp(1.35rem,2.6vw,1.7rem)}
+  .cso__sub{margin:0 0 .9rem;color:#e6ebfa}
+  .cso__video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000c3a;margin-bottom:.9rem}
   .cso__video video{width:100%;height:100%;display:block;object-fit:cover}
   .cso__acts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-  .cso__intake{margin:.9rem 0 0;padding:.75rem .9rem;background:#fff;border:1px dashed #c9d3e0;border-radius:8px;font-size:.95rem}
+  .cso__intake{margin:.9rem 0 0;padding:.75rem .9rem;background:rgba(255,255,255,.08);border:1px dashed rgba(255,255,255,.35);border-radius:8px;font-size:.95rem;color:#e6ebfa}
+  .cso__intake a{color:#fff;font-weight:700}
   @media (max-width:640px){
-    .cso__card{padding:1.1rem 1rem}
-    .cso__ask,.cso--inline .cso__ask{grid-template-columns:1fr}
-    .cso__cover{width:110px;justify-self:start}
+    .cso__card{padding:1.4rem 1.1rem}
+    .cso__ask,.cso--inline .cso__ask{grid-template-columns:1fr;gap:1rem}
+    .cso__coverwrap{width:118px;justify-self:center;margin-top:0}
+    .cso__tag{display:none}
+    .cso__list{font-size:.97rem}
+    .cso__body{text-align:left}
     .cso__row,.cso__acts{grid-template-columns:1fr}
   }
 </style>
@@ -137,7 +157,7 @@ const phoneHref = site.phone.href;
         first: first, last: last, phone: phone, email: email,
         tool: 'cheat-sheet', site: location.hostname, page: location.pathname,
         source: 'Cheat Sheet — ' + location.hostname.replace(/^www\./, ''),
-        message: 'Requested the free Medicare Cheat Sheet on ' + location.pathname + ' (' + (root.classList.contains('cso--inline') ? 'mid-article' : 'end of page') + ')',
+        message: 'Requested the free Medicare Cheat Sheet on ' + location.pathname + ' (' + (root.dataset.place || (root.classList.contains('cso--inline') ? 'mid-article' : 'end of page')) + ')',
         tags: ['web-cheat-sheet'], consent: 'true', hp: String(d.get('hp') || '')
       };
       fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })

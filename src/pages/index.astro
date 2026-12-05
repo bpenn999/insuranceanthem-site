@@ -9,6 +9,7 @@ import ToolsPreview from '../components/ToolsPreview.astro';
 import Testimonials from '../components/Testimonials.astro';
 import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
+import CheatSheetOffer from '../components/CheatSheetOffer.astro';
 import PostCard from '../components/PostCard.astro';
 import site from '../config/site';
 import { homeFaqs } from '../data/faqs';
@@ -129,6 +130,8 @@ const faqSchema = {
 
   <!-- ── Trust bar ────────────────────────────────────────────────────── -->
   <TrustBar />
+
+  <CheatSheetOffer variant="end" id="cheat-sheet" place="home page" />
 
   <!-- ── Services ─────────────────────────────────────────────────────── -->
   <section class="section" data-caustics="0.42">
