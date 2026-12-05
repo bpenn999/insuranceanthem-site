@@ -336,6 +336,11 @@ const weekdays = [
     // booking, and tell the class engine (?r=registration id) so X moves the
     // card to Appointment Set and stops the no-show/replay texts.
     const qs = new URLSearchParams(location.search);
+    // ?first_name=&last_name=&phone=&email= prefill (cheat-sheet thank-you, 2026-12-05).
+    for (const [k, id] of [['first_name', 'bk-first'], ['last_name', 'bk-last'], ['phone', 'bk-phone'], ['email', 'bk-email']]) {
+      const v = qs.get(k); const el = document.getElementById(id) as HTMLInputElement | null;
+      if (v && el && !el.value) el.value = v.slice(0, 80);
+    }
     const classTopic = qs.get('topic') === 'webinar';
     // topic="rate-reset" (/medicare-supplement-quote/, 2026-11-19): label the booking and
     // carry the rate the visitor was just shown (window.__rateQuote, set by that page).

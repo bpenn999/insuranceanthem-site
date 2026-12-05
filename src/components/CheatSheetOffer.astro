@@ -1,0 +1,170 @@
+---
+/**
+ * CheatSheetOffer — the free Medicare Cheat Sheet, requested IN the page.
+ * Added 2026-12-05.
+ *
+ * Why: 28 days to 12/4 brought ~2,040 Google clicks and only ~8 organic bookings.
+ * The readers are researching (plan exits, IRMAA, PERACare); "book a call" is
+ * too big a first step, so they read and leave. This is the small step: name +
+ * phone → the cheat sheet by text and email, a thank-you video, then the booking
+ * offer. No popup, no interstitial (Google's mobile intrusive-interstitial rule),
+ * no third-party script.
+ *
+ * Lead path: /api/lead with source "Cheat Sheet — <host>" → lead.ts routes it to
+ * GOGURUX_CHEATSHEET_WEBHOOK_URL → X workflow (text + email delivery, Brian + Mar
+ * notify, opportunity, Mar call task).
+ *
+ * variant "inline": compact card placed mid-article. "end": full card after the
+ * article. intake: plan-ending pages also offer the Medicare intake form.
+ */
+import site from "../config/site";
+const intakeCfg = site.intake;
+
+interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string }
+const { variant = "end", intake = false, id = `cso-${variant}` } = Astro.props;
+const brand = "602Medicare";
+const pdf = "/guides/602medicare-medicare-cheat-sheet.pdf";
+const phone = site.phone.display;
+const phoneHref = site.phone.href;
+---
+<section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} id={id} aria-label="Free Medicare Cheat Sheet">
+  <div class="cso__card">
+    <div class="cso__ask" data-cso-ask>
+      <img class="cso__cover" src="/guides/cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, by Brian Penner" width="210" height="272" loading="lazy" decoding="async" />
+      <div class="cso__body">
+        <p class="cso__eyebrow">Free · 10-page PDF · 2027 edition</p>
+        <h2 class="cso__h">{variant === "inline" ? "Get the free Medicare Cheat Sheet" : "Want the short version? Get the free Medicare Cheat Sheet"}</h2>
+        <ul class="cso__list">
+          <li>Every deadline, including the ones that only open once</li>
+          <li>The penalties that last for life, and how to avoid them</li>
+          <li>Medicare Advantage vs. Medigap, side by side</li>
+          {variant === "end" && <li>The hidden gap most people miss: care at home</li>}
+        </ul>
+        <form class="cso__form" data-cso-form novalidate>
+          <div class="cso__row">
+            <label>First name<input name="first" autocomplete="given-name" required /></label>
+            <label>Last name<input name="last" autocomplete="family-name" required /></label>
+          </div>
+          <div class="cso__row">
+            <label>Mobile phone<input name="phone" type="tel" inputmode="tel" autocomplete="tel" required /></label>
+            <label>Email <span class="cso__opt">(optional)</span><input name="email" type="email" autocomplete="email" /></label>
+          </div>
+          <input type="text" name="hp" tabindex="-1" autocomplete="off" class="cso__hp" aria-hidden="true" />
+          <p class="cso__err" data-cso-err hidden></p>
+          <button type="submit" class="cso__btn">Text me the cheat sheet →</button>
+          <p class="cso__fine">We'll text and email it to you right away. By tapping the button, I agree that {brand} and its licensed agents may contact me at the number above by phone call or text message (including by automated means) or by email about Medicare. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out.</p>
+        </form>
+      </div>
+    </div>
+
+    <div class="cso__done" data-cso-done hidden>
+      <h2 class="cso__h" data-cso-thanks tabindex="-1">It's on its way.</h2>
+      <p class="cso__sub">Check your texts{" "}<span data-cso-em>and email</span> in the next minute. You can also open it right now.</p>
+      <div class="cso__video">
+        <video controls playsinline preload="none" poster="/video/cheat-sheet-thanks.jpg" width="1280" height="720">
+          <source src="/video/cheat-sheet-thanks.mp4" type="video/mp4" />
+          <track kind="captions" src="/video/cheat-sheet-thanks.vtt" srclang="en" label="English" default />
+        </video>
+      </div>
+      <div class="cso__acts">
+        <a class="cso__btn" href={pdf} target="_blank" rel="noopener" data-cta="cheat-sheet-download">Open my cheat sheet (PDF)</a>
+        <a class="cso__btn cso__btn--alt" href="/book/?format=phone&topic=cheat-sheet" data-cso-book data-cta="cheat-sheet-book">Book a free call with Brian →</a>
+      </div>
+      {intake && (
+        <p class="cso__intake">Already know you need a new plan? <a href={intakeCfg.url} target="_blank" rel="noopener" data-cta="cheat-sheet-intake">Fill out my Medicare intake form</a> (your doctors, prescriptions and pharmacy) and I'll have options ready before we talk.</p>
+      )}
+      <p class="cso__fine">Questions? Call or text <a href={phoneHref}>{phone}</a>. We do not offer every plan available in your area. Currently, we represent 7 organizations which offer 38 products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+  .cso[hidden],.cso [hidden]{display:none !important}
+  .cso{margin:2rem auto;max-width:860px;padding:0 1rem}
+  .cso--end{margin:2.5rem auto}
+  .cso__card{background:linear-gradient(180deg,#fff 0%,#EEF1F9 100%);border:1px solid var(--line,#e3e8ef);border-left:5px solid #011459;border-radius:14px;padding:1.3rem 1.4rem;box-shadow:0 8px 24px rgba(11,31,58,.08)}
+  .cso__ask{display:grid;grid-template-columns:150px 1fr;gap:1.3rem;align-items:start}
+  .cso--inline .cso__ask{grid-template-columns:120px 1fr}
+  .cso__cover{width:100%;height:auto;border-radius:6px;box-shadow:0 10px 22px rgba(11,31,58,.28);transform:rotate(-2deg);margin-top:.3rem}
+  .cso__eyebrow{margin:0 0 .25rem;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#A00A0E}
+  .cso__h{margin:0 0 .5rem;font-size:clamp(1.15rem,2.2vw,1.4rem);line-height:1.25}
+  .cso__list{margin:0 0 .9rem;padding-left:1.1rem;font-size:.98rem;line-height:1.45}
+  .cso__list li{margin:.15rem 0}
+  .cso__row{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;margin-bottom:.6rem}
+  .cso__form label{display:flex;flex-direction:column;gap:.2rem;font-size:.85rem;font-weight:700;color:var(--ink,#1b2440)}
+  .cso__form input{font:inherit;font-weight:400;font-size:1.05rem;min-height:48px;padding:.55rem .7rem;border:1.5px solid #c9d3e0;border-radius:8px;background:#fff}
+  .cso__form input:focus{outline:3px solid rgba(26,111,212,.35);border-color:#1a6fd4}
+  .cso__opt{font-weight:400;color:var(--text-muted,#5a6b82)}
+  .cso__hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+  .cso__btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:.7rem 1.3rem;border:0;border-radius:10px;background:#D10A0F;color:#fff !important;font:inherit;font-weight:800;font-size:1.08rem;text-decoration:none;cursor:pointer;width:100%}
+  .cso__btn:hover{filter:brightness(1.06)}
+  .cso__btn[disabled]{opacity:.7;cursor:wait}
+  .cso__btn--alt{background:#011459}
+  .cso__fine{margin:.6rem 0 0;font-size:.72rem;line-height:1.45;color:var(--text-muted,#5a6b82)}
+  .cso__err{margin:.2rem 0 .5rem;color:#b4232a;font-weight:700;font-size:.92rem}
+  .cso__sub{margin:0 0 .9rem}
+  .cso__video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#0b1f3a;margin-bottom:.9rem}
+  .cso__video video{width:100%;height:100%;display:block;object-fit:cover}
+  .cso__acts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+  .cso__intake{margin:.9rem 0 0;padding:.75rem .9rem;background:#fff;border:1px dashed #c9d3e0;border-radius:8px;font-size:.95rem}
+  @media (max-width:640px){
+    .cso__card{padding:1.1rem 1rem}
+    .cso__ask,.cso--inline .cso__ask{grid-template-columns:1fr}
+    .cso__cover{width:110px;justify-self:start}
+    .cso__row,.cso__acts{grid-template-columns:1fr}
+  }
+</style>
+
+<script is:inline>
+(function () {
+  document.querySelectorAll('[data-cso]').forEach(function (root) {
+    if (root.__cso) return; root.__cso = 1;
+    var form = root.querySelector('[data-cso-form]');
+    var err = root.querySelector('[data-cso-err]');
+    var btn = form.querySelector('button[type=submit]');
+    var label = btn.textContent;
+    function fail(m) { err.textContent = m; err.hidden = false; }
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var d = new FormData(form);
+      var first = String(d.get('first') || '').trim(), last = String(d.get('last') || '').trim();
+      var phone = String(d.get('phone') || '').trim(), email = String(d.get('email') || '').trim();
+      if (!first || !last) return fail('Please enter your first and last name.');
+      if (phone.replace(/\D/g, '').length < 10) return fail('Please enter a 10-digit mobile number so we can text it to you.');
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('That email doesn’t look right. Fix it or leave it blank.');
+      err.hidden = true; btn.disabled = true; btn.textContent = 'Sending…';
+      var payload = {
+        first: first, last: last, phone: phone, email: email,
+        tool: 'cheat-sheet', site: location.hostname, page: location.pathname,
+        source: 'Cheat Sheet — ' + location.hostname.replace(/^www\./, ''),
+        message: 'Requested the free Medicare Cheat Sheet on ' + location.pathname + ' (' + (root.classList.contains('cso--inline') ? 'mid-article' : 'end of page') + ')',
+        tags: ['web-cheat-sheet'], consent: 'true', hp: String(d.get('hp') || '')
+      };
+      fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })
+        .then(function (r) { if (!r.ok) throw new Error('lead ' + r.status); return r.json().catch(function () { return {}; }); })
+        .then(function () {
+          var id = 'cso-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+          try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Website cheat sheet' }, { eventID: 'lead-' + id }); } catch (x) {}
+          try { if (typeof window.__capi === 'function') window.__capi('Lead', 'lead-' + id, { email: email, phone: phone, first: first, last: last }, 'Website cheat sheet'); } catch (x) {}
+          var q = new URLSearchParams({ format: 'phone', topic: 'cheat-sheet', first_name: first, last_name: last, phone: phone });
+          if (email) q.set('email', email);
+          root.querySelector('[data-cso-book]').href = '/book/?' + q.toString();
+          if (!email) root.querySelector('[data-cso-em]').textContent = '';
+          var h = root.querySelector('[data-cso-thanks]');
+          h.textContent = 'Thanks, ' + first + '. It’s on its way.';
+          root.querySelector('[data-cso-ask]').hidden = true;
+          root.querySelector('[data-cso-done]').hidden = false;
+          // One request is enough: the other copy of the offer on this page says so too.
+          document.querySelectorAll('[data-cso]').forEach(function (o) { if (o !== root) o.hidden = true; });
+          h.focus({ preventScroll: true });
+          var r = root.getBoundingClientRect(); if (r.top < 0) root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          var v = root.querySelector('video'); if (v) { v.muted = false; v.play().catch(function () {}); }
+        })
+        .catch(function () {
+          btn.disabled = false; btn.textContent = label;
+          fail('Something went wrong sending that. Please call or text us at (602) 844-6002 and we’ll send it right over.');
+        });
+    });
+  });
+})();
+</script>

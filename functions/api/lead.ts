@@ -238,7 +238,9 @@ export const onRequest = async (context: Context): Promise<Response> => {
   // Medigap quiz leads carry the health answer in the source ("… — HEALTH YES"),
   // so a Yes can open a different X opportunity. Unset secrets fall back to the general hook.
   const medigap = payload.source.startsWith('Medigap Rate Check');
-  const webhook = (payload.source === '602 Medicare 101 Seminar' && env.GOGURUX_SEMINAR_WEBHOOK_URL)
+  // Free cheat-sheet form (CheatSheetOffer, 2026-12-05) → its own X delivery workflow.
+  const webhook = (payload.source.startsWith('Cheat Sheet') && env.GOGURUX_CHEATSHEET_WEBHOOK_URL)
+    || (payload.source === '602 Medicare 101 Seminar' && env.GOGURUX_SEMINAR_WEBHOOK_URL)
     || (medigap && (/HEALTH YES/.test(payload.source) ? env.GOGURUX_MEDIGAP_UW_WEBHOOK_URL : env.GOGURUX_MEDIGAP_WEBHOOK_URL))
     || env.GOGURUX_WEBHOOK_URL;
   if (!webhook) {

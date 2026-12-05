@@ -5,6 +5,7 @@ import Kinetic from '../components/Kinetic.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Faq from '../components/Faq.astro';
 import TurningSixtyFive from '../components/TurningSixtyFive.astro';
+import CheatSheetOffer from '../components/CheatSheetOffer.astro';
 import site, { abs } from '../config/site';
 
 /**
@@ -70,6 +71,8 @@ interface Props {
 const { frontmatter: d, headings = [], url } = Astro.props;
 
 const path = url?.endsWith('/') ? url : `${url ?? Astro.url.pathname}/`;
+const CSO_INTAKE = /(ending|leaving|exits?|discontinued|dropping|plan-ends|non-renew|terminat)/.test(path);
+const CSO_MOVE = `(function(){var t=document.getElementById('cso-mid-tpl'),a=document.querySelector('.post__body');if(!t||!a)return;var h=[].filter.call(a.querySelectorAll('h2'),function(x){return !x.closest('aside,details,[data-cso]')});if(h.length<3)return;h[2].parentNode.insertBefore(t.content.cloneNode(true),h[2]);})();`;
 
 const published = new Date(d.publishedAt);
 const updated = d.updatedAt ? new Date(d.updatedAt) : undefined;
@@ -191,6 +194,11 @@ if (d.faqs?.length) {
         <slot />
       </div>
 
+      <!-- Free cheat-sheet capture (2026-12-05): mid-article copy moved before the
+           body's 3rd <h2> pre-paint (below the fold); fewer than 3 → end copy only. -->
+      <template id="cso-mid-tpl"><CheatSheetOffer variant="inline" intake={CSO_INTAKE} id="cso-mid" /></template>
+      <script is:inline set:html={CSO_MOVE} />
+
       {
         d.faqs && d.faqs.length > 0 && (
           <section class="post__faq" aria-labelledby="post-faq-h">
@@ -226,6 +234,8 @@ if (d.faqs?.length) {
           <a href={site.consult.url}>confirm the current details</a>.
         </p>
       </aside>
+
+      <CheatSheetOffer variant="end" intake={CSO_INTAKE} />
 
       <TurningSixtyFive />
 

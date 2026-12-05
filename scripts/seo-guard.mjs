@@ -60,7 +60,9 @@ for (const [t, rels] of byTitle) if (rels.length > 1) errors.push(`DUPLICATE TIT
 const posts = pages.filter((p) => /^\/(blog|learn)\/[^/]+\/$/.test(p.rel));
 const words = (html) => {
   let s = (html.match(/<article[\s\S]*?<\/article>/i) || html.match(/<main[\s\S]*?<\/main>/i) || [html])[0];
-  s = s.replace(/<(script|style|form|nav)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ');
+  // Site-wide widgets (the cheat-sheet offer, 2026-12-05) are the same on every post; not post text.
+  s = s.replace(/<section[^>]*\bdata-cso\b[\s\S]*?<\/section>/gi, ' ');
+  s = s.replace(/<(script|style|form|nav|template)\b[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]+>/g, ' ');
   return decode(s).toLowerCase().match(/[a-z0-9$']+/g) || [];
 };
 const S = new Map();
