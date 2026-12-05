@@ -26,6 +26,7 @@
 import {
   attributionNote, isBot, readAttribution, reportConversion, type TrackEnv,
 } from '../../src/lib/attribution.ts';
+import { leadProfile } from '../../src/lib/lead-profile.ts';
 
 interface Env extends TrackEnv {
   /** GoGuruX inbound webhook. Secret — set in the Pages dashboard, never here. */
@@ -234,6 +235,8 @@ export const onRequest = async (context: Context): Promise<Response> => {
     source: clean(fields.source) || DEFAULT_SOURCE,
     notes: buildNotes(fields, attributionNote(attr)),
   };
+  // City/state/county from the ZIP + gender, tobacco, coverage → X contact fields (2026-12-05).
+  Object.assign(payload.contact, await leadProfile(fields));
 
   // Medigap quiz leads carry the health answer in the source ("… — HEALTH YES"),
   // so a Yes can open a different X opportunity. Unset secrets fall back to the general hook.

@@ -228,7 +228,7 @@ const hasSlot = Astro.slots.has("default");
     btn.disabled = true; btn.textContent = 'Sending…';
     var sum = summary();
     var payload = {
-      first: first, last: last, phone: phone, email: email, zip: a.zip,
+      first: first, last: last, phone: phone, email: email, zip: a.zip, gender: a.sex || '', tobacco_use: a.tobacco || '', marital_status: a.household === 'Yes' ? 'Married' : '', insurance: 'Medicare Supplement ' + (a.plan || '') + (/^\d+$/.test(a.pay || '') ? ' · $' + a.pay + '/mo' : ''),
       tool: 'medigap-rate-check', site: location.hostname, page: location.pathname + location.search,
       source: 'Medigap Rate Check — ' + root.dataset.site + (a.health === 'Yes' ? ' — HEALTH YES' : ' — Health clear'),
       message: (a.health === 'Yes' ? 'MEDIGAP RATE CHECK (HEALTH YES — check GI/underwriting options) — ' : 'MEDIGAP RATE CHECK — ') + sum,

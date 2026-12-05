@@ -157,7 +157,7 @@ const { brand, siteKey, phone, phoneHref, npn, endpoint = "/api/lead", fine = ""
     steps.contact.querySelector('[data-err]').hidden = true; btn.disabled = true; btn.textContent = 'Sending…';
     var sum = summary(), yes = a.health === 'Yes';
     fetch(root.dataset.endpoint, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({
-      first: first, last: last, phone: phone, email: email, zip: a.zip, tool: 'medigap-rate-check', site: location.hostname, page: location.pathname + location.search,
+      first: first, last: last, phone: phone, email: email, zip: a.zip, gender: a.sex || '', tobacco_use: a.tobacco || '', marital_status: a.household === 'Yes' ? 'Married' : '', insurance: 'Medicare Supplement ' + (a.plan || '') + (/^\d+$/.test(a.pay || '') ? ' · $' + a.pay + '/mo' : ''), tool: 'medigap-rate-check', site: location.hostname, page: location.pathname + location.search,
       source: 'Medigap Rate Check — ' + root.dataset.site + (yes ? ' — HEALTH YES' : ' — Health clear'),
       message: (yes ? 'MEDIGAP RATE CHECK (HEALTH YES — check GI/underwriting options) — ' : 'MEDIGAP RATE CHECK — ') + sum,
       tags: ['medigap-rate-check', 'medigap-rate-lead', yes ? 'medigap-uw-flag' : 'medigap-uw-clear'], consent: true, hp: String(d.get('hp') || '') }) })
