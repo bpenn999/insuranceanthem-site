@@ -520,6 +520,7 @@ for (const f of htmls) {
     ['new-river-az', 'New River'],
     ['sun-city-az', 'Sun City'],
     ['sun-city-west-az', 'Sun City West'],
+    ['surprise-az', 'Surprise'],
   ];
   console.log(`Service-area cities expected: ${CITIES.length}`);
 

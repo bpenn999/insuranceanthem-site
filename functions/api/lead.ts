@@ -34,6 +34,8 @@ interface Env extends TrackEnv {
   /** Seminar RSVPs (source "602 Medicare 101 Seminar") go to their own GoGuruX
    *  workflow, which sends the confirmation and the day-before reminder. Secret. */
   GOGURUX_SEMINAR_WEBHOOK_URL?: string;
+  /** In-article cheat-sheet capture (sources starting "Cheat Sheet") → its own X workflow. Secret. */
+  GOGURUX_CHEATSHEET_WEBHOOK_URL?: string;
   /** Medigap rate-check quiz (MedigapRateQuiz.astro, 12/2026): health screen all clear → this X workflow. */
   GOGURUX_MEDIGAP_WEBHOOK_URL?: string;
   /** …and health screen answered YES → its own X workflow / opportunity. */

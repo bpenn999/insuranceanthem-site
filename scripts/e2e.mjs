@@ -1370,6 +1370,7 @@ console.log('\nService area — city pages');
     { slug: 'new-river-az', city: 'New River', zip: '85087' },
     { slug: 'sun-city-az', city: 'Sun City', zip: '85351' },
     { slug: 'sun-city-west-az', city: 'Sun City West', zip: '85375' },
+    { slug: 'surprise-az', city: 'Surprise', zip: '85374' },
   ];
 
   // The hub first — every city has to be reachable from it.

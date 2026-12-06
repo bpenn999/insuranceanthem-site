@@ -553,10 +553,75 @@ export const locations: Location[] = [
     seeAlso: [
       { slug: 'sun-city-az', note: 'Sun City, built around Banner Boswell, with more households still approaching 65.' },
       { slug: 'peoria-az', note: 'Peoria, including Westbrook Village and Trilogy at Vistancia.' },
+      { slug: 'surprise-az', note: 'Surprise, next door, with Sun City Grand and the Abrazo and HonorHealth emergency rooms.' },
     ],
     reviewed: '2026-11-04',
     proximity:
       'About 31 miles by road from the Anthem office, at the west end of the area I cover. Phone reviews are the norm here; in person by arrangement.',
+  },
+  {
+    slug: 'surprise-az',
+    city: 'Surprise',
+    label: 'Surprise, AZ',
+    zips: ['85374', '85378', '85379', '85387', '85388'],
+    county: 'Maricopa County',
+    seoTitle: 'Medicare Agent in Surprise, AZ 85374',
+    bookTopic: 't65',
+    summary:
+      'Medicare help for Surprise, AZ: retiring off an employer plan, Sun City Grand and the other 55+ communities, and plans checked against Abrazo, HonorHealth and Banner.',
+    seoDescription:
+      'Medicare agent for Surprise, AZ: leaving an employer plan at 65, Sun City Grand, and plans checked against Abrazo, HonorHealth and Banner Del Webb.',
+    local: [
+      'Surprise is the only place on this list that is a full-sized city with retirement communities inside it, rather than a retirement community with a city around it. The 2020 Census counted 143,148 residents, and Census estimates now put the city near 167,000. Only about one resident in five is 65 or older, a smaller share than Bell Road at ten in the morning would suggest. The city\'s 56,000-plus households average 2.71 people, and the median household income is about $96,700. Put plainly, most people reaching Medicare in Surprise are still working, or were until recently, and an employer plan is often still part of the picture.',
+      'That makes the first Surprise question about timing, not plans. If you or your spouse still have coverage through current employment, Medicare.gov explains that you may be able to delay Part B, and that whether the job-based plan pays first or second depends partly on the size of the employer. Getting that wrong is expensive, because a Part B late-enrollment penalty lasts as long as you have Part B. When the job or the coverage ends, there is an eight-month Special Enrollment Period to sign up, and you will need your employer to confirm the coverage you had. Starting Part B at retirement, rather than automatically at 65, also starts your six-month Medigap Open Enrollment Period then, which is worth planning a few months ahead.',
+      'Retirement in Surprise is concentrated in a handful of age-qualified communities. Sun City Grand, which its own association describes as a 55+ community, has 9,550 houses and 252 condos, with its recreation centers along Remington Drive and four golf courses. Arizona Traditions, Sun Village and the newer Heritage at Asante add a few thousand more homes, and Happy Trails on Bell Road fills with park-model and RV owners each winter. Those households have more in common with their Sun City West neighbors than with the rest of Surprise. They are long retired and often here only part of the year, so the Supplement-or-Advantage decision usually starts with the calendar, not the paycheck.',
+      'Hospital care is easy to misread here. Abrazo Surprise Hospital, at Bell Road and Loop 303, is what Abrazo calls a neighborhood hospital: a 24-hour emergency department with 13 exam rooms and eight inpatient beds. HonorHealth runs a 24-hour emergency department with urgent care on Waddell Road, and Banner\'s full-sized Del E. Webb Medical Center is about three miles away in Sun City West. That is three health systems within a short drive, and Medicare Advantage networks are built system by system. A Medicare Advantage plan has to cover a true emergency at any hospital, in network or not. A stay after the emergency, a transfer and every follow-up visit are network questions, though. The useful check is not only whether your doctor takes the plan, but which hospital you would be admitted to, and whether the plan covers that one too.',
+      'Surprise also has a VA clinic in town. The Phoenix VA\'s Northwest VA Clinic on Grand Avenue offers primary care, geriatrics, audiology, lab work and mental health care, and Census estimates count about 12,800 veterans in the city. For a veteran who gets most routine care at that clinic, Medicare mainly has to cover what happens outside it: the Abrazo or Banner admission, the outside specialist, the ambulance. That changes which trade-offs make sense. A narrower network can be easier to live with when the VA carries the routine visits, while a veteran who rarely uses the VA needs Medicare built as the main coverage. Retired military households near Luke Air Force Base, about ten miles south, also have TRICARE For Life to fit in. The Glendale page covers that.',
+    ],
+    faqs: [
+      {
+        q: 'I am 64 and still working in Surprise. Do I have to sign up for Part B at 65?',
+        a: 'Not necessarily. If you have health coverage through your own or your spouse\'s current employment, you may be able to delay Part B without a penalty, but the answer depends on the size of the employer and on whether that plan pays before or after Medicare. Delaying when you should not have carries a penalty that lasts as long as you have Part B. Most people should take premium-free Part A at 65 either way, unless they are contributing to an HSA. This is the conversation I would have with you about four months before your birthday.',
+      },
+      {
+        q: 'If I go to the Abrazo or HonorHealth emergency room in Surprise, will my plan cover it?',
+        a: 'For a true emergency, yes. Medicare Advantage plans must cover emergency care at any hospital, in network or not, and Original Medicare covers it anywhere. What the network decides is what happens next: an admission, a transfer to a larger hospital such as Banner Del E. Webb, and your follow-up visits. Before choosing a plan, check which of those hospitals and which of your doctors are in its network for the coming year.',
+      },
+      {
+        q: 'We live in Sun City Grand and spend summers out of state. What should we look at?',
+        a: 'Start with how many months you are away and where you get care while you are gone. Most Advantage plans here build their networks around Maricopa County and cover you elsewhere mainly for emergencies and urgent care, while Original Medicare with a Supplement works with any provider in the country that accepts Medicare. If you are already on an Advantage plan and thinking about switching, find out first whether a Supplement insurer will accept you, because outside your Medigap Open Enrollment Period it can usually ask health questions.',
+      },
+      {
+        q: 'Can I keep using the Northwest VA Clinic if I join a Medicare Advantage plan?',
+        a: 'Yes. VA health care and Medicare are separate, and joining a Medicare plan does not end your VA eligibility. The VA does not bill Medicare, so each covers its own care: the clinic on Grand Avenue under your VA benefits, and outside hospitals and doctors under Medicare. The plan to pick depends on how your care splits between the two, which is easiest to sort out with your VA and outside providers listed side by side.',
+      },
+      {
+        q: 'Will you meet me in Surprise, or is it all by phone?',
+        a: 'Most Surprise reviews are done by phone or video, because the office is in Anthem, about 35 miles away by way of Loop 303. In-person meetings are available by arrangement. Either way the review covers the same things: your doctors, your prescriptions, your pharmacy, and whether an employer plan or a part-year schedule changes what fits.',
+      },
+    ],
+    sources: [
+      { label: 'Census QuickFacts: Surprise city, Arizona', url: 'https://www.census.gov/quickfacts/fact/table/surprisecityarizona/PST045224' },
+      { label: 'Working past 65: delaying Part B with job-based coverage', url: 'https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65' },
+      { label: 'Special Enrollment Periods, including after job-based coverage ends', url: 'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods' },
+      { label: 'Emergency department services', url: 'https://www.medicare.gov/coverage/emergency-department-services' },
+      { label: 'VA health care and Medicare or other insurance', url: 'https://www.va.gov/resources/va-health-care-and-other-insurance/' },
+    ],
+    localSources: [
+      { label: 'Abrazo Surprise Hospital (Abrazo Health)', url: 'https://www.abrazohealth.com/locations/detail/abrazo-surprise-hospital' },
+      { label: 'HonorHealth Complete Care, Surprise', url: 'https://www.honorhealth.com/locations/urgent-care/honorhealth-complete-care/surprise' },
+      { label: 'Banner Del E. Webb Medical Center (Banner Health)', url: 'https://www.bannerhealth.com/locations/sun-city-west/banner-del-e-webb-medical-center' },
+      { label: 'Northwest VA Clinic (Phoenix VA Health Care System)', url: 'https://www.va.gov/phoenix-health-care/locations/northwest-va-clinic/' },
+      { label: 'Sun City Grand community association', url: 'https://livegrandaz.com/' },
+    ],
+    seeAlso: [
+      { slug: 'sun-city-west-az', note: 'Sun City West, next door, built around Banner Del E. Webb and its part-year households.' },
+      { slug: 'peoria-az', note: 'Peoria to the east, including Vistancia and the north Peoria corridor.' },
+      { slug: 'glendale-az', note: 'Glendale, for TRICARE For Life and the Luke Air Force Base retirees.' },
+    ],
+    reviewed: '2026-12-06',
+    proximity:
+      'About 35 miles by road from the Anthem office, most of it on Loop 303, so Surprise reviews are usually by phone or video. In person by arrangement.',
   },
 ];
 
