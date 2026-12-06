@@ -188,6 +188,11 @@ console.log('\nAPI — /api/lead relay (mocked upstream)');
     const realError = console.error;
     const logged = [];
     globalThis.fetch = async (url, init) => {
+      // ZIP → city/state/county enrichment (src/lib/lead-profile.ts, 12/5) is a
+      // lookup, not the relay: answer "no data" offline and don't count it.
+      if (/zippopotam\.us|geocoding\.geo\.census\.gov/.test(String(url))) {
+        return new Response('{}', { status: 404 });
+      }
       sent.push({ url: String(url), init });
       return upstream();
     };
