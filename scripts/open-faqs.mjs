@@ -7,8 +7,8 @@
  * see the answer without a tap. Done here rather than in source so the daily blog writers
  * can keep emitting plain <details> and still ship open.
  *
- * Skipped: <details> whose <summary> mentions "transcript" — long video transcripts stay
- * collapsible on purpose.
+ * Skipped: <details> whose <summary> mentions "transcript" (long video transcripts stay
+ * collapsible on purpose) and any <details> inside a <script> (JS-built widgets).
  *
  * Shared copy: ~/Claude/Projects/open-faqs.mjs (used by MOM, NM and 602).
  */
@@ -39,6 +39,8 @@ for (const f of walk(DIST)) {
     const ahead = html.slice(offset, offset + tag.length + 400);
     const summary = (ahead.match(/<summary[^>]*>([\s\S]*?)<\/summary>/) || [, ''])[1];
     if (/transcript/i.test(summary)) { kept++; return tag; }
+    // Markup inside a <script> (JS-built widgets such as plan lists) is left alone.
+    if (html.lastIndexOf('<script', offset) > html.lastIndexOf('</script>', offset)) { kept++; return tag; }
     if (/\bdata-faq-open\b/.test(attrs)) return tag;
     const clean = attrs.replace(/\sopen(=("[^"]*"|'[^']*'|[^\s>]*))?(?=[\s>]|$)/g, '');
     changed++;
