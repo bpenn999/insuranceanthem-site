@@ -16,13 +16,16 @@ case "$cmd" in
     q=$(python3 -c 'import sys,urllib.parse;print(urllib.parse.quote(sys.argv[1]))' "${3:?query}"); i="${4:-0}"
     code=$(curl -s -m 40 -o "$tmp/$slug.jpg" -w '%{http_code} %{content_type}' "https://medicareonmain.com/api/blog-hero?q=$q&w=1200&i=$i")
     case "$code" in "200 image/"*) ;; *) echo "FAILED: $code"; exit 1;; esac
+    # Resize BEFORE the duplicate check: saved photos are resized, so a raw download never
+    # byte-matches one (that gap let 29 posts reuse photos, fixed 12/7).
+    sips -z 630 1200 "$tmp/$slug.jpg" >/dev/null
     if d=$(dupe "$tmp/$slug.jpg"); then echo "DUPLICATE of $d — change the words or the index"; exit 2; fi
     echo "candidate: $tmp/$slug.jpg — look at it before keeping" ;;
   keep)
     if d=$(dupe "$tmp/$slug.jpg"); then echo "DUPLICATE of $d"; exit 2; fi
     out="public/blog/$slug-photo.jpg"
     [ -e "$out" ] && { echo "$out exists — never overwrite; use a new slug"; exit 3; }
-    cp "$tmp/$slug.jpg" "$out"; sips -z 630 1200 "$out" >/dev/null
+    cp "$tmp/$slug.jpg" "$out"
     echo "saved $out ($(stat -f %z "$out") bytes) → image: /blog/$slug-photo.jpg" ;;
   *) echo "usage: try|keep"; exit 64 ;;
 esac
