@@ -7,8 +7,8 @@ summary: 'Plenty of north Peoria retirees picked Arizona partly because Mayo Cli
 category: Medicare Advantage
 publishedAt: 2026-10-18
 readMinutes: 8
-image: /blog/does-mayo-clinic-arizona-accept-medicare-advantage-photo.jpg
-imageAlt: 'A gray-haired couple in matching beige sweaters sit at a marble table with a laptop and notebooks, the woman typing while the man watches.'
+image: /blog/does-mayo-clinic-arizona-accept-medicare-advantage-v2-photo.jpg
+imageAlt: 'Modern hospital buildings under a blue sky.'
 faqs:
   - q: Does Mayo Clinic Arizona accept Medicare Advantage?
     a: For most plans, no. Mayo Clinic says it does not accept Medicare Advantage plans it has no contract with, and it describes itself as out of network for most of them. In Arizona the plans people buy on their own during open enrollment are generally not contracted. Some employer and retirement-system group plans have their own arrangement, so a retiree in one of those should ask the plan administrator directly.

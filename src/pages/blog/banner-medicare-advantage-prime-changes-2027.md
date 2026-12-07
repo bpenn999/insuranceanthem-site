@@ -7,8 +7,8 @@ summary: 'Banner Medicare Advantage Prime is staying in Maricopa County for 2027
 category: Medicare Advantage
 publishedAt: 2026-11-22
 readMinutes: 9
-image: /blog/banner-medicare-advantage-prime-changes-2027-photo.jpg
-imageAlt: 'A dirt trail with stone steps winds between tall saguaro cactus and desert brush toward sunlit rocky hills under a cloudy sky.'
+image: /blog/banner-medicare-advantage-prime-changes-2027-v2-photo.jpg
+imageAlt: 'A smiling older couple sits close together at a table with paperwork in front of them.'
 faqs:
   - q: Is Banner Medicare Advantage Prime changing in 2027?
     a: Yes, although the plan is not ending. Banner's 2027 Annual Notice of Change keeps the $0 monthly plan premium and the $2,995 in-network out-of-pocket maximum. It raises the specialist copay from $15 to $35, the emergency room copay from $120 to $150 and the deductible for Tier 3 to 5 drugs from $440 to $540. Physical, occupational and speech therapy go from $0 to $20 a visit. Prescription hearing aids, the hearing aid fitting benefit, routine chiropractic visits and the healthy food and utility benefits for chronically ill members are no longer covered, and the eyewear allowance drops from $250 to $100.

@@ -7,8 +7,8 @@ summary: "Your Medicare card, your plan and your doctors stay exactly as they ar
 category: Planning
 publishedAt: 2026-10-28
 readMinutes: 8
-image: /blog/what-happens-to-my-medicare-when-my-spouse-dies-photo.jpg
-imageAlt: 'A woman with long grey hair and a tan sweater leans on a kitchen counter in afternoon light, reading a booklet beside a cut pomegranate.'
+image: /blog/what-happens-to-my-medicare-when-my-spouse-dies-v2-photo.jpg
+imageAlt: 'An older woman with gray hair gazes thoughtfully out of frame.'
 faqs:
   - q: Does my Medicare change when my husband or wife dies?
     a: Your own Medicare does not. Part A, Part B and any plan you are enrolled in, whether a Medigap policy, a Medicare Advantage plan or a Part D plan, are in your name alone and carry on unchanged. What can change is coverage you had through your spouse, such as a plan from their employer, and later your premium, if your income puts you over the single-filer IRMAA line.

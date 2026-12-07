@@ -7,8 +7,8 @@ summary: 'Every Plan G sold in Arizona pays for exactly the same things, because
 category: Medicare Supplement
 publishedAt: 2026-11-28
 readMinutes: 8
-image: /blog/is-plan-g-the-same-with-every-company-arizona-photo.jpg
-imageAlt: 'A woman with long gray-blond hair and glasses reads the small print on a product label while sitting at a wooden counter.'
+image: /blog/is-plan-g-the-same-with-every-company-arizona-v2-photo.jpg
+imageAlt: 'Two men in an office compare printed documents across a desk.'
 faqs:
   - q: Is Plan G the same with every insurance company?
     a: Yes, for the benefits. Medicare Supplement plans are standardized by federal law, and Medicare.gov says the benefits in each lettered plan are the same no matter which insurance company sells it. A Plan G from one company pays the same share of the same Medicare-approved bills as a Plan G from any other company. Arizona uses the standard federal plans, so this holds for every Plan G sold here. Only Massachusetts, Minnesota and Wisconsin use their own versions.

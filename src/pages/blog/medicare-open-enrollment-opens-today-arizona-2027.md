@@ -7,8 +7,8 @@ summary: 'Enrollment for 2027 opened this morning across Maricopa and Yavapai co
 category: Enrollment
 publishedAt: 2026-10-15
 readMinutes: 8
-image: /blog/medicare-open-enrollment-opens-today-arizona-2027-photo.jpg
-imageAlt: 'A gray-haired man in glasses and a pink shirt sits with his arm around a smiling woman at a white table with paperwork and a pen in front of them.'
+image: /blog/medicare-open-enrollment-opens-today-arizona-2027-v2-photo.jpg
+imageAlt: 'A hand circles a date on a paper calendar with a red marker.'
 faqs:
   - q: When does Medicare open enrollment start and end for 2027?
     a: It opened October 15, 2026 and closes December 7, 2026. Anything you change takes effect January 1, 2027, and Medicare.gov says the plan must receive your enrollment request by December 7. The dates are national; Arizona has no separate window and nothing in Maricopa County runs on a different calendar.

@@ -8,8 +8,8 @@ category: Medicare Advantage
 publishedAt: 2026-11-06
 updatedAt: 2026-12-03
 readMinutes: 7
-image: /blog/how-many-people-losing-medicare-advantage-plan-arizona-2027-photo.jpg
-imageAlt: 'A smiling older woman in a red top and glasses reads a sheet of paper with a white-haired man in a navy jacket on a sofa.'
+image: /blog/how-many-people-losing-medicare-advantage-plan-arizona-2027-v2-photo.jpg
+imageAlt: 'Aerial view of a sprawling suburban neighborhood stretching toward distant mountains.'
 faqs:
   - q: How many people are losing their Medicare Advantage plans in 2027?
     a: KFF estimates 3.1 million people in Medicare Advantage drug plans, about 2.8 million of them in general-enrollment plans and 300,000 in Special Needs Plans, will have their plan terminated at the end of 2026. Another 1.2 million are in stand-alone drug plans that are ending, for 4.3 million in total. In Arizona, matching CMS files gives about 26,300 people in Advantage plans and about 6,400 in a drug plan.

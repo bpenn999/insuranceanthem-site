@@ -7,8 +7,8 @@ summary: 'CMS published the 2027 Part A hospital figures in the Federal Register
 category: Original Medicare
 publishedAt: 2026-11-19
 readMinutes: 8
-image: /blog/medicare-part-a-deductible-every-hospital-stay-2027-photo.jpg
-imageAlt: 'A rocky dirt trail with stone steps winds between tall saguaro cactus and desert brush toward sunlit hills under a cloudy evening sky.'
+image: /blog/medicare-part-a-deductible-every-hospital-stay-2027-v2-photo.jpg
+imageAlt: 'A doctor and a nurse holding a blue folder talk beside a patient resting in a hospital bed.'
 faqs:
   - q: Do you have to pay the Medicare Part A deductible every time you go to the hospital?
     a: No. Under Original Medicare the Part A deductible is charged once per benefit period. A benefit period starts the day you are admitted as an inpatient and ends after you have gone 60 days in a row without inpatient hospital care or skilled nursing care. If you are readmitted before those 60 days are up, you are still in the same benefit period and do not pay the deductible again.

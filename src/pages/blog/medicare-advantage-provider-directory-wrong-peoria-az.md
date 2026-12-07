@@ -7,8 +7,8 @@ summary: 'CMS has just proposed the first real penalty for a wrong Medicare Adva
 category: Medicare Advantage
 publishedAt: 2026-10-22
 readMinutes: 8
-image: /blog/medicare-advantage-provider-directory-wrong-peoria-az-photo.jpg
-imageAlt: 'A smiling woman with blond hair and dark glasses talks on her phone while using a laptop at a black table, a paper coffee cup beside her.'
+image: /blog/medicare-advantage-provider-directory-wrong-peoria-az-v2-photo.jpg
+imageAlt: 'An older woman in glasses and a red jacket holds a phone to her ear with a worried hand on her forehead.'
 faqs:
   - q: Are Medicare Advantage provider directories accurate?
     a: Often not. The last nationwide review CMS published, covering November 2017 to July 2018, found that 48.74% of the provider locations it checked had at least one error, such as a doctor not at the listed address, a wrong phone number, or a doctor listed as taking new patients who was not. Individual plans ranged from under 5% to over 90%. CMS has not published a newer review of the same kind, which is part of why Congress passed the REAL Health Providers Act.

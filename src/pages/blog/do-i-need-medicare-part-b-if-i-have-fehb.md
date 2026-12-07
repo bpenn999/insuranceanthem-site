@@ -7,8 +7,8 @@ summary: 'Federal retirees are the one group for whom Part B at 65 is a genuine 
 category: Enrollment
 publishedAt: 2026-11-10
 readMinutes: 9
-image: /blog/do-i-need-medicare-part-b-if-i-have-fehb-photo.jpg
-imageAlt: 'An older man in a pink shirt and glasses sits with his arm around a gray-haired woman at a white table with forms and a pen in front of them.'
+image: /blog/do-i-need-medicare-part-b-if-i-have-fehb-v2-photo.jpg
+imageAlt: 'Looking up at the stone columns of a large government building.'
 faqs:
   - q: Do federal retirees need Medicare Part B?
     a: Not to keep their coverage. A Federal Employees Health Benefits plan continues to cover an annuitant who declines Part B, so for a federal retiree Part B is a cost-versus-benefit decision rather than a requirement. Postal retirees are different. Under the Postal Service Health Benefits program, annuitants who retire after January 1, 2025 must be enrolled in Part B to carry PSHB into retirement, unless an exception applies.

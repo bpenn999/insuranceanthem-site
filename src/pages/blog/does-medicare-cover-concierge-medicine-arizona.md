@@ -7,8 +7,8 @@ summary: 'Medicare never pays the yearly retainer a concierge practice charges, 
 category: Coverage
 publishedAt: 2026-11-17
 readMinutes: 8
-image: /blog/does-medicare-cover-concierge-medicine-arizona-photo.jpg
-imageAlt: 'A gray-haired woman and a man in a pink shirt sit on a teal sofa while a man in a shirt and tie points to a printed document he is holding.'
+image: /blog/does-medicare-cover-concierge-medicine-arizona-v2-photo.jpg
+imageAlt: 'A smiling doctor in a white coat talks with a patient across her desk in a bright exam office.'
 faqs:
   - q: Does Medicare cover concierge medicine?
     a: Medicare does not pay the membership fee, ever. Medicare.gov is explicit that you pay all costs for non-covered services, including the concierge membership fee. If the concierge doctor still participates in Medicare, the covered parts of your care, such as office visits, lab work and your yearly wellness visit, are still billed to Medicare and paid under the normal rules. If the doctor has opted out of Medicare, Medicare pays nothing for anything that doctor does, outside emergencies.

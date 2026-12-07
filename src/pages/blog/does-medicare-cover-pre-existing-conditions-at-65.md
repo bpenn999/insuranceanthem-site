@@ -7,8 +7,8 @@ summary: 'Medicare never asks about your health history, and neither do Part D d
 category: Turning 65
 publishedAt: 2026-11-29
 readMinutes: 8
-image: /blog/does-medicare-cover-pre-existing-conditions-at-65-photo.jpg
-imageAlt: 'Two gray-haired women hug and smile on a green sofa beside a small white table holding an open laptop and papers.'
+image: /blog/does-medicare-cover-pre-existing-conditions-at-65-v2-photo.jpg
+imageAlt: 'A blood pressure monitor on the wrist of a person resting in a chair.'
 faqs:
   - q: Does Medicare cover pre-existing conditions?
     a: Yes. Original Medicare, Part A and Part B, does not ask about your health and has no waiting period for conditions you already have. A diagnosis you carried into 65 is covered on the same terms as one that shows up the following year. Standalone Part D drug plans and Medicare Advantage plans also enroll you without health questions.

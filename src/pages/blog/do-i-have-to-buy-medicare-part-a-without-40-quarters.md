@@ -7,8 +7,8 @@ summary: "Short of the 40 work quarters that make Part A premium-free, you are n
 category: Enrollment
 publishedAt: 2026-11-19
 readMinutes: 8
-image: /blog/do-i-have-to-buy-medicare-part-a-without-40-quarters-photo.jpg
-imageAlt: 'An older man with a white beard and glasses sits at a white table beside a laptop and a coffee cup, reading through a stack of papers.'
+image: /blog/do-i-have-to-buy-medicare-part-a-without-40-quarters-v2-photo.jpg
+imageAlt: 'A woman in a pink blazer checks her phone at a desk beside an open laptop.'
 faqs:
   - q: Do I have to buy Medicare Part A if I don't have 40 quarters?
     a: No. Nobody is required to buy premium Part A. But if you skip it you cannot join a Medicare Advantage plan or buy a Medigap policy, because both require Part A and Part B, and you will owe a 10 percent late penalty if you buy it later outside a special enrollment period. If you do buy Part A, Medicare requires you to take Part B too.

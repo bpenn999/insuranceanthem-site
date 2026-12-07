@@ -7,8 +7,8 @@ summary: 'Original Medicare covers a second opinion before non-emergency surgery
 category: Coverage
 publishedAt: 2026-11-29
 readMinutes: 7
-image: /blog/does-medicare-pay-for-a-second-opinion-peoria-az-photo.jpg
-imageAlt: 'A dirt hiking trail with stone steps winds between tall saguaro cactuses and desert brush toward sunlit rocky hills under a cloudy sky.'
+image: /blog/does-medicare-pay-for-a-second-opinion-peoria-az-v2-photo.jpg
+imageAlt: 'A doctor points to spine X-rays on a light board while a patient looks on.'
 faqs:
   - q: Does Medicare pay for a second opinion?
     a: Yes. Medicare Part B covers a second opinion before medically necessary surgery that is not an emergency. After the Part B deductible you pay 20% of the Medicare-approved amount. If the second doctor orders more tests, Medicare covers them the same way it covers any other medically necessary test.

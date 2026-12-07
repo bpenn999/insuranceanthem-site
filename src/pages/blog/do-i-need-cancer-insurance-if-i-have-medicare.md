@@ -7,8 +7,8 @@ summary: 'State insurance regulators put it plainly: if you have Medicare and wa
 category: Coverage
 publishedAt: 2026-11-09
 readMinutes: 9
-image: /blog/do-i-need-cancer-insurance-if-i-have-medicare-photo.jpg
-imageAlt: 'Hikers in silhouette climb a desert ridge lined with ocotillo as the sun sets in gold behind a range of mountains.'
+image: /blog/do-i-need-cancer-insurance-if-i-have-medicare-v2-photo.jpg
+imageAlt: 'A caregiver in scrubs rests a hand on a man''s shoulder.'
 faqs:
   - q: Is cancer insurance worth it for seniors on Medicare?
     a: For most people with Original Medicare and a Medigap Plan G, no, because the supplement already pays the 20% Part B coinsurance on chemotherapy, radiation and infusions. It is worth a closer look for someone on a Medicare Advantage plan with a high in-network out-of-pocket limit, or for anyone who wants cash for the costs Medicare never pays, such as travel and lodging near a treatment center. It is education, not advice; a licensed agent can run the numbers on your own plan.

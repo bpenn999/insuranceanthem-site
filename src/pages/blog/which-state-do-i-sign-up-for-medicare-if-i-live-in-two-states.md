@@ -7,8 +7,8 @@ summary: 'A lot of people turn 65 during a Peoria winter with a house somewhere 
 category: Enrollment
 publishedAt: 2026-10-13
 readMinutes: 8
-image: /blog/which-state-do-i-sign-up-for-medicare-if-i-live-in-two-states-photo.jpg
-imageAlt: 'A straight two-lane highway runs across red Arizona desert toward sandstone buttes under a blue sky with scattered clouds.'
+image: /blog/which-state-do-i-sign-up-for-medicare-if-i-live-in-two-states-v2-photo.jpg
+imageAlt: 'A pickup towing a camper and a motorhome travel a two-lane highway toward mountains.'
 faqs:
   - q: Can you have Medicare in two states?
     a: You have one Medicare, and Parts A and B work in every state. What you cannot have is two plan menus. A Medicare Advantage or Part D plan is tied to one permanent address, so a winter home in Peoria does not let you hold an Arizona plan and a second plan back home.

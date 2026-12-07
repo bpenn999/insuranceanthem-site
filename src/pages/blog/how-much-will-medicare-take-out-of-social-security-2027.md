@@ -7,8 +7,8 @@ summary: 'CMS published the 2027 Part B premium on November 17, and for most ret
 category: IRMAA
 publishedAt: 2026-11-18
 readMinutes: 8
-image: /blog/how-much-will-medicare-take-out-of-social-security-2027-photo.jpg
-imageAlt: 'A hand taps the keys of a black calculator on a wooden table next to a fanned stack of hundred-dollar bills and an open notebook.'
+image: /blog/how-much-will-medicare-take-out-of-social-security-2027-v2-photo.jpg
+imageAlt: 'A couple goes over bills and a calculator together at their kitchen table.'
 faqs:
   - q: How much is taken out of Social Security for Medicare in 2027?
     a: For most people, the standard Part B premium of $209.40 a month, which CMS announced on November 17, 2026. That is $6.50 more than the $202.90 withheld in 2026. If your 2025 modified adjusted gross income was above $112,000 as a single filer or $224,000 filing jointly, Part B is $293.10 to $711.80 instead, and a separate Part D surcharge of $15.40 to $96.40 is also withheld. Any Part D or Medicare Advantage plan premium you asked to have deducted comes out as well.

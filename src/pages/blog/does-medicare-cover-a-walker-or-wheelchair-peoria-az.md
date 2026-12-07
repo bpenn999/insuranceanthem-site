@@ -7,8 +7,8 @@ summary: 'A walker, a rollator and a manual wheelchair are covered durable medic
 category: Coverage
 publishedAt: 2026-11-23
 readMinutes: 8
-image: /blog/does-medicare-cover-a-walker-or-wheelchair-peoria-az-photo.jpg
-imageAlt: 'A young man steadies a folding walker as an older man in a cap and flannel shirt steps out of a silver SUV on a sunny suburban street.'
+image: /blog/does-medicare-cover-a-walker-or-wheelchair-peoria-az-v2-photo.jpg
+imageAlt: 'An older couple on a garden path, one using a rolling walker, the other pointing ahead.'
 faqs:
   - q: Does Medicare pay for a walker?
     a: Yes. A standard walker and a rollator (a wheeled walker with a seat and hand brakes) are durable medical equipment under Part B. Your doctor has to order it for use in your home, and it has to come from a supplier enrolled in Medicare. After the Part B deductible you pay 20% of the Medicare-approved amount, provided the supplier accepts assignment.

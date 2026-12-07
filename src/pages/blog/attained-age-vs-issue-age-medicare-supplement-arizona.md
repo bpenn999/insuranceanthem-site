@@ -7,8 +7,8 @@ summary: 'A Medicare Supplement is priced one of three ways, and at 65 the cheap
 category: Turning 65
 publishedAt: 2026-11-07
 readMinutes: 7
-image: /blog/attained-age-vs-issue-age-medicare-supplement-arizona-photo.jpg
-imageAlt: 'A hiker with a green backpack and trekking poles walks a rocky trail through green Sonoran desert scrub and saguaros toward distant mountains.'
+image: /blog/attained-age-vs-issue-age-medicare-supplement-arizona-v2-photo.jpg
+imageAlt: 'An older man holds two cupcakes with 6 and 5 candles in front of a birthday banner.'
 faqs:
   - q: What is the difference between attained age and issue age Medicare Supplement?
     a: An attained-age policy is priced on your current age, so the premium goes up as you get older, on top of any increases for inflation or claims. An issue-age policy is priced on the age you were when you bought it, so it does not rise because of birthdays, although it can still rise for inflation and other reasons. Issue-age usually costs more at 65 and less later.

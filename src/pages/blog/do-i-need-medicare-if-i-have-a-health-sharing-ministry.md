@@ -7,8 +7,8 @@ summary: 'Plenty of early retirees and self-employed households in north Peoria 
 category: Turning 65
 publishedAt: 2026-11-17
 readMinutes: 8
-image: /blog/do-i-need-medicare-if-i-have-a-health-sharing-ministry-photo.jpg
-imageAlt: 'Two pale gray cluster mailboxes stand on a concrete pad beside a sidewalk, in front of a weathered wooden fence and green lawn in late-afternoon light.'
+image: /blog/do-i-need-medicare-if-i-have-a-health-sharing-ministry-v2-photo.jpg
+imageAlt: 'A full church congregation seated in pews facing the front.'
 faqs:
   - q: Do I need Medicare if I have a health sharing ministry?
     a: Yes, in practice. A health sharing ministry is not insurance and it is not a group health plan through current employment, so it does not let you delay Part B without a penalty. If you skip Part B during your Initial Enrollment Period, you can only sign up later in the January to March General Enrollment Period, and the Part B premium goes up 10% for each full 12 months you went without it, for as long as you have Part B.

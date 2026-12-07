@@ -7,8 +7,8 @@ summary: 'Medicare has paid for continuous glucose monitors under Part B since 2
 category: Coverage
 publishedAt: 2026-11-15
 readMinutes: 8
-image: /blog/does-medicare-cover-a-continuous-glucose-monitor-peoria-az-photo.jpg
-imageAlt: 'A rocky dirt trail with stone steps winds between tall saguaro cactus and desert brush toward sunlit red hills under a cloudy sky.'
+image: /blog/does-medicare-cover-a-continuous-glucose-monitor-peoria-az-v2-photo.jpg
+imageAlt: 'Two hands hold a blood glucose meter against a purple background.'
 faqs:
   - q: Does Medicare cover continuous glucose monitors?
     a: Yes. Original Medicare covers a continuous glucose monitor and its sensors under Part B as durable medical equipment when you have diabetes, your treating practitioner orders it, you or a caregiver have been trained to use it, and you either use insulin or have a history of problematic low blood sugar. After the Part B deductible you pay 20% of the Medicare-approved amount, provided the supplier accepts assignment.

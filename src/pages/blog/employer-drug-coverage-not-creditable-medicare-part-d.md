@@ -7,8 +7,8 @@ summary: 'The one-page notice from HR that says your drug coverage is "non-credi
 category: Part D
 publishedAt: 2026-11-08
 readMinutes: 9
-image: /blog/employer-drug-coverage-not-creditable-medicare-part-d-photo.jpg
-imageAlt: 'A bald man in glasses and a checked button-down shirt works at a laptop on a wooden desk with a tablet beside him.'
+image: /blog/employer-drug-coverage-not-creditable-medicare-part-d-v2-photo.jpg
+imageAlt: 'A pharmacist hands a prescription to an older woman in glasses at a pharmacy counter.'
 faqs:
   - q: What happens if my employer prescription coverage is not creditable?
     a: 'Nothing happens right away, and that is the trap. Once your Part D initial enrollment period ends, every stretch of 63 days or more without Medicare drug coverage or other creditable coverage counts toward a late enrollment penalty: 1% of the national base beneficiary premium for each full uncovered month, added to whatever drug plan you eventually join, for as long as you have it. The employer plan keeps paying your prescriptions in the meantime. It just does not protect you from the penalty.'

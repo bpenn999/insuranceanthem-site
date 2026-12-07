@@ -7,8 +7,8 @@ summary: "Social Security prices your first Medicare premium from the tax return
 category: Turning 65
 publishedAt: 2026-11-16
 readMinutes: 8
-image: /blog/which-year-income-irmaa-when-i-turn-65-photo.jpg
-imageAlt: 'An older man and a woman with silver hair and glasses sit at a marble table with a laptop and open notebooks, going over paperwork together.'
+image: /blog/which-year-income-irmaa-when-i-turn-65-v2-photo.jpg
+imageAlt: 'Tax forms, a calculator and a magnifying glass on a wooden desk.'
 faqs:
   - q: What year's income is used for IRMAA in 2027?
     a: Generally your 2025 federal tax return. Social Security uses the most recent tax information the IRS can provide, which is normally from two years before the premium year and never more than three. If the IRS does not have your 2025 return yet, Social Security can use 2024 instead and correct it once the 2025 figures arrive.

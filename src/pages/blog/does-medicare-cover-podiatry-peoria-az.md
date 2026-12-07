@@ -7,8 +7,8 @@ summary: 'Medicare pays for a podiatrist when something is wrong with your feet,
 category: Coverage
 publishedAt: 2026-10-21
 readMinutes: 8
-image: /blog/does-medicare-cover-podiatry-peoria-az-photo.jpg
-imageAlt: 'A dirt hiking trail with stone steps winds between tall saguaro cactus and desert brush toward sunlit hills under a cloudy sky.'
+image: /blog/does-medicare-cover-podiatry-peoria-az-v2-photo.jpg
+imageAlt: 'A clinician tests sensation on a patient''s bare foot with electrode wires on an exam table.'
 faqs:
   - q: Does Medicare cover podiatry?
     a: Yes, when the care is medically necessary. Part B covers a podiatrist's exams and treatment for foot injuries and diseases, such as an infected toenail, a wound, heel pain, a fracture, hammertoe surgery or a foot ulcer. After the Part B deductible you pay 20% of the Medicare-approved amount. What Medicare usually does not cover is routine care like nail trimming and corn or callus removal.

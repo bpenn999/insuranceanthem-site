@@ -7,8 +7,8 @@ summary: 'More employers now stop a retiree''s group plan at 65 and hand over a 
 category: Turning 65
 publishedAt: 2026-11-09
 readMinutes: 8
-image: /blog/can-i-use-my-retiree-hra-to-pay-medicare-premiums-photo.jpg
-imageAlt: 'A gray-haired woman in glasses and a pink blouse reads through a stack of printed bills and statements at a white table.'
+image: /blog/can-i-use-my-retiree-hra-to-pay-medicare-premiums-v2-photo.jpg
+imageAlt: 'An older man in a plaid shirt holds a receipt while typing on a laptop.'
 faqs:
   - q: Can I use my HRA to pay Medicare premiums?
     a: 'Usually, if it is a retiree HRA and your plan document allows it. Retiree-only arrangements can reimburse Medicare Part B and Part D premiums, Medigap premiums and Medicare Advantage premiums, and many also repay copays and other out-of-pocket costs. Each plan sets its own list, though. The University of Rochester''s retiree account, for example, excludes Part A and Part B premiums. Read the eligible-expense page of your own plan before you count on any one bill.'

@@ -7,8 +7,8 @@ summary: 'Devoted Health is the one Medicare Advantage carrier in Arizona nearly
 category: Medicare Advantage
 publishedAt: 2026-11-14
 readMinutes: 9
-image: /blog/is-devoted-health-a-good-medicare-advantage-plan-arizona-2027-photo.jpg
-imageAlt: 'An older man in a pink shirt and glasses sits beside a gray-haired woman who rests her arm on his shoulder at a white table with paperwork and a pen.'
+image: /blog/is-devoted-health-a-good-medicare-advantage-plan-arizona-2027-v2-photo.jpg
+imageAlt: 'A smiling older woman with short blonde hair sits on a couch with a laptop.'
 faqs:
   - q: Is Devoted Health a good Medicare plan?
     a: On the measures CMS publishes, Devoted's Arizona contracts sit in the middle-to-upper part of the Maricopa County market for 2027. Its main Arizona HMO contract, H8173, is rated 4 stars; the contract behind its new Arizona HMOs, H7993, is rated 4.5; and its PPO contract, H6586, is rated 3.5. Star Ratings score the contract, not the single plan you would join, and they are not a measure of the care you personally receive. Whether a Devoted plan is a good fit depends on whether your own doctors, hospital and prescriptions are in that specific plan for 2027.

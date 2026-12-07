@@ -7,8 +7,8 @@ summary: 'Medicare pays in full for a yearly low-dose CT lung scan if you are 50
 category: Coverage
 publishedAt: 2026-11-27
 readMinutes: 7
-image: /blog/does-medicare-cover-lung-cancer-screening-peoria-az-photo.jpg
-imageAlt: 'An older man in a pink shirt and an older woman in a pale striped blouse sit close together at a white table with forms and a pen.'
+image: /blog/does-medicare-cover-lung-cancer-screening-peoria-az-v2-photo.jpg
+imageAlt: 'An empty CT scanner and patient table in a bright imaging room.'
 faqs:
   - q: Does Medicare pay for a lung cancer screening CT scan?
     a: Yes. Part B covers a low-dose CT lung scan once a year if you are 50 to 77, have no symptoms of lung cancer, smoked at least 20 pack-years, and either still smoke or quit within the last 15 years. You pay nothing if the provider accepts assignment, and the Part B deductible does not apply.
