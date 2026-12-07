@@ -7,8 +7,8 @@ summary: 'Medicare pays for the ambulance, the hospital, inpatient rehab and car
 category: Coverage
 publishedAt: 2026-11-15
 readMinutes: 9
-image: /blog/do-i-need-heart-attack-and-stroke-insurance-with-medicare-v2-photo.jpg
-imageAlt: 'A doctor with red glasses puts on a stethoscope in an exam room.'
+image: /blog/do-i-need-heart-attack-and-stroke-insurance-with-medicare-v3-photo.jpg
+imageAlt: 'A gray-bearded man in a beanie and athletic jacket jogs along a waterfront path.'
 faqs:
   - q: Is heart attack and stroke insurance worth it if you have Medicare?
     a: It depends on which Medicare you have. With Original Medicare and Medigap Plan G, the hospital, rehab and doctor bills from a heart attack or stroke are almost entirely paid, so the policy would mostly be paying for costs you do not have. On a Medicare Advantage plan with a high in-network out-of-pocket limit, or for a household worried about the home care Medicare never covers, a lump sum can fill a real gap. This is education, not advice; a licensed agent can price it against your own plan.

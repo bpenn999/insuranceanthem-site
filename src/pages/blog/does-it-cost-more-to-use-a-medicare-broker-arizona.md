@@ -7,8 +7,8 @@ summary: 'Signing up for Medicare at 65 through an independent agent does not ad
 category: Turning 65
 publishedAt: 2026-11-21
 readMinutes: 7
-image: /blog/does-it-cost-more-to-use-a-medicare-broker-arizona-v2-photo.jpg
-imageAlt: 'An advisor in a shirt and tie reviews a document with an older couple beside a laptop.'
+image: /blog/does-it-cost-more-to-use-a-medicare-broker-arizona-v3-photo.jpg
+imageAlt: 'An advisor shakes hands with an older couple across a table.'
 faqs:
   - q: Does it cost more to use a Medicare broker?
     a: No. The insurance company pays the agent, not you. A Medicare Advantage plan has to charge every member of the plan the same premium under federal rules, and Arizona's anti-rebating law, A.R.S. 20-449, covers Medicare Advantage, Medicare Supplement and Part D plans. So the price is the same whether you enroll through an agent, the insurer or Medicare.gov.

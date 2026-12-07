@@ -7,8 +7,8 @@ summary: 'Missing your seven-month window is fixable, and for many people this w
 category: Enrollment
 publishedAt: 2026-10-20
 readMinutes: 8
-image: /blog/what-happens-if-i-miss-my-medicare-enrollment-at-65-v2-photo.jpg
-imageAlt: 'A gray-haired man in glasses sits at a table reading a tablet with his hand on his chin.'
+image: /blog/what-happens-if-i-miss-my-medicare-enrollment-at-65-v3-photo.jpg
+imageAlt: 'A small flag reading HELP stands beside a clock on a white desk.'
 faqs:
   - q: What happens if I don't sign up for Medicare when I turn 65?
     a: If you were not drawing Social Security, nothing happens automatically. Your seven-month Initial Enrollment Period closes, and unless you had group coverage from a current employer, you wait for the General Enrollment Period, January 1 to March 31, with coverage starting the month after you sign up. Part B may carry a permanent 10% surcharge for each full 12 months you were late, and Part D has its own penalty.
