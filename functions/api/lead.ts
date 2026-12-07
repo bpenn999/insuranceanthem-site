@@ -36,6 +36,8 @@ interface Env extends TrackEnv {
   GOGURUX_SEMINAR_WEBHOOK_URL?: string;
   /** In-article cheat-sheet capture (sources starting "Cheat Sheet") → its own X workflow. Secret. */
   GOGURUX_CHEATSHEET_WEBHOOK_URL?: string;
+  /** Medigap guide capture (MedigapGuideOffer, sources starting "Medigap Guide") → its own X workflow. Secret. */
+  GOGURUX_MEDIGAP_GUIDE_WEBHOOK_URL?: string;
   /** Medigap rate-check quiz (MedigapRateQuiz.astro, 12/2026): health screen all clear → this X workflow. */
   GOGURUX_MEDIGAP_WEBHOOK_URL?: string;
   /** …and health screen answered YES → its own X workflow / opportunity. */
@@ -245,6 +247,7 @@ export const onRequest = async (context: Context): Promise<Response> => {
   const medigap = payload.source.startsWith('Medigap Rate Check');
   // Free cheat-sheet form (CheatSheetOffer, 2026-12-05) → its own X delivery workflow.
   const webhook = (payload.source.startsWith('Cheat Sheet') && env.GOGURUX_CHEATSHEET_WEBHOOK_URL)
+    || (payload.source.startsWith('Medigap Guide') && env.GOGURUX_MEDIGAP_GUIDE_WEBHOOK_URL)
     || (payload.source === '602 Medicare 101 Seminar' && env.GOGURUX_SEMINAR_WEBHOOK_URL)
     || (medigap && (/HEALTH YES/.test(payload.source) ? env.GOGURUX_MEDIGAP_UW_WEBHOOK_URL : env.GOGURUX_MEDIGAP_WEBHOOK_URL))
     || env.GOGURUX_WEBHOOK_URL;

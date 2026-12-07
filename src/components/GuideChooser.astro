@@ -1,0 +1,43 @@
+---
+/**
+ * GuideChooser — city pages (2026-12-07): two free guides, the visitor picks.
+ * "New to Medicare" → CheatSheetOffer (T65 cheat-sheet lead).
+ * "I have a supplement" → MedigapGuideOffer (Medigap quote lead).
+ */
+import CheatSheetOffer from "./CheatSheetOffer.astro";
+import MedigapGuideOffer from "./MedigapGuideOffer.astro";
+interface Props { city: string }
+const { city } = Astro.props;
+---
+<section class="gch" data-gch aria-label={`Free ${city} Medicare guides`}>
+  <p class="gch__eyebrow">Free from Brian · 2027 edition</p>
+  <h2 class="gch__h">Free {city} Medicare guides. Which one fits you?</h2>
+  <div class="gch__pick" role="group" aria-label="Choose your guide">
+    <button type="button" class="gch__opt" data-gch-pick="cso" aria-pressed="false">
+      <img src="/guides/602-cheat-sheet-cover.jpg" alt="" width="84" height="108" loading="lazy" />
+      <span><b>I'm new to Medicare</b>The {city} Medicare Cheat Sheet: deadlines, penalties, your choices</span>
+    </button>
+    <button type="button" class="gch__opt" data-gch-pick="mgo" aria-pressed="false">
+      <img src="/guides/medigap-guide-cover.jpg" alt="" width="84" height="84" loading="lazy" />
+      <span><b>I have a Medicare Supplement</b>The {city} Medigap Secret Hack: keep your supplement affordable long term</span>
+    </button>
+  </div>
+  <div data-gch-panel="cso" hidden><CheatSheetOffer variant="end" id="cso-city" /></div>
+  <div data-gch-panel="mgo" hidden><MedigapGuideOffer variant="end" id="mgo-city" city={city} /></div>
+</section>
+<style>
+  .gch{max-width:860px;margin:2.5rem auto;padding:0 1rem}
+  .gch__eyebrow{margin:0 0 .2rem;font-size:.74rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#8a6200;text-align:center}
+  .gch__h{margin:0 0 1rem;text-align:center;font-size:clamp(1.3rem,2.6vw,1.7rem)}
+  .gch__pick{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+  .gch__opt{display:flex;gap:.9rem;align-items:center;text-align:left;font:inherit;background:#fff;border:2px solid #d5dde8;border-radius:14px;padding:.9rem 1rem;cursor:pointer;min-height:120px;box-shadow:0 6px 18px rgba(11,31,58,.07)}
+  .gch__opt:hover,.gch__opt[aria-pressed=true]{border-color:#D10A0F;background:#fff8f4}
+  .gch__opt img{width:84px;height:auto;border-radius:6px;box-shadow:0 6px 14px rgba(11,31,58,.25);flex:none}
+  .gch__opt span{font-size:.95rem;line-height:1.4;color:#334}
+  .gch__opt b{display:block;font-size:1.1rem;color:#0b1f3a;margin-bottom:.2rem}
+  .gch [data-gch-panel] .cso{margin-top:1rem;padding:0}
+  @media (max-width:640px){.gch__pick{grid-template-columns:1fr}}
+</style>
+<script is:inline>
+(function(){document.querySelectorAll('[data-gch]').forEach(function(g){if(g.__g)return;g.__g=1;g.querySelectorAll('[data-gch-pick]').forEach(function(b){b.addEventListener('click',function(){var k=b.getAttribute('data-gch-pick');g.querySelectorAll('[data-gch-pick]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});g.querySelectorAll('[data-gch-panel]').forEach(function(p){p.hidden=p.getAttribute('data-gch-panel')!==k});var p=g.querySelector('[data-gch-panel="'+k+'"]');var f=p&&p.querySelector('input');if(f)f.focus({preventScroll:true});p.scrollIntoView({behavior:'smooth',block:'nearest'});});});});})();
+</script>

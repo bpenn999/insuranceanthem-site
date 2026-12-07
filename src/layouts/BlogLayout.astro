@@ -6,6 +6,7 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Faq from '../components/Faq.astro';
 import TurningSixtyFive from '../components/TurningSixtyFive.astro';
 import CheatSheetOffer from '../components/CheatSheetOffer.astro';
+import MedigapGuideOffer from '../components/MedigapGuideOffer.astro';
 import site, { abs } from '../config/site';
 
 /**
@@ -71,6 +72,10 @@ interface Props {
 const { frontmatter: d, headings = [], url } = Astro.props;
 
 const path = url?.endsWith('/') ? url : `${url ?? Astro.url.pathname}/`;
+// Per-topic lead magnets (2026-12-07): Medigap-topic posts get The Medigap Secret Hack guide INSTEAD of
+// the cheat sheet. MA / plan-ending / turning-65 readers keep the cheat sheet.
+const MEDIGAP_RE = /(medigap|medicare-supplement|supplement-plan|plan-g\b|plan-g-|plan-n\b|plan-n-|high-deductible|rate-increase|rate-hike|rate-reset|rate-review|attained-age|issue-age|birthday-rule|same-letter|closed-block|switch-supplement|change-supplement)/;
+const MEDIGAP_PAGE = MEDIGAP_RE.test(path) && !/(advantage|plan-ends|ending|turning-65|turn-65|at-65|new-to-medicare|initial-enrollment)/.test(path);
 const CSO_INTAKE = /(ending|leaving|exits?|discontinued|dropping|plan-ends|non-renew|terminat)/.test(path);
 const CSO_MOVE = `(function(){var t=document.getElementById('cso-mid-tpl'),a=document.querySelector('.post__body');if(!t||!a)return;var h=[].filter.call(a.querySelectorAll('h2'),function(x){return !x.closest('aside,details,[data-cso]')});if(h.length<3)return;h[2].parentNode.insertBefore(t.content.cloneNode(true),h[2]);})();`;
 
@@ -196,8 +201,12 @@ if (d.faqs?.length) {
 
       <!-- Free cheat-sheet capture (2026-12-05): mid-article copy moved before the
            body's 3rd <h2> pre-paint (below the fold); fewer than 3 → end copy only. -->
-      <template id="cso-mid-tpl"><CheatSheetOffer variant="inline" intake={CSO_INTAKE} id="cso-mid" /></template>
-      <script is:inline set:html={CSO_MOVE} />
+      {MEDIGAP_PAGE ? (
+        <template id="cso-mid-tpl"><MedigapGuideOffer variant="inline" id="mgo-mid" /></template>
+      ) : (
+        <template id="cso-mid-tpl"><CheatSheetOffer variant="inline" intake={CSO_INTAKE} id="cso-mid" /></template>
+      )}
+      <script is:inline set:html={MEDIGAP_PAGE ? CSO_MOVE.replace('[data-cso]', '[data-cso],[data-mgo]') : CSO_MOVE} />
 
       {
         d.faqs && d.faqs.length > 0 && (
@@ -235,7 +244,7 @@ if (d.faqs?.length) {
         </p>
       </aside>
 
-      <CheatSheetOffer variant="end" intake={CSO_INTAKE} />
+      {MEDIGAP_PAGE ? <MedigapGuideOffer variant="end" /> : <CheatSheetOffer variant="end" intake={CSO_INTAKE} />}
 
       <TurningSixtyFive />
 
