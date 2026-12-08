@@ -6,6 +6,7 @@ description: 'Three carriers each, down from 5 and 6. Yavapai County has 16 gene
 summary: 'Northern Arizona is where the 2027 plan exits actually bite. Yavapai County goes from five carriers to three, Coconino from six to three and Mohave from four to two, with about 5,100 people in general plans that will not be sold where they live next year. Here is who is left in Prescott, Flagstaff and Lake Havasu, what the continuing plans changed, and what it means for a Peoria household with a summer place up the hill.'
 category: Medicare Advantage
 publishedAt: 2026-10-11
+updatedAt: 2026-12-08
 readMinutes: 9
 image: /blog/medicare-advantage-plans-prescott-flagstaff-az-2027-photo.jpg
 imageAlt: 'Rounded granite boulders rise above a calm lake that reflects a cloudy sky in northern Arizona.'
@@ -17,7 +18,7 @@ faqs:
   - q: Can I use my Phoenix Medicare Advantage plan in Prescott or Flagstaff?
     a: For emergencies and urgently needed care, yes, anywhere in the country. For routine care it depends on the plan. An HMO generally pays for routine care only inside its own network, and a Maricopa County HMO's network is built around the Valley. A PPO pays out of network at a higher cost share, with any doctor who accepts the plan's terms. A second home does not let you enroll in that county's plans, since your plan is tied to your permanent address.
   - q: What happens if my Medicare Advantage plan leaves my county?
-    a: Your coverage under that plan ends December 31. Your Medicare does not end. You get a non-renewal letter dated by October 2 and you can choose another Medicare Advantage plan sold in your county, or Original Medicare with a Part D plan and, if you want one, a Medicare Supplement. You have Annual Enrollment, October 15 to December 7, and then a special period from December 8 through February 28, 2027. If you do nothing you are in Original Medicare on January 1 with no drug plan.
+    a: Your coverage under that plan ends December 31. Your Medicare does not end. You get a non-renewal letter dated by October 2 and you can choose another Medicare Advantage plan sold in your county, or Original Medicare with a Part D plan and, if you want one, a Medicare Supplement. Annual Enrollment ended December 7, but you can still switch by February 28, 2027 under a special period. A December choice starts January 1, a January choice February 1 and a February choice March 1. If you do nothing you are in Original Medicare on January 1 with no drug plan.
   - q: Can I get a Medicare Supplement without health questions if my plan left my county?
     a: Yes. A plan ending or leaving your area is a federal guaranteed-issue situation. You can apply from 60 days before coverage ends to 63 days after, which for a December 31 ending is November 1, 2026 through March 4, 2027. Federal law guarantees Plans A, B, D, G, K and L, plus C and F if you were eligible for Medicare before 2020. Arizona has no birthday rule and no annual Medigap window, so for most people this is the one way around underwriting.
   - q: How many Medicare Advantage carriers are in Flagstaff for 2027?

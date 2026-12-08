@@ -6,7 +6,7 @@ description: '21 Arizona Medicare Advantage plans from 2026 are not offered for 
 summary: 'Arizona gained plans overall for 2027 — 148 against 133 — and still, 21 plans sold here in 2026 are not offered anywhere next year, including eight general plans in Maricopa County from Aetna, Wellcare, HealthSpring and eternalHealth. The letters are dated October 2. Here is which plans, what replaced them, why rural counties feel it more, and the three doors a discontinued plan opens.'
 category: Medicare Advantage
 publishedAt: 2026-10-03
-updatedAt: 2026-12-03
+updatedAt: 2026-12-08
 readMinutes: 11
 image: /blog/medicare-advantage-plans-ending-arizona-2027-photo.jpg
 imageAlt: 'Tall saguaro cactuses stand across the Sonoran desert under a golden sunset sky filled with soft clouds.'
@@ -22,7 +22,7 @@ faqs:
   - q: Can I get a Medicare Supplement without health questions if my plan ends?
     a: Generally, yes. A Medicare Advantage plan leaving Medicare or leaving your area is one of the situations Medicare lists as a guaranteed-issue right for buying a Medigap policy — Plan A, B, D, G, K or L, or C and F if you were eligible for Medicare before 2020 — with no medical underwriting. Medicare.gov says you can apply as early as 60 days before your coverage ends and no later than 63 days after, which for a December 31 end means November 1, 2026 through March 4, 2027. That matters in Arizona, where there is no birthday rule and an ordinary supplement application is underwritten.
   - q: When can I switch if my plan is ending?
-    a: The Annual Enrollment Period, October 15 through December 7, 2026, for a January 1 start. If you miss it, a discontinued plan gives you a Special Enrollment Period from December 8 through February 28, 2027 to join another Advantage plan. A plan chosen by December 31 still starts January 1; one chosen in January starts February 1, so you would spend January in Original Medicare. Treat the special period as a safety net, not a plan.
+    a: You can switch by February 28, 2027. Annual Enrollment ended December 7, but a discontinued plan gives you a Special Enrollment Period from December 8, 2026 through February 28, 2027 to join another Advantage or Part D plan. A plan chosen by December 31 starts January 1; one chosen in January starts February 1 and one chosen in February starts March 1, with Original Medicare in between.
 sources:
   - label: 'CMS — CY2027 Medicare Advantage / Part D Landscape file (zip; data last updated September 22, 2026)'
     url: https://www.cms.gov/files/zip/cy2027-landscape-202609-1.zip

@@ -2,11 +2,11 @@
 layout: ../../layouts/BlogLayout.astro
 title: 'My Medicare Advantage plan is being discontinued. What do I do in Peoria, AZ?'
 seoTitle: 'Medicare Advantage Plan Ending? What to Do, Peoria AZ 2027'
-description: 'You keep Medicare. Choose a new plan October 15 to December 7 for January 1. A special period runs to February 28; Medigap is guaranteed-issue to March 4.'
+description: 'You keep Medicare and can switch by February 28, 2027. Choose in December and the new plan starts January 1; in January, February 1; in February, March 1.'
 summary: 'A non-renewal letter dated October 2 means your plan stops on December 31, not that your Medicare does. You have three doors and three deadlines, and in Peoria the first question is not which plan but which network reaches the doctors you actually use in Sun City, at Arrowhead and along Happy Valley Road. Here is the order to check things in, and where the Medigap door beats another Advantage plan.'
 category: Medicare Advantage
 publishedAt: 2026-10-04
-updatedAt: 2026-12-03
+updatedAt: 2026-12-08
 readMinutes: 10
 image: /blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027-photo.jpg
 imageAlt: 'A woman with long gray hair leans on a sunlit kitchen counter reading a booklet beside a cutting board.'
@@ -48,7 +48,7 @@ sources:
     url: https://www.medicare.gov/care-compare/
 ---
 
-**You keep Medicare. The letter dated October 2 means your Medicare Advantage plan stops paying on December 31, 2026, and you choose how Medicare is delivered to you from January 1. You have three doors — another Advantage plan, Original Medicare with a supplement and a drug plan, or doing nothing, which is a door too — and three dates: December 7 for a clean January 1 start, February 28 for the special period that follows, and March 4 for a Medicare Supplement without health questions.**
+**You keep Medicare. The letter dated October 2 means your Medicare Advantage plan stops paying on December 31, 2026, and you choose how Medicare is delivered to you from January 1. You have three doors — another Advantage plan, Original Medicare with a supplement and a drug plan, or doing nothing, which is a door too — and one date that matters now: you can switch by February 28, 2027, under the special period for a plan that is ending. Choose in December and it starts January 1; in January, February 1; in February, March 1.**
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
@@ -136,14 +136,14 @@ A forced plan change does not touch the income-related surcharge. IRMAA is set b
 - **October 15.** Plan finder opens for 2027 enrollment. Run your own ZIP. If door one, check every candidate plan's 2027 directory against the list, specialists first.
 - **By October 31.** Decide the door. If door two, ask the supplement carriers which plans they issue on a non-renewal right.
 - **November 1.** The Medigap guaranteed-issue window opens. Supplement applications can go in, dated January 1.
-- **By December 7.** Advantage or Part D enrollment submitted for January 1. Keep the confirmation number.
+- **By December 31.** Advantage or Part D enrollment submitted under the special period, so the new plan starts January 1. Keep the confirmation number.
 - **December 31.** The old plan ends. New ID cards should already be in hand; if not, call before the first appointment of January.
 - **February 28 and March 4.** The last days of the special period and the supplement window respectively. Nobody should still be deciding by then, but the doors are open until those dates.
 
 ## The short version
 
 - **You keep Medicare.** The plan ends December 31; Parts A and B do not.
-- **December 7 is the date to aim for** for a January 1 start. December 8 to February 28 is the safety net: a pick by December 31 still starts January 1, and a later pick leaves a gap month.
+- **Switch by February 28.** December 7 has passed, but a plan that is ending gives you a special period through February 28: a pick by December 31 starts January 1, a January pick starts February 1, and a February pick starts March 1.
 - **In Peoria, check the network specialists first**, then the hospital and the groups inside it, then the 2027 directory, then the prescriptions, then your own ZIP.
 - **The Medigap door is open November 1 to March 4 with no health questions**, and Arizona offers no other way around underwriting. It fits people who travel, whose specialists are scattered, or who would rather budget a premium than carry a cap.
 - **Doing nothing means Original Medicare on January 1 with no drug plan and no cap.** It is only a plan if a supplement and a Part D plan are already arranged.

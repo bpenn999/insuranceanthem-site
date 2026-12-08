@@ -6,7 +6,7 @@ description: 'About 26,000 Arizonans are in Advantage plans ending Dec. 31, 2026
 summary: 'KFF reported on October 27 that 4.3 million Americans will have a Medicare Advantage or drug plan terminated at the end of 2026. KFF did not break that out by state, so I matched the CMS files for Arizona: about 32,700 people, far below the national rate, but unevenly spread. Maricopa County is at 3%, Cochise County at 33%. Another 13,500 are being moved into a different plan automatically, and that group has fewer rights.'
 category: Medicare Advantage
 publishedAt: 2026-11-06
-updatedAt: 2026-12-03
+updatedAt: 2026-12-08
 readMinutes: 7
 image: /blog/how-many-people-losing-medicare-advantage-plan-arizona-2027-v2-photo.jpg
 imageAlt: 'Aerial view of a sprawling suburban neighborhood stretching toward distant mountains.'
@@ -14,7 +14,7 @@ faqs:
   - q: How many people are losing their Medicare Advantage plans in 2027?
     a: KFF estimates 3.1 million people in Medicare Advantage drug plans, about 2.8 million of them in general-enrollment plans and 300,000 in Special Needs Plans, will have their plan terminated at the end of 2026. Another 1.2 million are in stand-alone drug plans that are ending, for 4.3 million in total. In Arizona, matching CMS files gives about 26,300 people in Advantage plans and about 6,400 in a drug plan.
   - q: What happens if my Medicare Advantage plan is terminated?
-    a: You keep Medicare. If you do not choose anything, you return to Original Medicare on January 1, 2027, without drug coverage if the plan included it. You can choose another plan through December 7 for a January 1 start, or use a Special Enrollment Period from December 8 through February 28, 2027. You also get a guaranteed right to buy certain Medigap policies.
+    a: You keep Medicare. If you do not choose anything, you return to Original Medicare on January 1, 2027, without drug coverage if the plan included it. You can switch by February 28, 2027, using the Special Enrollment Period that runs from December 8. A December choice starts January 1, a January choice February 1 and a February choice March 1. You also get a guaranteed right to buy certain Medigap policies.
   - q: What happens if my Medicare Advantage plan is consolidated?
     a: You are moved into another plan from the same insurer automatically and stay in Medicare Advantage on January 1. You receive an Annual Notice of Change rather than a termination letter. KFF notes that people in consolidated plans who switch to Original Medicare do not get the federal guaranteed-issue Medigap rights that people in terminated plans get.
   - q: How do I know if my Medicare Advantage plan is being discontinued?
