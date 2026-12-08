@@ -32,3 +32,7 @@
 # The one-off Medicare 101 webinar page became the evergreen class (2026-11-19).
 /medicare-101-webinar/          /medicare-101-class/   301
 /medicare-101-webinar           /medicare-101-class/   301
+
+# Short link for the Medicare 101 seminar deck (said out loud at seminars).
+/slides                        /guides/602medicare-medicare-101-seminar-slides.pdf  302
+/slides/                       /guides/602medicare-medicare-101-seminar-slides.pdf  302
