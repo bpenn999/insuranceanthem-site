@@ -93,8 +93,9 @@ const phoneHref = site.phone.href;
   .cso__card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#D10A0F,#ff3b3f 60%,#D10A0F)}
   .cso__ask{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start}
   .cso--inline .cso__ask{grid-template-columns:170px 1fr}
-  .cso__coverwrap{display:block;margin-top:.6rem}
-  .cso__cover{display:block;width:100%;height:auto;border-radius:6px;transform:rotate(-3deg);box-shadow:0 2px 0 rgba(255,255,255,.25),0 22px 38px rgba(0,0,0,.45)}
+  /* 12/8 Brian: navy cover blended into the navy card, so it sits on a light spotlight tile */
+  .cso__coverwrap{display:block;margin-top:.3rem;padding:20px 18px 24px;border-radius:14px;background:radial-gradient(120% 90% at 50% 35%,#ffffff 0%,#eef3fc 55%,#d3ddf3 100%);box-shadow:0 0 0 1px rgba(255,255,255,.6),0 14px 34px rgba(0,0,0,.4)}
+  .cso__cover{display:block;width:100%;height:auto;border-radius:6px;border:3px solid #fff;transform:rotate(-3deg);box-shadow:0 16px 26px rgba(1,20,89,.38),0 3px 6px rgba(1,20,89,.25)}
   .cso__eyebrow{display:flex;align-items:center;gap:.5rem;margin:0 0 .45rem;font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#c9d3f2}
   .cso__eyebrow span{background:#D10A0F;color:#fff;padding:.18rem .55rem;border-radius:4px;letter-spacing:.12em}
   .cso__h{margin:0 0 .25rem;color:#fff;font-size:clamp(1.45rem,3vw,2rem);line-height:1.12;font-weight:800}
@@ -127,7 +128,7 @@ const phoneHref = site.phone.href;
   @media (max-width:640px){
     .cso__card{padding:1.4rem 1.1rem}
     .cso__ask,.cso--inline .cso__ask{grid-template-columns:1fr;gap:1rem}
-    .cso__coverwrap{width:118px;justify-self:center;margin-top:0}
+    .cso__coverwrap{width:150px;justify-self:center;margin-top:0;padding:14px 12px 16px}
     .cso__tag{display:none}
     .cso__list{font-size:.97rem}
     .cso__body{text-align:left}
