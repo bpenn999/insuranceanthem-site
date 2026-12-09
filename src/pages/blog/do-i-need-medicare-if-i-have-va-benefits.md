@@ -8,7 +8,7 @@ category: Enrollment
 publishedAt: 2026-10-21
 readMinutes: 9
 image: /blog/do-i-need-medicare-if-i-have-va-benefits.png
-imageAlt: 'A white title card with the 602Medicare badge reading Do I Need Medicare If I Have VA Benefits, labelled Turning 65 in Peoria, Arizona.'
+imageAlt: 'A white title card with the 602 Medicare badge reading Do I Need Medicare If I Have VA Benefits, labelled Turning 65 in Peoria, Arizona.'
 faqs:
   - q: Do veterans need Medicare Part B?
     a: It is not required, but VA itself recommends it. VA health care is not coverage from a current employer, so it does not give you a Special Enrollment Period later. If you skip Part B when you turn 65 and sign up years afterward, you wait for the General Enrollment Period (January 1 to March 31) and pay a late penalty of 10% of the standard premium for every full 12 months you could have had Part B, for as long as you have Part B. The exception is a veteran or spouse still covered by an employer plan through current work.

@@ -12,7 +12,7 @@
  *
  *  2. NO Review OR AggregateRating STRUCTURED DATA. These are display-only.
  *     They are Google reviews of Brian at Medicare On Main — a different legal
- *     entity — so emitting them as 602Medicare's own review schema would be
+ *     entity — so emitting them as 602 Medicare's own review schema would be
  *     asserting something untrue to a search engine, which is exactly the case
  *     Google's own guidelines call out. Nothing in src/components/Schema.astro
  *     touches this file, and nothing should start to.
@@ -20,7 +20,7 @@
  *
  * The disclosure below runs under the cards wherever they appear. It exists
  * because rule 2 is invisible to a reader: without it, five reviews on a
- * 602Medicare page read as five 602Medicare clients.
+ * 602 Medicare page read as five 602 Medicare clients.
  */
 
 export interface Testimonial {

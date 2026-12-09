@@ -8,7 +8,7 @@ category: Turning 65
 publishedAt: 2026-10-26
 readMinutes: 8
 image: /blog/what-happens-to-medicare-at-65-if-on-disability.png
-imageAlt: 'A 602Medicare title card reading Turning 65 while on disability, with the category Turning 65, Peoria, Arizona.'
+imageAlt: 'A 602 Medicare title card reading Turning 65 while on disability, with the category Turning 65, Peoria, Arizona.'
 faqs:
   - q: Does Medicare change when you turn 65 on disability?
     a: Your coverage does not change and there is no gap. Social Security switches the reason you are entitled from disability to age, and your Part A and Part B continue. What changes is around the edges. Any Part B late-enrollment surcharge is rolled back to the standard premium the month you turn 65, any Part D late penalty ends, and you get a new set of enrollment windows, including a six-month Medigap open enrollment period.

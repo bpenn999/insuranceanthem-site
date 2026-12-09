@@ -72,7 +72,7 @@ Medicare.gov illustrates the methods with simple numbers. A 65-year-old buys an 
   </tbody>
 </table>
 </div>
-<p class="table-source">Source: Medicare.gov, "Get Medigap costs," illustrative premiums for a policy bought at 65 ($120 attained-age rising $6 a year; $145 issue-age). The step is extended past 67 by 602Medicare. Not a quote. Totals are cumulative through the end of each age.</p>
+<p class="table-source">Source: Medicare.gov, "Get Medigap costs," illustrative premiums for a policy bought at 65 ($120 attained-age rising $6 a year; $145 issue-age). The step is extended past 67 by 602 Medicare. Not a quote. Totals are cumulative through the end of each age.</p>
 
 Three things come out of that table:
 

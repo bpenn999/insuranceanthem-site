@@ -9,7 +9,7 @@ const intakeCfg = site.intake;
 
 interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string; city?: string }
 const { variant = "end", intake = false, id = `mgo-${variant}`, place } = Astro.props;
-const brand = "602Medicare";
+const brand = "602 Medicare";
 const pdf = "/guides/602medicare-medigap-guide.pdf";
 const city = Astro.props.city || "";
 const phone = site.phone.display;

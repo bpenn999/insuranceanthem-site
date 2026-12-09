@@ -37,9 +37,9 @@ const licenseLine = [
 ].join(' · ');
 
 /**
- * The copyright line. 602Medicare is a DBA rather than a corporation, so the
+ * The copyright line. 602 Medicare is a DBA rather than a corporation, so the
  * entity that actually holds it has to be named here. Reads as
- * "© 2026 602Medicare, a DBA of Kenztara INC".
+ * "© 2026 602 Medicare, a DBA of Kenztara INC".
  */
 const copyrightLine = `${site.legalName}, a DBA of ${site.parentCompany}`;
 
@@ -91,7 +91,7 @@ const learnAll = (await getCollection('learn', ({ data }) => !data.draft)).sort(
         <ul>
           <li><a href="/book/">Book a call</a></li>
           <li><a href="/about/">About Brian</a></li>
-          <li><a href="/why-602medicare/">Why 602Medicare</a></li>
+          <li><a href="/why-602medicare/">Why 602 Medicare</a></li>
           <li><a href="/service-area/">Service Area</a></li>
           {locations.map((l) => <li><a href={`/service-area/${l.slug}/`}>Medicare in {l.city}</a></li>)}
           <li><a href="/contact/">Contact</a></li>
@@ -169,7 +169,7 @@ const learnAll = (await getCollection('learn', ({ data }) => !data.draft)).sort(
 
     <!-- ── Wordmark ───────────────────────────────────────────────────── -->
     <div class="foot__wordmark">
-      <span><em>{site.wordmark.mark}</em>{site.wordmark.product}</span>
+      <span><em>{site.wordmark.mark}</em> {site.wordmark.product}</span>
     </div>
 
     <!-- ── Compliance — the ONLY place the TPMO disclaimer appears ─────── -->
@@ -332,9 +332,9 @@ const learnAll = (await getCollection('learn', ({ data }) => !data.draft)).sort(
        into this one.
        Measured across 375–1800px after the change: 98% fill at every width.
        RETUNE IF THE BRAND NAME CHANGES LENGTH — this is sized for the 11
-       characters of "602Medicare". nowrap + overflow:hidden is the backstop,
+       characters of "602 Medicare". nowrap + overflow:hidden is the backstop,
        not the plan. */
-    font-size: min(16.5cqw, 230px);
+    font-size: min(15.4cqw, 215px);
     line-height: 1.02;
     letter-spacing: -0.03em;
     color: #fff;

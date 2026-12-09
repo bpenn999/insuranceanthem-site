@@ -9,7 +9,7 @@ import site, { abs } from '../config/site';
 import { serviceAreaRows } from '../data/locations';
 
 /**
- * Why 602Medicare — the agency-comparison page.
+ * Why 602 Medicare — the agency-comparison page.
  *
  * The left column states what this practice does. The right column is a
  * CHECKLIST of what to verify with any agent. It never says what another agent
@@ -20,7 +20,7 @@ import { serviceAreaRows } from '../data/locations';
  *   - No review count and no star rating: the testimonials are reviews of the
  *     sister agency, display only, and the audit fails review structured data.
  *   - The 18-state license appears ONCE, in the "if you move" row, because
- *     that is the question it answers. It is not a headline stat — 602Medicare
+ *     that is the question it answers. It is not a headline stat — 602 Medicare
  *     sells local (see TrustBar.astro).
  *   - No TPMO or non-affiliation sentence in the body. Both render exactly
  *     once, in the footer, and the audit fails a second copy.
@@ -29,13 +29,13 @@ import { serviceAreaRows } from '../data/locations';
  */
 
 const PATH = '/why-602medicare/';
-const title = 'Why 602Medicare: Comparing Medicare Agents in Phoenix';
+const title = 'Why 602 Medicare: Comparing Medicare Agents in Phoenix';
 const description = `A checklist for choosing a Medicare agent in the Phoenix metro: ${site.agent.experience.toLowerCase()} in Medicare, based in Anthem, no fee. Call ${site.phone.display}.`;
 const published = '2026-09-29';
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
-  { name: 'Why 602Medicare', path: PATH },
+  { name: 'Why 602 Medicare', path: PATH },
 ];
 
 const stats = [
@@ -87,11 +87,11 @@ const faqs = [
     a: 'Check four things before you share any personal information. First, the license: look the agent up with the Arizona Department of Insurance and Financial Institutions or by National Producer Number. Second, independence: ask whether they work for one insurance company or contract with several. Third, location: ask where the person you are speaking with is based and whether you can meet in person. Fourth, service after enrollment: ask who answers when you have a billing or claim question next year. The checklist on this page lists the questions under each heading.',
   },
   {
-    q: 'Does it cost anything to work with 602Medicare?',
+    q: 'Does it cost anything to work with 602 Medicare?',
     a: 'No. There is no fee for a conversation, a plan comparison or help enrolling. I am paid by the insurance carrier, and only if you enroll, and your premium is the same whether you use an agent or enroll on your own. Plan premiums, deductibles and copays still apply to whatever coverage you choose.',
   },
   {
-    q: 'Is 602Medicare independent?',
+    q: 'Is 602 Medicare independent?',
     a: 'Yes. I contract with multiple carriers rather than working for one. Independent does not mean every plan, though. No agent represents every plan in a market, which is why the disclaimer sits at the bottom of every page here, and why I will point you to Medicare.gov or 1-800-MEDICARE if you want to see the complete list.',
   },
   {
@@ -142,7 +142,7 @@ const schemaNodes = [
 >
   <PageHero
     eyebrow="Experience · Access · Follow-through"
-    title="Why 602Medicare"
+    title="Why 602 Medicare"
     lede="A Medicare agent should bring more than a quote. This page sets out what I do, in plain terms, next to the questions worth asking any agent you are considering. Me included."
     breadcrumbs={breadcrumbs}
   >
@@ -162,7 +162,7 @@ const schemaNodes = [
     <div class="wrap">
       <SectionHead
         eyebrow="Compare the service behind the plan"
-        title="602Medicare and other Medicare agents"
+        title="602 Medicare and other Medicare agents"
       />
       <p class="why__how">
         <strong>How to read this comparison.</strong>

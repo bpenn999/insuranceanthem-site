@@ -1,6 +1,6 @@
 /**
  * Service-area pages. The office is Anthem, AZ 85086; the reach is the Phoenix
- * metro, which is what the 602Medicare name is claiming. Everything here is real
+ * metro, which is what the 602 Medicare name is claiming. Everything here is real
  * Maricopa County geography — nothing carried over from another market.
  *
  * Add a city by adding an entry: the route, the hub card, the home-page list,

@@ -22,7 +22,7 @@ const intakeCfg = site.intake;
 
 interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string }
 const { variant = "end", intake = false, id = `cso-${variant}`, place } = Astro.props;
-const brand = "602Medicare";
+const brand = "602 Medicare";
 const pdf = "/guides/602medicare-medicare-cheat-sheet.pdf";
 const phone = site.phone.display;
 const phoneHref = site.phone.href;
@@ -32,7 +32,7 @@ const phoneHref = site.phone.href;
     <div class="cso__ask" data-cso-ask>
       <picture class="cso__coverwrap">
         <source srcset="/guides/602-cheat-sheet-cover.webp" type="image/webp" />
-        <img class="cso__cover" src="/guides/602-cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, from 602Medicare" width="480" height="619" loading="lazy" decoding="async" />
+        <img class="cso__cover" src="/guides/602-cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, from 602 Medicare" width="480" height="619" loading="lazy" decoding="async" />
       </picture>
       <div class="cso__body">
         <p class="cso__eyebrow"><span>Free</span> 2027 edition · 10-page PDF</p>

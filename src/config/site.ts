@@ -1,5 +1,5 @@
 /**
- * 602Medicare — single source of truth.
+ * 602 Medicare — single source of truth.
  *
  * Change `PHONE_RAW` below and every phone number, tel: link, schema entry and
  * footer across the whole site updates with it. Nothing else needs touching.
@@ -17,15 +17,15 @@ function formatPhone(raw: string): string {
 export const site = {
   /**
    * Agency identity. Named for the 602 — the area code the whole Phoenix metro
-   * still calls itself by, whatever the overlay says. ONE WORD, no space: it is
-   * "602Medicare" in running copy, in schema and in the <title> tag.
+   * still calls itself by, whatever the overlay says. TWO WORDS, with a space (Brian 12/9/26, matches the 602 MEDICARE trademark): it is
+   * "602 Medicare" in running copy, in schema and in the <title> tag.
    */
-  name: '602Medicare',
-  legalName: '602Medicare',
+  name: '602 Medicare',
+  legalName: '602 Medicare',
   /**
-   * The registered entity behind the brand. 602Medicare is a DBA, not a
+   * The registered entity behind the brand. 602 Medicare is a DBA, not a
    * corporation, so the footer copyright has to name the company that actually
-   * holds it — "© 602Medicare, a DBA of Kenztara INC". Keep the spelling
+   * holds it — "© 602 Medicare, a DBA of Kenztara INC". Keep the spelling
    * "Kenztara INC" exactly: that is how it is registered, capital INC and no
    * full stop.
    */
@@ -197,7 +197,7 @@ export const site = {
     booking: '/contact/',
     quote: '/contact/?intent=quote',
     /**
-     * The Google Business Profile "write a review" URL for 602Medicare
+     * The Google Business Profile "write a review" URL for 602 Medicare
      * (visible on Maps since 2026-09-09). Only the happy path of
      * /leave-a-review/ links here — unhappy visitors get a private form, never
      * a public link. Re-point this one value if the listing ever changes.
@@ -235,7 +235,7 @@ export const site = {
    * text and nothing more).
    *
    * One link because all three of Brian's sites
-   * — 602Medicare, Medicare On Main and New Mexico Medicare Help — and the
+   * — 602 Medicare, Medicare On Main and New Mexico Medicare Help — and the
    * GoGuruX appointment reminders feed ONE intake queue. It is not a wrong
    * link. If it ever moves, it moves in all four places.
    */

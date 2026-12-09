@@ -32,7 +32,7 @@ const EVENTS = [
   },
 ];
 
-const title = 'Free Medicare 101 Seminar in Anthem — Free Tacos | 602Medicare';
+const title = 'Free Medicare 101 Seminar in Anthem — Free Tacos | 602 Medicare';
 const description =
   'Turning 65 or retiring? Free in-person Medicare 101 seminar at the Anthem Civic Building with a licensed local agent. Free tacos, no obligation.';
 
@@ -203,10 +203,10 @@ const mapUrl = (e: (typeof EVENTS)[number]) =>
         var end = new Date(new Date(e.start).getTime() + e.minutes * 60000);
         var esc = function (s) { return s.replace(/[,;]/g, function (c) { return '\\' + c; }); };
         return 'data:text/calendar;charset=utf-8,' + encodeURIComponent([
-          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//602Medicare//Seminar//EN', 'BEGIN:VEVENT',
+          'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//602 Medicare//Seminar//EN', 'BEGIN:VEVENT',
           'UID:' + e.id + '@602medicare.com', 'DTSTAMP:' + d(new Date()),
           'DTSTART:' + d(e.start), 'DTEND:' + d(end),
-          'SUMMARY:Medicare 101 free seminar (602Medicare)',
+          'SUMMARY:Medicare 101 free seminar (602 Medicare)',
           'LOCATION:' + esc(where(e)),
           'DESCRIPTION:Free Medicare 101 seminar. Questions or changes: ' + PHONE + '.',
           'END:VEVENT', 'END:VCALENDAR'].join('\r\n'));

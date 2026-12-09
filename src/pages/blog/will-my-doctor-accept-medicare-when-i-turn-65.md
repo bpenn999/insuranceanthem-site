@@ -97,7 +97,7 @@ CMS publishes every opt-out affidavit on file as a public dataset, updated month
 </tbody>
 </table>
 </div>
-<p class="table-source">Source: CMS Opt Out Affidavits dataset, September 2026 file, Arizona rows with an opt-out end date after October 27, 2026; 602Medicare count. Cities are the address on each affidavit, which is not always where the doctor practices. Mental-health total includes 84 psychiatrists.</p>
+<p class="table-source">Source: CMS Opt Out Affidavits dataset, September 2026 file, Arizona rows with an opt-out end date after October 27, 2026; 602 Medicare count. Cities are the address on each affidavit, which is not always where the doctor practices. Mental-health total includes 84 psychiatrists.</p>
 
 Three things stand out.
 
