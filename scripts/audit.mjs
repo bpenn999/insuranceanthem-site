@@ -368,7 +368,7 @@ for (const f of htmls) {
     if (!footer.startsWith('<footer')) { note(`NO FOOTER on ${r}`); continue; }
 
     // Brand block
-    if (!footer.includes('602Medicare')) note(`FOOTER: no wordmark on ${r}`);
+    if (!footer.includes('602 Medicare')) note(`FOOTER: no wordmark on ${r}`);
     if (!footer.includes('Brian Penner')) note(`FOOTER: no agent name on ${r}`);
     if (!footer.includes('22+ Years')) note(`FOOTER: no experience line on ${r}`);
     if (!footer.includes('NPN 8206556')) note(`FOOTER: no NPN on ${r}`);

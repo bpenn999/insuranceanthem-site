@@ -1242,7 +1242,7 @@ for (const slug of LEARN_SLUGS) {
     };
   `);
 
-  const bare = a.title.replace(/\s*\|\s*602Medicare\s*$/, '');
+  const bare = a.title.replace(/\s*\|\s*602 Medicare\s*$/, '');
   const ok = (label, cond, detail) => check(`${slug} — ${label}`, cond, detail);
 
   ok('single h1', a.h1s === 1, String(a.h1s));
@@ -1311,7 +1311,7 @@ for (const path of ['/', '/medicare-advantage/', '/tools/cost-of-care/',
     const NONAFF = 'not connected with or endorsed by the United States government';
     const count = (hay, needle) => hay.split(needle).length - 1;
     return {
-      wordmark: t.includes('602Medicare'),
+      wordmark: t.includes('602 Medicare'),
       agent: t.includes('Brian Penner') && t.includes('22+ Years') && t.includes('NPN 8206556'),
       nap: t.includes(${JSON.stringify(site.address.display)})
          && t.includes(${JSON.stringify(site.phone.display)})
@@ -1326,7 +1326,7 @@ for (const path of ['/', '/medicare-advantage/', '/tools/cost-of-care/',
       ctaHref: el.querySelector('a.btn')?.getAttribute('href') || '',
       ctaLabel: el.querySelector('a.btn')?.textContent.trim() || '',
       license: t.includes('Licensed in 13 states'),
-      copyright: /© 2026 602Medicare/i.test(raw),
+      copyright: /© 2026 602 Medicare/i.test(raw),
       tpmoInFooter: count(raw, TPMO),
       tpmoInPage: count(body, TPMO),
       nonAffInPage: count(body, NONAFF),
@@ -1429,7 +1429,7 @@ console.log('\nService area — city pages');
 
     ok('single h1', a.h1s === 1, String(a.h1s));
     ok('h1 names the city', a.h1.includes(c.city), a.h1);
-    ok('title carries the brand', a.title.includes('602Medicare'), a.title);
+    ok('title carries the brand', a.title.includes('602 Medicare'), a.title);
     ok(`meta description ≤155 (${a.desc.length})`, a.desc.length <= 155 && a.desc.length > 40, a.desc);
     ok('canonical points at 602medicare.com',
       a.canonical === `https://602medicare.com/service-area/${c.slug}/`, a.canonical);
