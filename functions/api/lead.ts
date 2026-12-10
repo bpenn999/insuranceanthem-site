@@ -42,6 +42,10 @@ interface Env extends TrackEnv {
   GOGURUX_MEDIGAP_WEBHOOK_URL?: string;
   /** …and health screen answered YES → its own X workflow / opportunity. */
   GOGURUX_MEDIGAP_UW_WEBHOOK_URL?: string;
+  /** Speed-to-lead bridge (2026-12-10): rate-check leads are handed to MOM's
+   *  /api/bridge/start, which rings Brian's cell then dials the lead from 602.
+   *  Same value as the MOM worker's BRIDGE_SECRET. Unset → no bridge. */
+  BRIDGE_SECRET?: string;
 }
 
 /** The slice of Pages' EventContext this function actually uses. */
@@ -299,6 +303,18 @@ export const onRequest = async (context: Context): Promise<Response> => {
         contact: { first, last, phone, email },
       });
       if (context.waitUntil) context.waitUntil(job); else await job;
+    }
+
+    if (medigap && env.BRIDGE_SECRET) {
+      const bridge = fetch('https://medicareonmain.com/api/bridge/start', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'x-bridge-key': env.BRIDGE_SECRET },
+        body: JSON.stringify({
+          source: payload.source, site: DEFAULT_SOURCE, first, last, phone,
+          zip: clean(fields.zip), insurance: clean(fields.insurance),
+        }),
+      }).catch((e) => console.error('bridge start failed', String(e)));
+      if (context.waitUntil) context.waitUntil(bridge); else await bridge;
     }
 
     return json(200, { ok: true });
