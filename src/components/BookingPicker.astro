@@ -122,8 +122,8 @@ const weekdays = [
       <div class="bk__grid" data-cal-grid role="group" aria-label="Choose a day"></div>
 
       <p class="bk__key">
-        <span class="bk__key-item"><span class="bk__swatch bk__swatch--open"></span> Available</span>
-        <span class="bk__key-item"><span class="bk__swatch bk__swatch--shut"></span> Not available</span>
+        <span class="bk__key-item"><span class="bk__swatch bk__swatch--open"></span> Open</span>
+        <span class="bk__key-item"><span class="bk__swatch bk__swatch--shut"></span> Full or closed</span>
       </p>
     </div>
   </section>
@@ -213,7 +213,7 @@ const weekdays = [
               stroke-linecap="round" stroke-linejoin="round" />
       </svg>
     </p>
-    <h2 class="bk__h bk__h--done">You are booked in.</h2>
+    <h2 class="bk__h bk__h--done">Your appointment is set.</h2>
     <p class="bk__done-when" data-done-when></p>
     {/* ── Put it in THEIR calendar ──────────────────────────────────────────
         GoGuruX's confirmation email tells the client "A calendar invite (.ics)
@@ -224,15 +224,15 @@ const weekdays = [
         lands. Same arrangement as the Medicare On Main picker. */}
     <p class="bk__done-cal">
       <a class="btn btn-primary bk__cal-btn" data-done-gcal href="#" target="_blank" rel="noopener">
-        Add to Google Calendar
+        Save to Google Calendar
       </a>
       <a class="btn btn-ghost bk__cal-btn" data-done-ics href="#" download="appointment.ics">
-        Add to Apple or Outlook
+        Save to Apple or Outlook
       </a>
     </p>
     <p class="bk__done-note">
-      {site.agent.firstName} will call you at the number you gave. If you need to
-      change it, call <a href={site.phone.href} class="link">{site.phone.display}</a>.
+      Expect {site.agent.firstName}'s call on the phone number you entered. To move the
+      appointment, call <a href={site.phone.href} class="link">{site.phone.display}</a>.
     </p>
     {/* ── The one thing we want them to do next ────────────────────────────
         The appointment is only as good as what Brian knows walking into it.
@@ -241,13 +241,13 @@ const weekdays = [
         the visitor is still here — the second after they booked. Deliberately
         LAST: the booking is settled first, then the ask. */}
     <p class="bk__done-intake">
-      <span class="bk__done-intake-label">Before we meet</span>
+      <span class="bk__done-intake-label">One more step</span>
       <span class="bk__done-intake-copy">{site.intake.blurb}</span>
       <a class="btn bk__done-intake-btn" href={site.intake.url} target="_blank" rel="noopener">
         {site.intake.label} →
       </a>
       <span class="bk__done-intake-hint">
-        Opens in a new tab. If you would rather do it together, we will fill it in on the call.
+        Opens in a new tab. Skip it if you like, and Brian will complete it with you during the call.
       </span>
     </p>
   </section>
@@ -274,7 +274,7 @@ const weekdays = [
 */}
 <p class="bk__phone">
   Calendar not loading? Call <a href={site.phone.href} class="link" data-cta="book-fallback-call">
-    {site.phone.display}</a> and we will put it in the diary the old-fashioned way,
+    {site.phone.display}</a> and we will set up the appointment with you over the phone instead,
   or <a href="/contact/" class="link">send the details instead</a>.
 </p>
 

@@ -249,7 +249,7 @@ export const site = {
      * requires an SOA on file before a specific plan can be discussed.
      */
     blurb:
-      'It takes about five minutes and sends Brian your medications, your doctors and the rest of the picture, so he can recommend the right plan options. It also includes the Scope of Appointment that Medicare requires before we can discuss specific plans.',
+      'Five minutes on this form tells Brian your prescriptions, your doctors and your current coverage, so he can line up Arizona plans that fit you before the two of you talk. It also carries the Scope of Appointment Medicare requires before any specific plan is discussed.',
   },
 
   /**
