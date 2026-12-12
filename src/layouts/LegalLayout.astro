@@ -9,9 +9,10 @@ interface Props {
   h1: string;
   lede?: string;
   updated: string;
+  schemaNodes?: Record<string, unknown>[];
 }
 
-const { title, description, path, h1, lede, updated } = Astro.props;
+const { title, description, path, h1, lede, updated, schemaNodes = [] } = Astro.props;
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -30,6 +31,7 @@ const modifiedAt = (() => {
   path={path}
   breadcrumbs={breadcrumbs}
   modifiedAt={modifiedAt}
+  schemaNodes={schemaNodes}
   density="light"
 >
   <PageHero eyebrow="Legal" title={h1} lede={lede} breadcrumbs={breadcrumbs} caustics="0.28" />

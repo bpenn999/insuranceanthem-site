@@ -290,9 +290,11 @@ export const site = {
 
   /** Social profiles — add real URLs as they go live; empty entries are skipped in schema. */
   social: {
-    facebook: '',
+    // Real, owned profiles only (verified 12/12/26): the 602Medicare Facebook
+    // page and the Google Business Profile behind site.review's g.page link.
+    facebook: 'https://www.facebook.com/602medicare/',
     linkedin: '',
-    google: '',
+    google: 'https://www.google.com/maps?cid=278280447946667704',
   },
 } as const;
 

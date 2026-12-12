@@ -1,6 +1,35 @@
 ---
 import LegalLayout from '../layouts/LegalLayout.astro';
+import Faq from '../components/Faq.astro';
 import site from '../config/site';
+
+const a11yFaqs = [
+  {
+    q: 'Can I turn off the animations on this site?',
+    a: 'Yes. Turn on Reduce Motion in your device settings (System Settings → Accessibility → Display on macOS and iOS, or Settings → Accessibility → Visual Effects on Windows and Android) and every animation here switches off automatically. Nothing on the page is lost.',
+  },
+  {
+    q: 'Can I make the text bigger?',
+    a: 'Yes. Text is set in relative units, so raising your browser\'s default font size or zooming in scales the whole layout. The site is usable at 200% zoom without scrolling sideways.',
+  },
+  {
+    q: 'Does the site work with a screen reader or keyboard only?',
+    a: 'Yes. Every interactive element works by keyboard, focus outlines are always visible, and headings, form labels and image text are set up for screen readers. We have tested with keyboard navigation, VoiceOver and browser zoom, but have not had a formal third-party audit.',
+  },
+  {
+    q: 'Do I have to use the website to get Medicare help?',
+    a: `No. Everything can be done by phone. Call ${site.phone.display} and somebody will talk you through it.`,
+  },
+];
+
+const faqSchema = {
+  '@type': 'FAQPage',
+  mainEntity: a11yFaqs.map((f) => ({
+    '@type': 'Question',
+    name: f.q,
+    acceptedAnswer: { '@type': 'Answer', text: f.a },
+  })),
+};
 ---
 
 <LegalLayout
@@ -10,6 +39,7 @@ import site from '../config/site';
   h1="Accessibility"
   lede="This site is built for people who are, on average, over 65. Making it genuinely usable is not a compliance checkbox — it is the job."
   updated="December 12, 2026"
+  schemaNodes={[faqSchema]}
 >
   <h2>What have we done to make this site accessible?</h2>
 
@@ -108,4 +138,7 @@ import site from '../config/site';
     We aim to conform to the Web Content Accessibility Guidelines (WCAG) 2.2 at Level AA. We treat
     that as a floor rather than a finish line.
   </p>
+
+  <h2>Common accessibility questions</h2>
+  <Faq items={a11yFaqs} />
 </LegalLayout>

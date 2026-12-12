@@ -4,6 +4,7 @@ import PageHero from '../../components/PageHero.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import site, { abs } from '../../config/site';
 import PostCard from '../../components/PostCard.astro';
+import Faq from '../../components/Faq.astro';
 import { posts } from '../../data/posts';
 
 /**
@@ -27,12 +28,35 @@ const description =
 const lastPost = posts.reduce<Date | undefined>((m, p) => (!m || p.date > m ? p.date : m), undefined);
 const modifiedAt = lastPost?.toISOString();
 
+const blogFaqs = [
+  {
+    q: 'What is the difference between this blog and the Medicare guides?',
+    a: 'The guides are the evergreen reference shelf: one topic end to end, revised in place. The blog is dated and local: seasonal deadlines, this market and this plan year, written for people in Anthem, Scottsdale and the rest of the Phoenix metro.',
+  },
+  {
+    q: 'Are the numbers in these posts current?',
+    a: 'Every figure is stamped with the plan year it applies to. Premiums, deductibles and plan details change every January, so check the year on a post before you rely on a number, or call and we will confirm it for your ZIP.',
+  },
+  {
+    q: 'Can I ask about my own situation?',
+    a: `Yes. Call ${site.phone.display} or book a call. A review costs you nothing, and the premium is the same whether or not you use an agent.`,
+  },
+];
+
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Blog', path: '/blog/' },
 ];
 
 const schemaNodes = [
+  {
+    '@type': 'FAQPage',
+    mainEntity: blogFaqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
   {
     '@type': 'Blog',
     '@id': `${abs('/blog/')}#blog`,
@@ -81,7 +105,7 @@ const schemaNodes = [
       <div class="hub__intro">
         <h2>Who writes this blog, and how current is it?</h2>
         <p>
-          Every post is written for Arizona readers and reviewed by {site.agent.name}, a licensed
+          Every post is written for Arizona readers and published under the byline of {site.agent.name}, a licensed
           independent Medicare agent (NPN {site.agent.npn}) with {site.agent.experience} in Medicare,
           based in {site.address.display}. New posts go up most weekdays{lastPost && (
             <>; the latest was published <time datetime={lastPost.toISOString().slice(0, 10)}>{lastPost.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></>
@@ -101,6 +125,11 @@ const schemaNodes = [
           </ul>
         )
       }
+
+      <div class="hub__faq">
+        <h2>Questions about the blog</h2>
+        <Faq items={blogFaqs} />
+      </div>
 
       <p class="hub__cross">
         Looking for the long version instead? The
@@ -128,6 +157,8 @@ const schemaNodes = [
   .cards > li { display: flex; }
 
   .empty { color: var(--ink-muted); }
+  .hub__faq { max-width: 70ch; margin-top: var(--s-8); }
+  .hub__faq h2 { font-size: var(--t-xl); margin-bottom: var(--s-4); }
   .hub__intro { max-width: 70ch; margin-bottom: var(--s-6); }
   .hub__intro h2 { font-size: var(--t-xl); margin-bottom: var(--s-3); }
   .hub__intro p { color: var(--ink-muted); }

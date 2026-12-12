@@ -155,11 +155,9 @@ const graph: Record<string, unknown>[] = [
   },
 ];
 
-// Only pages that already emit their own page-level node (AboutPage, Blog…)
-// skip this; everyone else that passes modifiedAt gets a WebPage carrying it.
-const hasPageNode = nodes.some((n) =>
-  ['WebPage', 'AboutPage', 'CollectionPage', 'ContactPage', 'Blog'].includes(n['@type'] as string),
-);
+// Pages that already emit their own WebPage skip this; everyone else that
+// passes modifiedAt gets a WebPage carrying it (alongside AboutPage/Blog).
+const hasPageNode = nodes.some((n) => n['@type'] === 'WebPage');
 if (path && modifiedAt && !hasPageNode) {
   graph.push({
     '@type': 'WebPage',
