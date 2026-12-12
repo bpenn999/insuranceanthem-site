@@ -50,33 +50,33 @@ const groups: { name: string; rows: Row[] }[] = [
   {
     name: 'Experience',
     rows: [
-      { what: 'Years in the business', ours: `${site.agent.experience.toLowerCase()} in Medicare, and one stage of life the whole time`, verify: 'Ask when the agent was first licensed, and how much of that time has been spent on Medicare.' },
-      { what: 'A license you can check', ours: `Arizona-licensed. National Producer Number ${site.agent.npn}, searchable in any state lookup`, verify: 'Look the agent up with the Arizona Department of Insurance and Financial Institutions, or by National Producer Number.' },
-      { what: 'Independent or captive', ours: 'Independent. I contract with multiple carriers and work for none of them', verify: 'Ask whether the agent is independent or works for a single carrier.', href: '/about/', link: 'What independent means' },
-      { what: 'How the agent is paid', ours: 'By the carrier, and only if you enroll. Your premium is the same either way', verify: 'Ask how the agent is paid. A plain answer is a good sign.' },
-      { what: 'Where the agent actually is', ours: `Based in ${site.address.display}, working ${serviceAreaRows.length} Valley communities`, verify: 'Ask where the person you are talking to is sitting. A local area code is not a local office.', href: '/service-area/', link: 'Service area' },
+      { what: 'Years in the business', ours: `${site.agent.experience.toLowerCase()} in Medicare, and one stage of life the whole time`, verify: 'Find out what year the agent got licensed and whether Medicare is their main line or a side business.' },
+      { what: 'A license you can check', ours: `Arizona-licensed. National Producer Number ${site.agent.npn}, searchable in any state lookup`, verify: 'Run the name or NPN through the Arizona Department of Insurance and Financial Institutions search before you give out your Medicare number.' },
+      { what: 'Independent or captive', ours: 'Independent. I contract with multiple carriers and work for none of them', verify: 'Find out if the agent can only show you one insurance company’s plans.', href: '/about/', link: 'What independent means' },
+      { what: 'How the agent is paid', ours: 'By the carrier, and only if you enroll. Your premium is the same either way', verify: 'Have the agent explain their commission in a sentence. If the answer is fuzzy, keep looking.' },
+      { what: 'Where the agent actually is', ours: `Based in ${site.address.display}, working ${serviceAreaRows.length} Valley communities`, verify: 'A 602 or 480 number does not prove someone works in the Valley. Find out which city they are in.', href: '/service-area/', link: 'Service area' },
     ],
   },
   {
     name: 'Service',
     rows: [
-      { what: 'Consultation fees', ours: 'None, for the conversation or the enrollment', verify: 'Ask about fees. Many agents also work at no charge to you.' },
-      { what: 'Ways to meet', ours: 'Phone, video or in person, in Anthem and across the Valley', verify: 'Confirm whether meeting in person is possible where you live.' },
-      { what: 'Scheduling', ours: 'Pick your own time online. Evening and weekend appointments by request', verify: 'Scheduling tools and availability vary.', href: site.consult.url, link: 'See open times' },
-      { what: 'Who you talk to', ours: `${site.agent.name}, directly. The same person this year and next`, verify: 'Ask who takes your call next March: the agent who enrolled you, or a queue.' },
-      { what: 'Preparation', ours: 'A five-minute intake form, so the appointment is a plan comparison rather than an interview', verify: 'Ask whether your doctors and prescriptions are checked before a plan is recommended.' },
-      { what: 'Your pace, your decision', ours: 'No pressure. If your current plan still fits, I will tell you to stay put', verify: 'Ask for time to think it over. Notice how the agent responds.' },
-      { what: 'After enrollment', ours: 'I stay your agent of record: the billing question in March, the network change in July, the review every fall', verify: 'Ask exactly what happens after you enroll, and who does it.' },
-      { what: 'Education', ours: 'Free calculators and plain-English guides you can use before you ever call', verify: 'Ask what you can read before you decide.', href: '/tools/', link: 'Free tools' },
+      { what: 'Consultation fees', ours: 'None, for the conversation or the enrollment', verify: 'Get it in writing that there is nothing to pay. Most licensed agents charge Valley clients no fee.' },
+      { what: 'Ways to meet', ours: 'Phone, video or in person, in Anthem and across the Valley', verify: 'If sitting across a table matters to you, make sure the agent will actually come to your side of town.' },
+      { what: 'Scheduling', ours: 'Pick your own time online. Evening and weekend appointments by request', verify: 'See whether you can grab a time yourself or have to wait for a call back.', href: site.consult.url, link: 'See open times' },
+      { what: 'Who you talk to', ours: `${site.agent.name}, directly. The same person this year and next`, verify: 'Find out whether a problem in the spring reaches the agent who signed you up or a general phone line.' },
+      { what: 'Preparation', ours: 'A short intake form ahead of time, so our meeting starts with plans already lined up against your list', verify: 'See whether the agent looks up your actual doctors and medications before naming a plan.' },
+      { what: 'Your pace, your decision', ours: 'No pressure. If your current plan still fits, I will tell you to stay put', verify: 'Tell the agent you want to sleep on it, and pay attention to the reaction.' },
+      { what: 'After enrollment', ours: 'I stay your agent of record: the billing question in March, the network change in July, the review every fall', verify: 'Get specifics on the help you receive once the application is submitted.' },
+      { what: 'Education', ours: 'Free calculators and plain-English guides you can use before you ever call', verify: 'Look for material you can study on your own, with no sales call attached.', href: '/tools/', link: 'Free tools' },
     ],
   },
   {
     name: 'Local insight',
     rows: [
-      { what: 'Provider networks', ours: 'Your own doctors checked against each network before I recommend anything', verify: 'Ask a specific question: is my doctor in this plan’s network at this hospital?', href: '/learn/medicare-advantage-networks/', link: 'How networks work' },
-      { what: 'ZIP by ZIP', ours: 'Plan availability and networks mapped by ZIP across the north and west Valley', verify: 'Availability is set county by county and networks differ by ZIP. Ask about yours.', href: '/service-area/', link: 'Find your ZIP' },
-      { what: 'If you move or split the year', ours: `Licensed in ${site.agent.statesLicensed} states, so a move rarely means starting over with a stranger`, verify: 'Ask whether the agent is licensed where you spend the rest of the year.' },
-      { what: 'Beyond Medicare', ours: 'Long-term care, dental-vision-hearing, hospital indemnity and the other coverage that fills Medicare’s gaps', verify: 'Ask what happens when your question is next door to Medicare rather than inside it.', href: '/medicare-plans/', link: 'Compare plan types' },
+      { what: 'Provider networks', ours: 'Your own doctors checked against each network before I recommend anything', verify: 'Name your doctor and your hospital, and have the agent confirm both are in that specific plan’s network.', href: '/learn/medicare-advantage-networks/', link: 'How networks work' },
+      { what: 'ZIP by ZIP', ours: 'Plan availability and networks mapped by ZIP across the north and west Valley', verify: 'Maricopa County plans do not all reach every ZIP code or hospital. Give the agent your ZIP and see what they know.', href: '/service-area/', link: 'Find your ZIP' },
+      { what: 'If you move or split the year', ours: `Licensed in ${site.agent.statesLicensed} states, so a move rarely means starting over with a stranger`, verify: 'If you summer in another state, check that the agent holds a license there too.' },
+      { what: 'Beyond Medicare', ours: 'Long-term care, dental-vision-hearing, hospital indemnity and the other coverage that fills Medicare’s gaps', verify: 'Find out whether the agent can help with dental, long-term care or indemnity coverage, or only Medicare itself.', href: '/medicare-plans/', link: 'Compare plan types' },
     ],
   },
 ];
@@ -84,23 +84,23 @@ const groups: { name: string; rows: Row[] }[] = [
 const faqs = [
   {
     q: 'How do I choose a Medicare agent in the Phoenix area?',
-    a: 'Check four things before you share any personal information. First, the license: look the agent up with the Arizona Department of Insurance and Financial Institutions or by National Producer Number. Second, independence: ask whether they work for one insurance company or contract with several. Third, location: ask where the person you are speaking with is based and whether you can meet in person. Fourth, service after enrollment: ask who answers when you have a billing or claim question next year. The checklist on this page lists the questions under each heading.',
+    a: 'Start by confirming the agent holds an Arizona license, using the Department of Insurance and Financial Institutions search or the agent’s National Producer Number. Then find out whether they can quote more than one insurance company. Third, pin down where in the Valley they work and whether an in-person meeting is realistic for you. Finally, ask what happens after enrollment, when a claim is denied or a bill looks wrong. The table above turns each of those into specific questions.',
   },
   {
     q: 'Does it cost anything to work with 602 Medicare?',
-    a: 'No. There is no fee for a conversation, a plan comparison or help enrolling. I am paid by the insurance carrier, and only if you enroll, and your premium is the same whether you use an agent or enroll on your own. Plan premiums, deductibles and copays still apply to whatever coverage you choose.',
+    a: 'Nothing. Talking with me, comparing plans and enrolling are all free. The insurance company pays me a commission if, and only if, you sign up, and a plan costs you the same through me as it would on your own. You still owe the plan’s own premium, deductible and copays.',
   },
   {
     q: 'Is 602 Medicare independent?',
-    a: 'Yes. I contract with multiple carriers rather than working for one. Independent does not mean every plan, though. No agent represents every plan in a market, which is why the disclaimer sits at the bottom of every page here, and why I will point you to Medicare.gov or 1-800-MEDICARE if you want to see the complete list.',
+    a: 'Yes. I hold contracts with several insurance companies and am employed by none of them. That still is not every plan sold in Maricopa County, no agent carries them all, so the disclaimer in the footer of every page says so, and Medicare.gov or 1-800-MEDICARE will show you the full list whenever you want it.',
   },
   {
     q: 'How can I verify Brian Penner’s insurance license?',
-    a: `Search National Producer Number ${site.agent.npn} in the Arizona Department of Insurance and Financial Institutions license search, or in the national producer lookup run by the state insurance regulators. It takes about two minutes and is worth doing for any agent before you hand over a Medicare number.`,
+    a: `Look up National Producer Number ${site.agent.npn} in the Arizona Department of Insurance and Financial Institutions license search, or in the national lookup the state insurance regulators run together. It is a two-minute check, and a smart one to make with anyone who asks for your Medicare number.`,
   },
   {
     q: 'Can I meet in person?',
-    a: `Yes. I am based in ${site.address.display} and meet face to face there and across the Valley, by arrangement. Phone and video work just as well if you would rather not drive. You can pick a time online for a ${site.consult.phrase}.`,
+    a: `Yes. I work out of ${site.address.display} and meet clients in person there and around the north and west Valley, by arrangement. If the drive on I-17 is not appealing, phone and video meetings are just as thorough. Book a ${site.consult.phrase} online whenever it suits you.`,
   },
 ];
 
@@ -114,7 +114,7 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     inLanguage: 'en-US',
     datePublished: published,
-    dateModified: published,
+    dateModified: '2026-12-12',
     author: { '@id': `${site.origin}/#organization` },
     reviewedBy: { '@id': `${site.origin}/#brian-penner` },
     publisher: { '@id': `${site.origin}/#organization` },
@@ -138,12 +138,12 @@ const schemaNodes = [
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
   publishedAt={published}
-  modifiedAt={published}
+  modifiedAt="2026-12-12"
 >
   <PageHero
-    eyebrow="Experience · Access · Follow-through"
+    eyebrow="Choosing a Phoenix-area Medicare agent"
     title="Why 602 Medicare"
-    lede="A Medicare agent should bring more than a quote. This page sets out what I do, in plain terms, next to the questions worth asking any agent you are considering. Me included."
+    lede="Anyone can email you a quote. Below is what I actually do for Valley clients, paired with the question you should put to any Medicare agent before you trust them, including me."
     breadcrumbs={breadcrumbs}
   >
     <div class="why__actions">
@@ -161,19 +161,19 @@ const schemaNodes = [
   <section class="section band--tint" data-caustics="0.2">
     <div class="wrap">
       <SectionHead
-        eyebrow="Compare the service behind the plan"
+        eyebrow="Before you pick anyone"
         title="602 Medicare and other Medicare agents"
       />
       <p class="why__how">
-        <strong>How to read this comparison.</strong>
-        My column describes my own services and credentials. The right-hand column is a checklist
-        of things to verify. It is not a finding that other agents lack them. No specific competitor
-        has been evaluated here, and other agents may offer the same services.
+        <strong>About this table.</strong>
+        The middle column covers 602 Medicare only. The last column is a set of questions for any
+        agent; it does not say anyone else falls short, since I have not reviewed other agencies,
+        and many of them may do exactly what I do.
       </p>
-      <p class="why__swipe">On a small screen, swipe the chart sideways to see all three columns.</p>
+      <p class="why__swipe">On a phone, slide the table to the left to read the last column.</p>
       <div class="table-scroll why__scroll" tabindex="0" role="region" aria-label="Agency comparison checklist">
         <table class="why__table">
-          <caption class="sr-only">Experience, service and local knowledge: a comparison checklist</caption>
+          <caption class="sr-only">Questions for any Phoenix-area Medicare agent, with 602 Medicare’s answers</caption>
           <thead>
             <tr>
               <th scope="col">What to compare</th>
@@ -201,9 +201,9 @@ const schemaNodes = [
         </table>
       </div>
       <p class="why__note">
-        Helping with a claim or an appeal does not guarantee a particular outcome. The insurer makes
-        its own coverage decisions. Provider participation has to be checked for the specific plan
-        and can change during the year. In-person appointments are by arrangement.
+        I can help you dispute a claim or file an appeal, but the insurance company decides the
+        result. A doctor in a network today may leave it mid-year, so networks are checked against
+        the exact plan you hold. In-person meetings are set up by arrangement.
       </p>
     </div>
   </section>
@@ -218,7 +218,7 @@ const schemaNodes = [
       <div class="why__cards">
         <div class="card" data-rise data-armed>
           <h3>Experience that asks better questions</h3>
-          <p>After twenty-two years the useful part is knowing what to ask before a plan is chosen: which doctors you would refuse to give up, what your prescriptions cost across a full year, and what happens to your coverage if you split the year somewhere cooler.</p>
+          <p>Two decades in, what helps most is the list of questions I ask first. Is there a specialist at a particular Valley hospital you will not give up? What does your medication list cost over twelve months, not one? Do you leave Arizona for the summer? Those answers usually pick the plan.</p>
         </div>
         <div class="card" data-rise data-armed style="--rise-delay:90ms">
           <h3>Someone who lives here</h3>
@@ -226,14 +226,14 @@ const schemaNodes = [
         </div>
         <div class="card" data-rise data-armed style="--rise-delay:180ms">
           <h3>Support after the paperwork</h3>
-          <p>Most of the value of an agent shows up in years two through ten, not on enrollment day. The billing question, the denied claim, the plan that changes its network in the fall: those come to me, not to a 1-800 number.</p>
+          <p>Enrollment day is the easy part. Years later, when a bill looks wrong, a claim is turned down or an October letter says your plan is changing, you call me in Anthem, not a 1-800 number.</p>
         </div>
       </div>
       <p class="why__after">
-        Before we talk, the
+        If you fill out the
         <a class="link" href={site.intake.url} target="_blank" rel="noopener">{site.intake.label}</a>
-        sends me your doctors and prescriptions, so the appointment is spent comparing plans instead
-        of collecting basics. Want the longer version of how I work?
+        first, I come to our meeting with Arizona plans already checked against your medications and
+        doctors. Want more on my background and how I work?
         <a class="link" href="/about/">About Brian</a>.
       </p>
     </div>
@@ -261,7 +261,7 @@ const schemaNodes = [
 
   <CtaBand
     title="Put a local advisor on your side."
-    body="Bring your questions, your current plan card, the names of your doctors and your prescription list. No cost, no obligation, and you will speak to Brian directly."
+    body="Have your Medicare card, any letters from your plan, your doctors’ names and your medication list nearby. The meeting is free, nothing is binding, and Brian is the one you talk to."
   />
 </BaseLayout>
 
