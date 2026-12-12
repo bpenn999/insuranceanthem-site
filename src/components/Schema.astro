@@ -192,11 +192,12 @@ const jsonLd = {
 
 // The same agency node (same @id, so consumers merge it) as a top-level object
 // carrying only the real profile links. Some parsers read sameAs from
-// top-level objects only and never descend into @graph.
+// top-level objects only, and only on nodes typed Organization (the agency
+// is one: InsuranceAgency is an Organization subtype, merged by @id).
 const profilesLd = sameAs.length
   ? {
       '@context': 'https://schema.org',
-      '@type': 'InsuranceAgency',
+      '@type': 'Organization',
       '@id': orgId,
       name: site.name,
       url: site.origin,
