@@ -17,6 +17,11 @@ const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: h1, path },
 ];
+// The visible "Last updated" line, as an ISO date for dateModified.
+const modifiedAt = (() => {
+  const d = new Date(`${updated} 12:00 UTC`);
+  return Number.isNaN(d.getTime()) ? undefined : d.toISOString().slice(0, 10);
+})();
 ---
 
 <BaseLayout
@@ -24,6 +29,7 @@ const breadcrumbs = [
   description={description}
   path={path}
   breadcrumbs={breadcrumbs}
+  modifiedAt={modifiedAt}
   density="light"
 >
   <PageHero eyebrow="Legal" title={h1} lede={lede} breadcrumbs={breadcrumbs} caustics="0.28" />

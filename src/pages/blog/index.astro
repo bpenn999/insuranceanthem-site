@@ -23,6 +23,10 @@ const title = 'Medicare Blog — Deadlines, Dates & Local Notes';
 const description =
   "Plain-English Medicare answers for Anthem, Scottsdale & the Phoenix metro — enrollment windows, plan comparisons, IRMAA and long-term care.";
 
+// Honest freshness: the hub changes whenever a post is published.
+const lastPost = posts.reduce<Date | undefined>((m, p) => (!m || p.date > m ? p.date : m), undefined);
+const modifiedAt = lastPost?.toISOString();
+
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Blog', path: '/blog/' },
@@ -38,6 +42,8 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     publisher: { '@id': `${site.origin}/#organization` },
     inLanguage: 'en-US',
+    author: { '@id': `${site.origin}/#brian-penner` },
+    ...(modifiedAt ? { dateModified: modifiedAt } : {}),
     blogPost: posts.map((p) => ({
       '@type': 'BlogPosting',
       headline: p.title,
@@ -55,6 +61,7 @@ const schemaNodes = [
   path="/blog/"
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
+  modifiedAt={modifiedAt}
 >
   <PageHero
     eyebrow="Blog"
@@ -71,6 +78,16 @@ const schemaNodes = [
 
   <section class="section section--tight" data-caustics="0.22">
     <div class="wrap">
+      <div class="hub__intro">
+        <h2>Who writes this blog, and how current is it?</h2>
+        <p>
+          Every post is written for Arizona readers and reviewed by {site.agent.name}, a licensed
+          independent Medicare agent (NPN {site.agent.npn}) with {site.agent.experience} in Medicare,
+          based in {site.address.display}. New posts go up most weekdays{lastPost && (
+            <>; the latest was published <time datetime={lastPost.toISOString().slice(0, 10)}>{lastPost.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></>
+          )}.
+        </p>
+      </div>
       {
         posts.length === 0 ? (
           <p class="empty">Nothing published yet — check back shortly.</p>
@@ -111,6 +128,9 @@ const schemaNodes = [
   .cards > li { display: flex; }
 
   .empty { color: var(--ink-muted); }
+  .hub__intro { max-width: 70ch; margin-bottom: var(--s-6); }
+  .hub__intro h2 { font-size: var(--t-xl); margin-bottom: var(--s-3); }
+  .hub__intro p { color: var(--ink-muted); }
   .hub__cross { margin-top: var(--s-7); font-size: var(--t-sm); color: var(--ink-muted); }
 
 </style>

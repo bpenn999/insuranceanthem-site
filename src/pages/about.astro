@@ -44,6 +44,9 @@ const schemaNodes = [
     '@type': 'AboutPage',
     url: abs('/about/'),
     mainEntity: { '@id': `${site.origin}/#brian-penner` },
+    author: { '@id': `${site.origin}/#brian-penner` },
+    publisher: { '@id': `${site.origin}/#organization` },
+    dateModified: '2026-12-12',
   },
   {
     '@type': 'FAQPage',
@@ -62,6 +65,7 @@ const schemaNodes = [
   path="/about/"
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
+  modifiedAt="2026-12-12"
 >
   <PageHero
     eyebrow="About"
@@ -85,7 +89,7 @@ const schemaNodes = [
           decide. That is it. Twenty-two years, one stage of life.
         </p>
 
-        <h2>What independent actually means</h2>
+        <h2>What does independent actually mean?</h2>
         <p>
           It means I contract with multiple carriers rather than working for one. No company sets
           my product shelf, and no company pays me more to recommend theirs — commission rates are
@@ -229,7 +233,7 @@ const schemaNodes = [
     <div class="wrap wrap--narrow">
       <SectionHead
         eyebrow="Fair questions"
-        title="The things worth asking any agent."
+        title="What should you ask any Medicare agent?"
         lede="Including the ones about how I get paid. If an agent will not answer these plainly, that is your answer."
       />
       <Faq items={aboutFaqs} openFirst />

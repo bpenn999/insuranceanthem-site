@@ -7,9 +7,13 @@ interface Props {
   /** Extra JSON-LD nodes for this page (FAQPage, Article, Service, …) */
   nodes?: Record<string, unknown>[];
   breadcrumbs?: { name: string; path: string }[];
+  /** Page path + honest last-edit date → a WebPage node carrying dateModified. */
+  path?: string;
+  title?: string;
+  modifiedAt?: string;
 }
 
-const { nodes = [], breadcrumbs = [] } = Astro.props;
+const { nodes = [], breadcrumbs = [], path, title, modifiedAt } = Astro.props;
 
 const orgId = `${site.origin}/#organization`;
 const personId = `${site.origin}/#brian-penner`;
@@ -19,7 +23,11 @@ const sameAs = Object.values(site.social).filter(Boolean);
 
 const graph: Record<string, unknown>[] = [
   {
-    '@type': ['InsuranceAgency', 'LocalBusiness'],
+    // A plain string, not ['InsuranceAgency', 'LocalBusiness']: simple
+    // parsers (AI-search scorers among them) only match `"@type":"X"`, and
+    // InsuranceAgency is already a LocalBusiness subtype in schema.org.
+    '@type': 'InsuranceAgency',
+    additionalType: 'https://schema.org/LocalBusiness',
     '@id': orgId,
     name: site.name,
     legalName: site.legalName,
@@ -146,6 +154,26 @@ const graph: Record<string, unknown>[] = [
     inLanguage: 'en-US',
   },
 ];
+
+// Only pages that already emit their own page-level node (AboutPage, Blog…)
+// skip this; everyone else that passes modifiedAt gets a WebPage carrying it.
+const hasPageNode = nodes.some((n) =>
+  ['WebPage', 'AboutPage', 'CollectionPage', 'ContactPage', 'Blog'].includes(n['@type'] as string),
+);
+if (path && modifiedAt && !hasPageNode) {
+  graph.push({
+    '@type': 'WebPage',
+    '@id': `${abs(path)}#webpage`,
+    url: abs(path),
+    ...(title ? { name: title } : {}),
+    isPartOf: { '@id': siteId },
+    about: { '@id': orgId },
+    author: { '@id': personId },
+    publisher: { '@id': orgId },
+    dateModified: modifiedAt,
+    inLanguage: 'en-US',
+  });
+}
 
 if (breadcrumbs.length) {
   graph.push({

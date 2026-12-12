@@ -30,7 +30,7 @@ const faqSchema = {
 };
 ---
 
-<BaseLayout title={title} description={description} path="/" schemaNodes={[faqSchema]}>
+<BaseLayout title={title} description={description} path="/" modifiedAt="2026-12-12" breadcrumbs={[{ name: 'Home', path: '/' }]} schemaNodes={[faqSchema]}>
   <!-- ── Hero ─────────────────────────────────────────────────────────── -->
   <section class="hero" data-caustics="0.68">
     {/* ── Background video (Brian, 2026-10-25) ──────────────────────────────
@@ -49,7 +49,7 @@ const faqSchema = {
       <source media="(max-width:820px)" srcset="/img/hero-saguaro-sunrise-m.webp" width="1080" height="1920" />
       <img class="hero__bg" src="/img/hero-saguaro-sunrise-1920.webp"
            srcset="/img/hero-saguaro-sunrise-800.webp 800w, /img/hero-saguaro-sunrise-1200.webp 1200w, /img/hero-saguaro-sunrise-1920.webp 1920w"
-           sizes="100vw" width="1920" height="1080" alt="" aria-hidden="true" fetchpriority="high" decoding="async" />
+           sizes="100vw" width="1920" height="1080" alt="Lone saguaro cactus against an Arizona desert sky at sunrise" fetchpriority="high" decoding="async" />
     </picture>
     <video class="hero__bg hero__video" muted playsinline loop preload="none" aria-hidden="true" tabindex="-1"
            data-webm="/video/hero-v4.webm" data-mp4="/video/hero-v4.mp4"
@@ -154,7 +154,7 @@ const faqSchema = {
     <div class="wrap">
       <SectionHead
         eyebrow="How it works"
-        title="Three steps. About forty minutes, total."
+        title="How does it work? Three steps, about forty minutes."
         lede="Most of the work happens before any paperwork comes out."
       />
       <ol class="steps">
@@ -194,7 +194,7 @@ const faqSchema = {
     <div class="wrap">
       <SectionHead
         eyebrow="Free tools"
-        title="Work some of it out yourself first."
+        title="Want to work some of it out yourself first?"
         lede="No email gate, no sign-up, nothing saved. Use them, close the tab, and call only if you want to."
       />
       <ToolsPreview />
@@ -323,7 +323,7 @@ const faqSchema = {
     <div class="wrap wrap--narrow">
       <SectionHead
         eyebrow="Common questions"
-        title="The things everybody asks first."
+        title="What does everybody ask first?"
       />
       <Faq items={homeFaqs} openFirst />
     </div>
@@ -338,7 +338,7 @@ const faqSchema = {
       <div class="wrap">
         <SectionHead
           eyebrow="From the blog"
-          title="What's new in Arizona Medicare."
+          title="What's new in Arizona Medicare?"
         />
         <ul class="latest">
           {posts.slice(0, 3).map((p, i) => (

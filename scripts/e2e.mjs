@@ -1402,7 +1402,7 @@ console.log('\nService area — city pages');
     const a = await evaluate(p, `
       const ld = [...document.querySelectorAll('script[type="application/ld+json"]')]
         .flatMap(s => { try { return JSON.parse(s.textContent)['@graph'] || []; } catch { return []; } });
-      const org = ld.find(n => (n['@type'] || []).includes && n['@type'].includes('LocalBusiness'));
+      const org = ld.find(n => (n['@type'] || []).includes && n['@type'] === 'InsuranceAgency');
       const svc = ld.find(n => n['@type'] === 'Service');
       const faq = ld.find(n => n['@type'] === 'FAQPage');
       const text = document.body.innerText;
