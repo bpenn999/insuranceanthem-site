@@ -109,7 +109,7 @@ const schemaNodes = [
           independent Medicare agent (NPN {site.agent.npn}) with {site.agent.experience} in Medicare,
           based in {site.address.display}. New posts go up most weekdays{lastPost && (
             <>; the latest was published <time datetime={lastPost.toISOString().slice(0, 10)}>{lastPost.toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</time></>
-          )}.
+          )}. What his clients say is on the <a href="/about/#testimonials" class="link">client testimonials</a> section of his About page.
         </p>
       </div>
       {
