@@ -54,6 +54,8 @@ sources:
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
+**Already in a Medicare Advantage plan on January 1?** Whether you picked it or your carrier moved you into it, you get one more change from January 1 to March 31, 2027 (the Medicare Advantage Open Enrollment Period): another Advantage plan, or Original Medicare plus a drug plan. If your plan ended and you picked nothing, you are in Original Medicare on January 1, that window does not apply, and February 28 is your deadline. [Every window after December 7](/blog/can-i-change-my-medicare-plan-after-december-7/).
+
 I am writing this for Peoria, and for north Peoria in particular, because Wellcare's Maricopa plans sat in a specific niche there. Wellcare Giveback was the plan a lot of 85383 households chose for the Part B reduction, and Wellcare Simple Value was the one chosen for its low cap. Both end. The plan that continues, plain Wellcare Simple, has a lower cap than either of them, which makes the in-house move look obvious on paper — and the network check that follows is where the actual decision lives.
 
 ## What is happening nationally

@@ -54,6 +54,8 @@ sources:
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
+**Already in a Medicare Advantage plan on January 1?** Whether you picked it or your carrier moved you into it, you get one more change from January 1 to March 31, 2027 (the Medicare Advantage Open Enrollment Period): another Advantage plan, or Original Medicare plus a drug plan. If your plan ended and you picked nothing, you are in Original Medicare on January 1, that window does not apply, and February 28 is your deadline. [Every window after December 7](/blog/can-i-change-my-medicare-plan-after-december-7/).
+
 The headline from CMS is the opposite of alarming: Arizona has 148 Medicare Advantage plans available for 2027 against 133 this year, the average plan premium fell from $4.47 to $2.81, and every one of the state's 1,560,534 people with Medicare has access to a $0-premium plan. Both things are true at once. The menu grew; particular dishes came off it. If yours is one of them, the statewide average is no comfort, so here is the list.
 
 ## The eight general plans ending in Maricopa County

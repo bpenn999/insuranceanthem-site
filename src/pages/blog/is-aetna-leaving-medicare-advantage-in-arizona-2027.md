@@ -52,6 +52,8 @@ sources:
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
+**Already in a Medicare Advantage plan on January 1?** Whether you picked it or your carrier moved you into it, you get one more change from January 1 to March 31, 2027 (the Medicare Advantage Open Enrollment Period): another Advantage plan, or Original Medicare plus a drug plan. If your plan ended and you picked nothing, you are in Original Medicare on January 1, that window does not apply, and February 28 is your deadline. [Every window after December 7](/blog/can-i-change-my-medicare-plan-after-december-7/).
+
 I am writing this for north Peoria specifically, because that is where the question has been coming from. The 85383 corridor and Vistancia hold a lot of households who arrived in the last few years from a state where a PPO is the normal shape of a health plan, looked at the Maricopa menu on arrival, and chose an Aetna PPO because it felt familiar. A fair number of them are holding the Elite PPO's non-renewal letter this week, and the first thing they ask is whether Aetna is leaving. It is not. The second thing they ask is whether "the other Aetna plan" is the answer, and that is the part worth slowing down on.
 
 ## What Aetna said about 2027

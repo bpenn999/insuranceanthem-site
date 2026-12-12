@@ -52,6 +52,8 @@ sources:
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
+**Already in a Medicare Advantage plan on January 1?** Whether you picked it or your carrier moved you into it, you get one more change from January 1 to March 31, 2027 (the Medicare Advantage Open Enrollment Period): another Advantage plan, or Original Medicare plus a drug plan. If your plan ended and you picked nothing, you are in Original Medicare on January 1, that window does not apply, and February 28 is your deadline. [Every window after December 7](/blog/can-i-change-my-medicare-plan-after-december-7/).
+
 Yesterday I listed [which Arizona plans are ending for 2027](/blog/medicare-advantage-plans-ending-arizona-2027/). This is the next question, the one that comes by phone the day the letter lands: *what do I actually do?* The answer in Peoria has a local shape, because the plan you pick next matters less than whether its network reaches the doctors you already drive to — in Sun City, at Arrowhead, along Happy Valley Road — and because a city stitched across the Peoria–Glendale–Sun City seam is exactly where "my neighbor switched to X" is the wrong research method.
 
 ## First, read which letter you have

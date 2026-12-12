@@ -122,6 +122,8 @@ There are two exceptions worth knowing. The first is the trial right: if this is
 
 **Missed December 7?** If your plan is ending, you can still switch through February 28. Pick a plan by December 31 and it starts January 1.
 
+**Already in a Medicare Advantage plan on January 1?** Whether you picked it or your carrier moved you into it, you get one more change from January 1 to March 31, 2027 (the Medicare Advantage Open Enrollment Period): another Advantage plan, or Original Medicare plus a drug plan. If your plan ended and you picked nothing, you are in Original Medicare on January 1, that window does not apply, and February 28 is your deadline. [Every window after December 7](/blog/can-i-change-my-medicare-plan-after-december-7/).
+
 For Access AZ-15 or CareFlex AZ-17 members, and for the Peoria household with a parent in Prescott or Lake Havasu on one of them, the rules are the discontinued-plan rules. Coverage ends December 31. Annual Enrollment, **October 15 to December 7**, is the clean path to a January 1 start on another plan; UnitedHealthcare's FAQ says affected members may enroll in another plan between October 15 and December 31 for a January 1 date, and the federal special period for a non-renewed plan runs to **February 28, 2027**; a choice made in January or February starts the first of the next month, with Original Medicare in between. The Medigap guaranteed-issue window is **November 1, 2026 to March 4, 2027** for Plans A, B, D, G, K and L. Do nothing and you are in Original Medicare on January 1 with no drug plan and no cap. [What to do when your plan is discontinued](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) walks the calendar week by week.
 
 ## The dates
