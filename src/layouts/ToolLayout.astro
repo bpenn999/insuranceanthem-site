@@ -4,7 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ToolsPreview from '../components/ToolsPreview.astro';
 import SectionHead from '../components/SectionHead.astro';
-import { toolBySlug } from '../data/tools';
+import { toolBySlug, tools } from '../data/tools';
 import { abs } from '../config/site';
 import type { Faq } from '../data/faqs';
 
@@ -20,6 +20,10 @@ interface Props {
 
 const { slug, title, description, h1, lede, faqs = [] } = Astro.props;
 const tool = toolBySlug(slug);
+// Under each tool: three related tiles, the rest linked by name (dup-guard 12/12 —
+// the full nine-tile grid on every tool page made them near-duplicates of each other).
+const related = tool?.related ?? [];
+const others = tools.filter((t) => t.slug !== slug && !related.includes(t.slug));
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -100,8 +104,19 @@ const schemaNodes = [
 
   <section class="section" data-caustics="0.3">
     <div class="wrap">
+      {tool?.next && (
+        <div class="tool-next prose">
+          <h2>What should you do with your result?</h2>
+          <p>{tool.next}</p>
+        </div>
+      )}
       <SectionHead eyebrow="Other tools" title="While you're here." />
-      <ToolsPreview exclude={slug} />
+      <ToolsPreview only={related} />
+      <p class="tool-others">
+        More free tools:{' '}
+        {others.map((t, i) => (<>{i > 0 && ' · '}<a href={`/tools/${t.slug}/`}>{t.name}</a></>))}
+        {' '}· <a href="/tools/">All tools</a>
+      </p>
     </div>
   </section>
 
@@ -136,6 +151,8 @@ const schemaNodes = [
     line-height: 1.6;
   }
   .tool-disclaimer p + p { margin-top: 0.6rem; }
+  .tool-next { max-width: 44rem; margin: 0 auto var(--s-6); }
+  .tool-others { margin-top: var(--s-5); font-size: var(--t-sm); color: var(--ink-muted); }
 
   /* --- form primitives shared by all four tools --- */
   .t-field { display: grid; gap: 0.4rem; margin-bottom: var(--s-5); }

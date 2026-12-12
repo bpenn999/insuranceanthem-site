@@ -10,6 +10,13 @@ export interface Tool {
   cta: string;
   minutes: number;
   icon: 'compass' | 'calendar' | 'calculator' | 'list' | 'scale' | 'refund' | 'home';
+  /** One-line summary used only on the /tools/ hub (dup-guard 12/12: the hub
+   *  summarizes, it does not repeat the tile text shown elsewhere). */
+  hubBlurb: string;
+  /** Three tools shown with full tiles under this tool; the rest are linked by name. */
+  related: string[];
+  /** "What to do with your result" paragraph shown only on this tool's page. */
+  next: string;
 }
 
 export const tools: Tool[] = [
@@ -21,6 +28,10 @@ export const tools: Tool[] = [
     cta: 'Find my plan type',
     minutes: 2,
     icon: 'compass',
+    hubBlurb: 'A quick lean toward Medicare Advantage or a Medigap policy, with the reasons spelled out.',
+    related: ['medicare-cost-estimator', 'plan-g-vs-plan-n', 'part-b-giveback'],
+    next:
+      'Treat the result as a direction, not a decision. If it leans toward a Supplement, the next question is which letter and at what price, and whether you are still inside the six-month window when no insurer can turn you down for health reasons. If it leans toward Advantage, the next question is whether your own doctors are in the network and how your prescriptions are covered. Either way, a short call with Brian turns the lean into a short list of real Arizona plans. It also helps to answer the six questions a second time as if you were five or ten years older. Many people pick a structure for the health they have at 65, but the choice is hardest to undo later, because moving from Advantage back to a Supplement outside your open enrollment window can mean answering health questions. If the answers flip when you picture yourself older, that is worth raising on the call.',
   },
   {
     slug: 'enrollment-timeline',
@@ -30,6 +41,10 @@ export const tools: Tool[] = [
     cta: 'Check my dates',
     minutes: 1,
     icon: 'calendar',
+    hubBlurb: 'Your personal sign-up dates and the deadlines that carry penalties.',
+    related: ['late-enrollment-penalty-calculator', 'part-a-premium', 'plan-type-finder'],
+    next:
+      'Put the dates on a calendar the day you get them. If your window has already opened, there is rarely a reason to wait: enrolling in the first three months gets coverage started on the first day of your birthday month. If you are still working with coverage from a current employer, your dates may be different, and the enrollment guide walks through that route. Brian can check the dates with you and file the application on the same call. The dates shown are an estimate built from the birthday you entered; Social Security makes the final determination, and your Medicare card will show the actual start dates for Part A and Part B. Keep a note of when your Medigap open enrollment begins as well, because that six-month window starts with Part B and does not come back, and it is the easiest time to buy a Supplement in Arizona.',
   },
   {
     slug: 'medicare-cost-estimator',
@@ -39,6 +54,10 @@ export const tools: Tool[] = [
     cta: 'Estimate my year',
     minutes: 3,
     icon: 'calculator',
+    hubBlurb: 'A full-year cost comparison of Advantage against a Supplement with Part D.',
+    related: ['plan-type-finder', 'irmaa-estimator', 'plan-g-vs-plan-n'],
+    next:
+      'Run it twice: once for an ordinary year and once for a bad one with a hospital stay. The gap between the two answers is the real difference between the structures, and it is usually larger than the premium difference. Then check the inputs that only you can supply, such as how often you actually see specialists. When the numbers are close, the deciding factor is often your doctors and your travel, which a calculator cannot weigh for you. Remember that the Supplement column assumes you keep the same plan letter for years, while Advantage plans can change their copays, networks and drug lists every January. So the estimate describes one year, not a decade. If you are close to choosing, bring the two totals and your list of doctors and prescriptions to a review, and Brian will price the real plans available in your county against them.',
   },
   {
     slug: 'irmaa-estimator',
@@ -48,6 +67,10 @@ export const tools: Tool[] = [
     cta: 'Check my bracket',
     minutes: 1,
     icon: 'list',
+    hubBlurb: 'Which income bracket, if any, adds a surcharge to your Part B and Part D.',
+    related: ['medicare-cost-estimator', 'part-a-premium', 'late-enrollment-penalty-calculator'],
+    next:
+      'If you land just over a threshold, look at the tax return the bracket is based on: a one-time event such as selling a house or a business can push a single year higher. If your income has dropped since then because you retired or lost a spouse, Social Security has an appeal for that, and the IRMAA appeal guide explains the form. Brian can also go over how income planning in the next few years affects what you will pay. Remember that the bracket looks back two years, so the income on your tax return from two years ago sets this year\'s surcharge, and the bracket is recalculated every year. A surcharge in one year does not mean you will pay it forever. Married couples are measured on joint income if they file jointly, so a change in filing status can also move the result.',
   },
   {
     slug: 'plan-g-vs-plan-n',
@@ -57,6 +80,10 @@ export const tools: Tool[] = [
     cta: 'Find my breakeven',
     minutes: 2,
     icon: 'scale',
+    hubBlurb: 'The visit count where Plan N stops being the cheaper Supplement.',
+    related: ['plan-type-finder', 'medicare-cost-estimator', 'irmaa-estimator'],
+    next:
+      'Your breakeven only matters next to real prices, and those differ by insurer, by age and by ZIP code. Ask for both letters from the same companies so the comparison is fair. Also check whether your doctors accept Medicare assignment, because excess charges are the one gap Plan N leaves that can grow. If you are already on Plan G and thinking about switching, health questions may apply outside your open enrollment window, so talk it through before you cancel anything. Remember that the comparison is about the letter, not the brand: Plan G pays the same benefits whichever insurer sells it, and so does Plan N. What differs is the premium today and how fast that premium has risen in the past, which is worth asking about directly. Brian can show you both letters side by side from the insurers he works with in your ZIP code.',
   },
   {
     slug: 'part-b-giveback',
@@ -66,6 +93,10 @@ export const tools: Tool[] = [
     cta: 'Estimate my giveback',
     minutes: 1,
     icon: 'refund',
+    hubBlurb: 'What a Part B premium reduction is worth in dollars, and its limits.',
+    related: ['plan-type-finder', 'medicare-cost-estimator', 'irmaa-estimator'],
+    next:
+      'Once you know the dollar figure, set it against the rest of the plan: its network, its drug coverage and its out-of-pocket maximum. A giveback that saves a modest amount each month can be outweighed by one hospital stay on a plan with a higher maximum. Only some Advantage plans offer it and only in some counties, so Brian checks which plans in your area have one and whether they also cover your doctors. Also keep in mind that the reduction is credited through Social Security, so it shows up as a smaller deduction from your benefit rather than a payment from the plan. It does not reduce an IRMAA surcharge. If you are comparing two plans and only one has a giveback, add it to that plan\'s side of the ledger, then compare the full yearly cost.',
   },
   {
     slug: 'part-a-premium',
@@ -75,6 +106,10 @@ export const tools: Tool[] = [
     cta: 'Check my quarters',
     minutes: 1,
     icon: 'calendar',
+    hubBlurb: 'Whether your work history makes Part A free, and if not, what it costs.',
+    related: ['enrollment-timeline', 'late-enrollment-penalty-calculator', 'irmaa-estimator'],
+    next:
+      'If you come up short on quarters, check a spouse\'s record before you pay anything, because it can change the answer entirely. Your Social Security statement shows your own count. If you will be buying Part A, the timing of Part B matters too, so it is worth getting the enrollment dates right before you apply. If you do have to buy Part A, the premium is set each year, so the figure here applies to the year shown. Working longer can also close the gap, since every additional quarter you earn counts toward the forty that make Part A premium-free. Your Social Security statement lists your quarters, and Brian can go over the numbers with you before you choose a start date, including whether delaying Part A makes sense if you are still covered at work.',
   },
   {
     slug: 'late-enrollment-penalty-calculator',
@@ -84,6 +119,10 @@ export const tools: Tool[] = [
     cta: 'Calculate my penalty',
     minutes: 1,
     icon: 'calculator',
+    hubBlurb: 'The monthly penalty for signing up late for Part B or Part D.',
+    related: ['enrollment-timeline', 'part-a-premium', 'irmaa-estimator'],
+    next:
+      'Before you accept a penalty, check whether you had coverage that counts: a current employer\'s group plan for Part B, or creditable drug coverage for Part D. If you did, gather the proof, such as the employer form or the creditable coverage letter, because it can remove the penalty entirely. If you have not enrolled yet, the sooner you do, the fewer months are added. Brian can help you sort out which situation applies. The figures shown are an estimate based on the months you entered and this year\'s base amounts, which change each January. If you think the penalty on a Social Security letter is wrong, you can ask for a reconsideration; for Part D, the plan will send you a form with a deadline for returning it. Keep copies of everything you send.',
   },
   {
     slug: 'cost-of-care',
@@ -93,6 +132,10 @@ export const tools: Tool[] = [
     cta: 'Estimate care costs',
     minutes: 2,
     icon: 'home',
+    hubBlurb: 'Typical yearly costs of home care, assisted living and nursing care in Arizona.',
+    related: ['medicare-cost-estimator', 'plan-type-finder', 'enrollment-timeline'],
+    next:
+      'The figure shows the size of the gap Medicare leaves for custodial care. Planning for it is easier the earlier you start, while more options remain open. The usual routes are personal savings, long-term care coverage, life insurance with care benefits and, for people with limited assets, Arizona\'s Medicaid long-term care program (ALTCS). Brian can talk through which of these is realistic for you. The yearly figures are an estimate of typical costs, and prices vary across the Valley and the rest of the state, so ask any facility or agency for its current rates. Medicare\'s role is limited to skilled care for a short period, which is why the planning conversation usually belongs alongside your Medicare decisions rather than years later, when a health event can leave fewer choices and less time to compare them.',
   },
 ];
 

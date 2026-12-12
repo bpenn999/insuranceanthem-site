@@ -7,10 +7,15 @@ interface Props {
   limit?: number;
   /** Hide the tool matching this slug (used on tool pages themselves) */
   exclude?: string;
+  /** 'hub' = the /tools/ page's own one-line summaries. */
+  variant?: 'default' | 'hub';
+  /** Show exactly these slugs, in this order. */
+  only?: string[];
 }
-const { limit, exclude } = Astro.props;
+const { limit, exclude, variant = 'default', only } = Astro.props;
 
 let list = tools;
+if (only) list = only.map((s) => tools.find((t) => t.slug === s)).filter((t): t is (typeof tools)[number] => !!t);
 if (exclude) list = list.filter((t) => t.slug !== exclude);
 if (limit) list = list.slice(0, limit);
 ---
@@ -26,7 +31,7 @@ if (limit) list = list.slice(0, limit);
               <span class="tool__time">{t.minutes} min</span>
             </header>
             <h3 class="tool__title">{t.name}</h3>
-            <p class="tool__blurb">{t.blurb}</p>
+            <p class="tool__blurb">{variant === 'hub' ? t.hubBlurb : t.blurb}</p>
             <span class="tool__cta">
               {t.cta}
               <svg viewBox="0 0 14 10" aria-hidden="true">
