@@ -45,77 +45,77 @@ type Step = { h: string; p: string; links?: { label: string; href: string; prima
 
 const t65: Step[] = [
   {
-    h: 'Check whether you’re signed up automatically',
-    p: 'If you already get Social Security (or Railroad Retirement) benefits at least 4 months before you turn 65, you’re enrolled in Part A and Part B automatically. Your Medicare card arrives in the mail about 3 months before your 65th birthday. If that’s you, skip to step 5.',
+    h: 'See if Social Security will enroll you on its own',
+    p: 'Arizonans who start Social Security or Railroad Retirement benefits at least four months before their 65th birthday are enrolled in Part A and Part B with no application, and the Medicare card is mailed about three months ahead. If that fits you, move on to step 5. If you have not claimed benefits yet, you need to apply.',
   },
   {
-    h: 'Know your 7-month window',
-    p: 'Your Initial Enrollment Period starts 3 months before the month you turn 65 and ends 3 months after it. Sign up in the first 3 months and your coverage starts on the 1st of your birthday month. Wait until your birthday month or later and it starts the month after you sign up.',
+    h: 'Work out your seven-month enrollment window',
+    p: 'The Initial Enrollment Period opens three months before your 65th-birthday month and closes three months after it. Enroll in the first three months and Medicare begins on the first of your birthday month. Enroll in your birthday month or later and it begins the following month.',
     links: [{ label: 'See my enrollment timeline', href: '/tools/enrollment-timeline/' }],
-    tip: 'Sign up early. There’s no benefit to waiting, and waiting past your window can mean a late penalty that lasts for life.',
+    tip: 'Enroll at the front of the window. Holding off buys you nothing, and letting the window close can attach a penalty to your premium permanently.',
   },
   {
-    h: 'Create your my Social Security account',
-    p: 'Social Security’s online application asks you to sign in. You’ll do that with a Login.gov or ID.me account. Have your email, phone and a government photo ID (like your driver’s license) ready.',
+    h: 'Open a my Social Security account',
+    p: 'The online Medicare application requires a sign-in through Login.gov or ID.me. Keep an email address, a phone that receives texts, and an Arizona driver’s license or other government photo ID beside you while you set it up.',
     links: [{ label: 'How to set up your account', href: '#account' }],
   },
   {
-    h: 'Apply for Part A and Part B online',
-    p: 'On Social Security’s “Sign up for Medicare” page, choose “Apply for myself.” Prefer to talk to someone? Call Social Security at 1-800-772-1213, or visit your local office.',
+    h: 'Send in your Part A and Part B application',
+    p: 'Use the “Sign up for Medicare” page at Social Security and select the option to apply for yourself. If you would rather speak with someone, call 1-800-772-1213, or use the office locator to find the Social Security office closest to you in the Valley.',
     links: [
       { label: 'Apply at Social Security', href: SSA_SIGNUP, primary: true, ext: true },
       { label: 'Find your local office', href: SSA_OFFICE, ext: true },
     ],
   },
   {
-    h: 'Watch for your Medicare card',
-    p: 'Your red, white and blue card shows your Medicare number and the dates Part A and Part B start. Keep it handy, because you’ll need it to choose your coverage.',
+    h: 'Check your Medicare card when it comes',
+    p: 'The card lists your Medicare number and when Part A and Part B take effect. Confirm everything is right and put it somewhere you can find it; you will need it when we pick your plan.',
   },
   {
-    h: 'Choose how you’ll get your coverage',
-    p: 'Original Medicare doesn’t cover everything. Most people add either a Medicare Supplement plus a Part D drug plan, or a Medicare Advantage plan. Your 6-month Medicare Supplement open enrollment starts the month your Part B begins. During those 6 months you can’t be turned down for your health.',
+    h: 'Decide what to add to Original Medicare',
+    p: 'Original Medicare has deductibles and coinsurance with no yearly cap. In the Phoenix area most people pair it with a Medicare Supplement and a Part D plan, or replace it with a Medicare Advantage plan. Your six-month Supplement open enrollment starts with your Part B start month, and while it lasts no insurer can decline you for health reasons.',
     links: [{ label: 'Book my free enrollment call', href: BOOK, primary: true }],
   },
 ];
 
 const employer: Step[] = [
   {
-    h: 'Make sure you qualify for the 8-month window',
-    p: 'You get a penalty-free Special Enrollment Period if you (or your spouse) had health coverage through current employment since turning 65, and the employer has 20 or more employees. You have 8 months from when the job or the coverage ends, whichever comes first.',
-    tip: 'COBRA and retiree coverage don’t count. The 8-month clock starts when the job ends, not when COBRA runs out.',
+    h: 'Confirm you have the eight-month Special Enrollment Period',
+    p: 'If you or your spouse have been covered by a current employer’s health plan since you turned 65, and that employer has at least 20 employees, you can sign up for Part B later with no penalty. You get eight months from the end of the job or the coverage, whichever happens first.',
+    tip: 'COBRA and retiree health plans, including plans for retired public employees, are not current-employment coverage. The eight months run from the last day of work, not the last day of COBRA.',
   },
   {
-    h: 'Pick your Part B start date',
-    p: 'Most people choose the 1st of the month after their employer coverage ends, so there’s no gap. You’ll write this date on the CMS-40B.',
+    h: 'Choose the day Part B begins',
+    p: 'Pick the first of the month right after your employer plan ends to avoid any uncovered days. That date goes on your CMS-40B.',
   },
   {
-    h: 'Fill out form CMS-40B',
-    p: 'This is your application for Part B. Send us your answers and we’ll fill it out for you and go over it with you before you sign. Or fill it out yourself online.',
+    h: 'Complete the CMS-40B',
+    p: 'The CMS-40B is the Part B enrollment form. Give us your details and we will prepare it and review it with you before you sign, or fill it in yourself with our online version.',
     links: [{ label: 'Have us fill it out for you', href: XFORM, primary: true, ext: true }, { label: 'Fill it out yourself online', href: '/enroll-in-medicare/forms/' }, { label: 'Blank CMS-40B (PDF)', href: FORM_40B }],
   },
   {
-    h: 'Have your employer fill out form CMS-L564',
-    p: 'You fill in Section A. Your employer’s HR or benefits office fills in Section B to confirm your group coverage. Ask early, because this is the step that usually takes longest.',
+    h: 'Get Section B of the CMS-L564 from your employer',
+    p: 'You handle Section A. Your employer’s HR or benefits team handles Section B, confirming when your group coverage ran. Hand it to them early; employers are usually the slowest part of the process.',
     links: [{ label: 'Have us fill it out for you', href: XFORM, primary: true, ext: true }, { label: 'Fill it out yourself online', href: '/enroll-in-medicare/forms/' }, { label: 'Blank CMS-L564 (PDF)', href: FORM_L564 }],
-    tip: 'If your employer can’t complete it, Social Security can accept other proof of coverage, such as pay stubs or W-2s showing health premiums. Call us and we’ll help you sort it out.',
+    tip: 'Employer out of business or not responding? Social Security will consider other proof, like pay stubs or W-2s that show health premiums. Call us and we will help you assemble it.',
   },
   {
-    h: 'Send both forms to Social Security',
-    p: 'Upload them online through Social Security’s Part B application, or fax or mail them to your local Social Security office. Make copies first.',
+    h: 'Deliver the forms to Social Security',
+    p: 'Upload both forms through Social Security’s online Part B page, or fax or mail them to a Social Security office in Arizona. Keep a copy of every page for your records.',
     links: [
       { label: 'Upload at Social Security', href: SSA_PARTB, primary: true, ext: true },
       { label: 'Find your local office', href: SSA_OFFICE, ext: true },
     ],
   },
   {
-    h: 'Sign up for Part A if you haven’t yet',
-    p: 'Part A is usually premium-free. If you don’t have it yet, apply online at Social Security.',
+    h: 'Add Part A if you are not enrolled',
+    p: 'Part A costs nothing for most people. Apply online with Social Security if you never signed up.',
     links: [{ label: 'Apply at Social Security', href: SSA_SIGNUP, ext: true }],
-    tip: 'Have a Health Savings Account (HSA)? Part A can start up to 6 months back, so stop HSA contributions 6 months before you sign up. That avoids a tax penalty.',
+    tip: 'Funding a Health Savings Account? Part A can be made retroactive by up to six months, so end HSA contributions six months before you apply to stay clear of a tax penalty.',
   },
   {
-    h: 'Line up your drug coverage and your plan',
-    p: 'You have 2 months after your employer coverage ends to join a Part D drug plan or Medicare Advantage plan without a penalty. Keep the letter from your employer that says your drug coverage was “creditable.” Your 6-month Medicare Supplement window starts when Part B begins.',
+    h: 'Set up your drug coverage and plan',
+    p: 'After employer coverage stops, you have two months to join a Part D or Medicare Advantage plan with no late penalty. Hang on to your employer’s letter stating your drug coverage was creditable. Your six-month Supplement window opens when Part B starts.',
     links: [{ label: 'Book my free enrollment call', href: BOOK, primary: true }],
   },
 ];
@@ -123,23 +123,23 @@ const employer: Step[] = [
 const faqs = [
   {
     q: 'Do I need a my Social Security account to sign up for Medicare?',
-    a: 'To apply online, yes. Social Security asks you to sign in with Login.gov or ID.me. If you would rather not set one up, you can sign up by phone at 1-800-772-1213 or in person at your local Social Security office.',
+    a: 'Only for the online application, which requires a Login.gov or ID.me sign-in. Without an account you can still enroll by calling Social Security at 1-800-772-1213 or by going to a Social Security office in person.',
   },
   {
     q: 'Can I delay Medicare if I’m still working?',
-    a: 'Usually, if your health coverage comes from current employment (yours or your spouse’s) and the employer has 20 or more employees. Many people take premium-free Part A and delay Part B. If the employer has fewer than 20 employees, Medicare usually pays first at 65, so delaying can leave you underinsured. Check with your benefits office before you rely on it.',
+    a: 'In many cases. If your health plan comes from your or your spouse’s current job and the employer has 20 or more employees, you can take premium-free Part A and wait on Part B. At smaller employers, Medicare usually becomes the primary payer at 65, so going without Part B can leave you exposed. Confirm with your benefits office before you decide.',
   },
   {
     q: 'What if my employer won’t fill out the CMS-L564?',
-    a: 'Social Security can accept other proof of group coverage, such as pay stubs showing health insurance premiums, W-2s showing pre-tax premiums, or a statement from the insurer. Send what you have with your CMS-40B and call us if you get stuck.',
+    a: 'Social Security accepts substitutes for the employer section, such as pay stubs showing health premium deductions, W-2s showing pre-tax premiums, or a letter from the health insurer. Include whatever you have with the CMS-40B, and call us if you are not sure it is enough.',
   },
   {
     q: 'Does COBRA count as employer coverage for Medicare?',
-    a: 'No. COBRA and retiree coverage are not coverage through current employment. Your 8-month Part B window starts when the job ends, even if COBRA continues longer.',
+    a: 'It does not. Medicare treats COBRA and retiree plans differently from coverage through a current job, so your eight-month Part B window begins when employment ends, however long COBRA lasts.',
   },
   {
     q: 'Does it cost anything to have 602 Medicare help me enroll?',
-    a: `No. There is no fee for the help, the forms or the plan comparison. Call ${site.phone.display} or book a time online, and ${site.agent.name} will walk you through each step.`,
+    a: `Nothing. The help, the forms and the plan comparison are free. Call ${site.phone.display} or book online, and ${site.agent.name} will take you through every step.`,
   },
 ];
 
@@ -160,7 +160,7 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     inLanguage: 'en-US',
     datePublished: published,
-    dateModified: published,
+    dateModified: '2026-12-12',
     author: { '@id': `${site.origin}/#organization` },
     reviewedBy: { '@id': `${site.origin}/#brian-penner` },
     publisher: { '@id': `${site.origin}/#organization` },
@@ -180,24 +180,24 @@ const schemaNodes = [
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
   publishedAt={published}
-  modifiedAt={published}
+  modifiedAt="2026-12-12"
 >
   <PageHero
     eyebrow="Step by step · No cost for our help"
     title="How to Enroll in Medicare"
-    lede="Every step is below. But you don’t have to do this alone: book a free call and we’ll enroll you, start to finish, by phone."
+    lede="Here is the full Arizona checklist, whether you are turning 65 or retiring off a work plan. Prefer a guide? Book a free call and Brian will enroll you by phone from start to finish."
     breadcrumbs={breadcrumbs}
   >
     <div class="en__urgent">
-      <p class="en__urgent-h">Let us enroll you. It’s free, and it’s faster.</p>
-      <p class="en__urgent-p">Medicare runs on deadlines. Miss your window or pick the wrong start date and you can face a gap in coverage or a late penalty that lasts for life. On one call we’ll check your dates, do the application with you and line up your coverage.</p>
+      <p class="en__urgent-h">Have Brian enroll you, at no cost.</p>
+      <p class="en__urgent-p">Medicare enrollment is a set of deadlines. Get one wrong and you can go months without coverage or carry a late penalty for life. In a single phone call Brian confirms your dates, completes the application with you and sets up your plan.</p>
       <div class="en__urgent-a">
         <a class="btn btn--lg" href={BOOK} data-cta="enroll-hero-book">Book my free enrollment call</a>
         <a class="btn btn--ghost btn--lg" href={site.phone.href} data-cta="enroll-hero-call">Call {site.phone.display}</a>
       </div>
-      <p class="en__urgent-f">Fall is our busiest season. Grab a time now, before your window gets close.</p>
+      <p class="en__urgent-f">Appointments go quickly in the fall, so book yours well ahead of your deadline.</p>
     </div>
-    <p class="en__diy">Prefer to do it yourself? Pick your path:</p>
+    <p class="en__diy">Going it alone? Pick the route that matches you:</p>
     <div class="en__paths">
       <a class="en__path" href="#turning-65">
         <span class="en__path-k">Path 1</span>
@@ -220,14 +220,14 @@ const schemaNodes = [
       <SectionHead eyebrow="Before you start" title="Set up your my Social Security account" />
       <div class="en__acct">
         <ol class="en__mini">
-          <li><strong>Go to Social Security’s account page</strong> and choose how to sign in.</li>
-          <li><strong>Pick Login.gov</strong> if you live in the U.S. and aren’t sure. Pick <strong>ID.me</strong> if you already have one.</li>
-          <li><strong>Have these ready:</strong> your email, a phone that gets texts, and a government photo ID like your driver’s license. ID.me also needs a camera for a selfie.</li>
-          <li><strong>Sign in to my Social Security</strong> with your new account. You’ll use it to apply for Medicare and check your status.</li>
+          <li><strong>Visit the my Social Security sign-in page</strong> and select a sign-in option.</li>
+          <li><strong>Login.gov</strong> suits most people. If you set up <strong>ID.me</strong> before, use it.</li>
+          <li><strong>Keep nearby:</strong> an email address, a texting-capable phone, and photo ID such as an Arizona driver’s license. ID.me asks for a selfie too.</li>
+          <li><strong>Log in to my Social Security</strong> using the new account to apply and to follow your application.</li>
         </ol>
         <div class="en__acct-cta">
           <a class="btn" href={SSA_ACCOUNT} target="_blank" rel="noopener">Create my account at Social Security ↗</a>
-          <p class="en__fine">You’ll leave our site for ssa.gov. We never ask for your Login.gov or ID.me password.</p>
+          <p class="en__fine">This button opens ssa.gov. 602 Medicare will never ask you for a Login.gov or ID.me password.</p>
         </div>
       </div>
     </div>
@@ -258,8 +258,8 @@ const schemaNodes = [
           </li>
           {i === 2 && (
             <li class="en__cta">
-              <p class="en__cta-h">Want us to do the rest with you?</p>
-              <p class="en__cta-p">Book a free call before you apply. We’ll double-check your dates and fill out the application with you, so nothing gets missed.</p>
+              <p class="en__cta-h">Rather finish this together?</p>
+              <p class="en__cta-p">Schedule a free call before you apply. Brian checks your dates and completes the application with you.</p>
               <a class="btn" href={BOOK}>Book my free enrollment call</a>
             </li>
           )}
@@ -294,8 +294,8 @@ const schemaNodes = [
           </li>
           {i === 2 && (
             <li class="en__cta">
-              <p class="en__cta-h">Want us to do the rest with you?</p>
-              <p class="en__cta-p">Book a free call before you apply. We’ll double-check your dates and fill out the application with you, so nothing gets missed.</p>
+              <p class="en__cta-h">Rather finish this together?</p>
+              <p class="en__cta-p">Schedule a free call before you apply. Brian checks your dates and completes the application with you.</p>
               <a class="btn" href={BOOK}>Book my free enrollment call</a>
             </li>
           )}
@@ -320,7 +320,7 @@ const schemaNodes = [
 
   <CtaBand
     title="Want us to do it with you?"
-    body="We’ll go through every step by phone, check your forms before you send them, and then help you pick the right coverage. No cost to you."
+    body="Brian handles each step with you by phone, reviews your forms before they go out, and helps you choose an Arizona plan. Free."
     cta="Book my free enrollment call"
   />
 </BaseLayout>
