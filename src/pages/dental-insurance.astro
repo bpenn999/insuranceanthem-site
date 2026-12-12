@@ -97,7 +97,7 @@ const schemaNodes = [
 
   <section class="section band--tint">
     <div class="wrap">
-      <SectionHead eyebrow="Dental and Medicare in Arizona" title="The coverage Medicare skips." />
+      <SectionHead eyebrow="Dental and Medicare in Arizona" title="What dental care does Medicare skip?" />
       <div class="grid dn__grid">
         {why.map((c) => (<div class="card"><h3>{c.t}</h3><p>{c.d}</p></div>))}
       </div>
@@ -119,7 +119,7 @@ const schemaNodes = [
 
   <section class="section">
     <div class="wrap">
-      <SectionHead eyebrow="Arizona dental questions" title="Dental coverage, answered." />
+      <SectionHead eyebrow="Arizona dental questions" title="What do Arizona retirees ask about dental plans?" />
       <Faq items={faqs} openFirst />
       <p class="dn__fine">{dental.disclosure} Plan figures were taken from the insurer’s published summaries in November 2026, and the policy certificate controls if anything differs. Medicare’s own dental rules are explained on <a href="https://www.medicare.gov/coverage/dental-services">Medicare.gov</a>.</p>
     </div>
