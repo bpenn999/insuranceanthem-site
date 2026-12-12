@@ -1,4 +1,5 @@
 ---
+import { PLAN_YEAR } from '../../data/medicare-figures';
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
@@ -190,7 +191,7 @@ if (d.faqs.length) {
       <aside class="art__note">
         <p>
           <strong>A note on the numbers.</strong> Figures on this page are for plan year
-          {new Date().getFullYear()} and come from one place —
+          {PLAN_YEAR} and come from one place —
           they update site-wide when CMS publishes the next year's amounts. Plan benefits,
           networks and formularies change every plan year regardless. Before acting on anything
           here, <a href={site.consult.url}>confirm the current details</a>.

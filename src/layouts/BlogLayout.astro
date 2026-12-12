@@ -1,4 +1,5 @@
 ---
+import { PLAN_YEAR } from '../data/medicare-figures';
 import type { MarkdownHeading } from 'astro';
 import BaseLayout from './BaseLayout.astro';
 import Kinetic from '../components/Kinetic.astro';
@@ -253,7 +254,7 @@ const webpReady = webp.length > 0 && webp.every((v) => existsSync(v.file));
       <aside class="post__note">
         <p>
           <strong>A note on the numbers.</strong> Every dollar figure on this page is for plan year
-          {new Date().getFullYear()} and comes from one file, so it updates site-wide when CMS
+          {PLAN_YEAR} and comes from one file, so it updates site-wide when CMS
           publishes the next year's amounts. Plan benefits, networks and formularies change every
           plan year regardless. Before acting on anything here,
           <a href={site.consult.url}>confirm the current details</a>.

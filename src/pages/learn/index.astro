@@ -1,4 +1,5 @@
 ---
+import { PLAN_YEAR } from '../../data/medicare-figures';
 import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
@@ -20,7 +21,7 @@ const posts = (await getCollection('learn', ({ data }) => !data.draft)).sort((a,
 const categories = [...new Set(posts.map((p) => p.data.category))].sort();
 
 const title = 'Learn: Medicare Guides & Explainers';
-const description = `Plain-English Medicare guides — enrollment windows, Advantage vs Medigap, Part D, IRMAA and out-of-pocket costs, with current ${new Date().getFullYear()} figures.`;
+const description = `Plain-English Medicare guides — enrollment windows, Advantage vs Medigap, Part D, IRMAA and out-of-pocket costs, with current ${PLAN_YEAR} figures.`;
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -63,7 +64,7 @@ const schemaNodes = [
   <PageHero
     eyebrow="Learn"
     title="Medicare, explained properly."
-    lede={`The questions that come up most, answered at length rather than in a paragraph. Every dollar figure is current for ${new Date().getFullYear()} and labeled with the plan year it applies to. No sign-up, no gate.`}
+    lede={`The questions that come up most, answered at length rather than in a paragraph. Every dollar figure is current for ${PLAN_YEAR} and labeled with the plan year it applies to. No sign-up, no gate.`}
     breadcrumbs={breadcrumbs}
     caustics="0.46"
   >
