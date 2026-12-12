@@ -4,6 +4,7 @@ import PageHero from '../../components/PageHero.astro';
 import ToolsPreview from '../../components/ToolsPreview.astro';
 import CtaBand from '../../components/CtaBand.astro';
 import SectionHead from '../../components/SectionHead.astro';
+import Faq from '../../components/Faq.astro';
 import site from '../../config/site';
 
 const title = 'Free Medicare Tools';
@@ -12,13 +13,23 @@ const title = 'Free Medicare Tools';
 const description =
   'Nine free Medicare tools — plan type finder, enrollment dates, cost estimators, IRMAA brackets and late penalties. No email, nothing stored, nothing sold.';
 
+const faqs = [
+  { q: 'Are these Medicare tools free?', a: 'Yes. There is no email gate and no sign-up, and nothing you type is sent anywhere or stored. Each tool runs entirely in your browser.' },
+  { q: 'Will a tool tell me which plan to buy?', a: 'No. The tools never show plan names, counts or premiums, because a static page cannot keep those accurate. A real recommendation needs your doctors checked against networks and your medications priced against formularies.' },
+  { q: 'How current are the numbers?', a: 'Figures that change every year, such as the Part B premium and the IRMAA thresholds, are labeled with the year they apply to. After that year rolls over, treat them as approximate and ask for the current number.' },
+];
+const schemaNodes = [{
+  '@type': 'FAQPage',
+  mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+}];
+
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'Free Tools', path: '/tools/' },
 ];
 ---
 
-<BaseLayout title={title} description={description} path="/tools/" breadcrumbs={breadcrumbs}>
+<BaseLayout title={title} description={description} path="/tools/" breadcrumbs={breadcrumbs} schemaNodes={schemaNodes} modifiedAt="2026-12-12">
   <PageHero
     eyebrow="Free tools"
     title="Get answers on your own time. Talk to me when you’re ready."
@@ -88,6 +99,13 @@ const breadcrumbs = [
           <a href="/contact/">ask me for the current number</a>.
         </p>
       </div>
+    </div>
+  </section>
+
+  <section class="section" data-caustics="0.2">
+    <div class="wrap wrap--narrow">
+      <h2>What do people ask about these tools?</h2>
+      <Faq items={faqs} />
     </div>
   </section>
 

@@ -4,9 +4,10 @@ import PageHero from '../components/PageHero.astro';
 import CtaBand from '../components/CtaBand.astro';
 import ToolsPreview from '../components/ToolsPreview.astro';
 import SectionHead from '../components/SectionHead.astro';
+import Faq from '../components/Faq.astro';
 import { toolBySlug, tools } from '../data/tools';
 import { abs } from '../config/site';
-import type { Faq } from '../data/faqs';
+import type { Faq as FaqT } from '../data/faqs';
 
 interface Props {
   slug: string;
@@ -15,11 +16,17 @@ interface Props {
   h1: string;
   lede: string;
   /** Optional FAQs — emitted as FAQPage JSON-LD. The page renders them itself. */
-  faqs?: Faq[];
+  faqs?: FaqT[];
+  /** Honest last-edit date (WebPage dateModified). */
+  modifiedAt?: string;
 }
 
-const { slug, title, description, h1, lede, faqs = [] } = Astro.props;
+const { slug, title, description, h1, lede, faqs: pageFaqs = [], modifiedAt = '2026-12-12' } = Astro.props;
 const tool = toolBySlug(slug);
+// Pages that render their own FAQ pass it in; otherwise the tool's short FAQ from
+// data/tools.ts is rendered here and emitted as FAQPage.
+const layoutFaqs = pageFaqs.length ? [] : (tool?.faqs ?? []);
+const faqs = pageFaqs.length ? pageFaqs : layoutFaqs;
 // Under each tool: three related tiles, the rest linked by name (dup-guard 12/12 —
 // the full nine-tile grid on every tool page made them near-duplicates of each other).
 const related = tool?.related ?? [];
@@ -62,6 +69,7 @@ const schemaNodes = [
   path={`/tools/${slug}/`}
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
+  modifiedAt={modifiedAt}
 >
   <PageHero
     eyebrow="Free tool"
@@ -110,6 +118,12 @@ const schemaNodes = [
           <p>{tool.next}</p>
         </div>
       )}
+      {layoutFaqs.length > 0 && (
+        <div class="tool-faq">
+          <h2 class="tool-faq__h">What do people ask about this tool?</h2>
+          <Faq items={layoutFaqs} />
+        </div>
+      )}
       <SectionHead eyebrow="Other tools" title="While you're here." />
       <ToolsPreview only={related} />
       <p class="tool-others">
@@ -151,6 +165,8 @@ const schemaNodes = [
     line-height: 1.6;
   }
   .tool-disclaimer p + p { margin-top: 0.6rem; }
+  .tool-faq { max-width: 44rem; margin: 0 auto var(--s-7, 3rem); }
+  .tool-faq__h { margin-bottom: var(--s-4); }
   .tool-next { max-width: 44rem; margin: 0 auto var(--s-6); }
   .tool-others { margin-top: var(--s-5); font-size: var(--t-sm); color: var(--ink-muted); }
 
