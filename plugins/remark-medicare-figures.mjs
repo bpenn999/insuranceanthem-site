@@ -8,6 +8,8 @@ import {
   partD,
   irmaaBrackets,
   careCosts,
+  partBLatePenalty,
+  partDLatePenalty,
   usd,
 } from '../src/data/medicare-figures.ts';
 
@@ -53,6 +55,19 @@ export const FIGURE_TOKENS = {
   'partA.snf': usd(partA.snf21to100),
   'partA.snfTotal': usd(partA.snf21to100 * 80),
   'partA.premiumIfUninsured': usd(partA.premiumIfUninsured),
+
+  // Late enrollment penalties, computed by the same functions the
+  // /tools/late-enrollment-penalty-calculator/ runs. lep.b.N = N full years
+  // without Part B; lep.d.N = N months without creditable drug coverage.
+  'partD.base': usd(partD.baseBeneficiaryPremium, 2),
+  ...Object.fromEntries([1, 2, 3, 5, 10].flatMap((y) => {
+    const p = partBLatePenalty(y * 12);
+    return [[`lep.b.${y}`, usd(p.monthly, 2)], [`lep.b.${y}.total`, usd(partB.standardPremium + p.monthly, 2)], [`lep.b.${y}.yearly`, usd(p.yearly, 2)]];
+  })),
+  ...Object.fromEntries([6, 12, 24, 36, 60, 120].flatMap((m) => {
+    const p = partDLatePenalty(m, 999);
+    return [[`lep.d.${m}`, usd(p.monthly, 2)]];
+  })),
 
   // Part D
   'partD.cap': usd(partD.outOfPocketCap),
