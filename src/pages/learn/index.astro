@@ -5,6 +5,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import SectionHead from '../../components/SectionHead.astro';
 import CtaBand from '../../components/CtaBand.astro';
+import Faq from '../../components/Faq.astro';
 import site, { abs } from '../../config/site';
 
 /**
@@ -31,7 +32,19 @@ const breadcrumbs = [
 const fmt = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
+// Short hub FAQ — answers restate only what this page already says (12/12/2026, AEO audit:
+// hub had no FAQ and no dateModified, 69.5/100 while every guide scores 100).
+const faqs = [
+  { q: 'Are these Medicare guides free?', a: 'Yes. There is no sign-up and no email gate; every guide is open to read.' },
+  { q: 'How current are the dollar figures?', a: `Every dollar figure is for plan year ${PLAN_YEAR} and is labeled with the plan year it applies to. The amounts come from one source file, so they update across every guide when CMS publishes the next year's numbers.` },
+  { q: 'Can a guide tell me which plan to pick?', a: "No. A guide can explain how Medicare works, but it cannot check whether your doctors are in a plan's network or what your medications cost on its formulary. That needs your own details, which is what a free consultation is for." },
+];
+
 const schemaNodes = [
+  {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
   {
     '@type': 'CollectionPage',
     '@id': `${abs('/learn/')}#collection`,
@@ -60,6 +73,7 @@ const schemaNodes = [
   path="/learn/"
   breadcrumbs={breadcrumbs}
   schemaNodes={schemaNodes}
+  modifiedAt="2026-12-12"
 >
   <PageHero
     eyebrow="Learn"
@@ -157,6 +171,13 @@ const schemaNodes = [
           product at the end of it unless one belongs there.
         </p>
       </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap wrap--narrow">
+      <h2>What do people ask about these guides?</h2>
+      <Faq items={faqs} />
     </div>
   </section>
 
