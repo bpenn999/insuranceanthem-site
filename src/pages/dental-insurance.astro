@@ -21,6 +21,7 @@ const title = 'Dental Insurance for Seniors in Phoenix | Up to $10,000/yr';
 const description =
   'Medicare skips routine dental care. Valley seniors can compare dental plans with up to $10,000 a year in benefits and 100% cleanings, and enroll online.';
 const published = '2026-11-18';
+const modified = '2026-12-12';
 
 const breadcrumbs = [
   { name: 'Home', path: '/' },
@@ -28,25 +29,31 @@ const breadcrumbs = [
 ];
 
 const figures = [
-  { n: 'Up to $10,000', l: 'a year in dental benefits, per person, on select plans' },
-  { n: '100%', l: 'coverage for cleanings and exams' },
-  { n: 'No wait', l: 'for preventive, basic or major care on select plans' },
-  { n: 'Implants', l: 'covered on select plans, up to $3,000 a year' },
+  { n: 'Up to $10K', l: 'yearly maximum per person on the top tier (select plans)' },
+  { n: '$3,000/yr', l: 'toward dental implants on select plans' },
+  { n: '0 months', l: 'waiting on preventive, basic or major work (select plans)' },
+  { n: '$35/mo', l: 'starting price; Arizona rates appear before you apply' },
 ];
 
 const why = [
-  { t: 'Medicare leaves your teeth out', d: 'Original Medicare does not pay for cleanings, fillings, extractions, crowns, dentures or implants, and a Medigap plan does not add them. A separate dental plan fills the gap.' },
-  { t: 'Benefits big enough for real work', d: 'Lower-priced dental plans often cap out at $750 to $1,500 a year, and a single crown with a root canal can use that up. These plans go as high as $10,000 a year per person.' },
-  { t: 'Use it right away', d: 'On select plans, preventive, basic and major services are covered without the usual 6- or 12-month wait.' },
-  { t: 'Fits next to any Medicare plan', d: 'A dental plan works alongside Original Medicare, a Medigap plan or a Medicare Advantage plan. If your Advantage plan has a small dental allowance, this sits on top of it.' },
+  { t: 'Your Advantage plan’s dental may have a ceiling', d: 'Many Phoenix-area Medicare Advantage plans include some dental coverage, but the yearly allowance is often modest and can be used up by a single crown. Check the dental limit in your plan’s Evidence of Coverage. If the work you need costs more, a stand-alone dental plan adds a second, much larger pot of benefits on top.' },
+  { t: 'Medigap and Original Medicare skip dental', d: 'If you chose Original Medicare with a Medigap policy, you have no routine dental coverage at all: no cleanings, fillings, extractions, dentures or implants. Medigap only pays toward services Medicare covers, and routine dental is not one of them.' },
+  { t: 'High limits for real dental bills', d: 'The top plans reach $10,000 per person per year, with up to $3,000 a year for implants on select plans, so a bridge or an implant in Scottsdale or Glendale does not have to come out of savings.' },
+  { t: 'Start using it right away', d: 'On select plans there is no waiting period for preventive, basic or major services. Many lower-priced dental policies make you wait six to twelve months before major work is covered.' },
+];
+
+const steps = [
+  { t: 'Enter your Arizona ZIP', d: 'The enrollment site shows only the dental plans sold where you live, with monthly prices for Anthem, North Phoenix, Peoria and the rest of the Valley.' },
+  { t: 'Pick the plan that fits', d: 'Compare yearly maximums, deductibles and waiting periods, then complete the short online application.' },
+  { t: 'See your dentist', d: 'Choose your effective date and book a visit with the dentist you already use or one in the network.' },
 ];
 
 const faqs = [
-  { q: 'Does Medicare cover dental care?', a: 'Original Medicare generally does not cover routine dental care: cleanings, fillings, extractions, dentures or most other dental work. It covers dental services only in limited cases tied to a covered medical treatment. Medigap plans follow Original Medicare and do not add dental. Some Medicare Advantage plans include dental benefits, often with a lower annual limit.' },
-  { q: 'How much do these dental plans cost?', a: 'Plans start at $35 a month, and plans with higher annual maximums cost more. You will see exact Arizona prices before you enroll. Prices and availability vary by state.' },
-  { q: 'Is there a waiting period?', a: 'On select plans there is no waiting period for preventive, basic or major services. Lower-priced plans may have a waiting period for major work, and implant coverage can have its own waiting period or limit. Each plan summary on the enrollment site lists its waiting periods.' },
-  { q: 'Can I add dental if I already have a Medicare Advantage plan?', a: 'Yes. A stand-alone dental plan is separate insurance, so you can keep your Medicare Advantage plan and add one on top of it.' },
-  { q: 'Can someone help me pick a plan?', a: `Yes. Call ${site.agent.name} at ${site.phone.display}. Brian works from Anthem, can compare the plans with you and will help you enroll. There is no cost for his help.` },
+  { q: 'Does Medicare cover dental care?', a: 'Original Medicare does not pay for routine dental care such as exams, cleanings, fillings, extractions or dentures; it only covers dental services in narrow cases connected to a covered medical treatment. Medigap does not add dental. Many Medicare Advantage plans in Maricopa County include a dental benefit, but each plan sets its own annual limit, so read your plan documents to see what yours pays.' },
+  { q: 'How much do these dental plans cost?', a: 'Plans start at $35 a month in the states where they are sold, and higher annual maximums cost more. Enter your ZIP on the enrollment site to see the exact Arizona price for each plan before you apply.' },
+  { q: 'Is there a waiting period?', a: 'Not on select plans: preventive, basic and major services are covered from the effective date. Lower-priced plans can require a wait before major work, and implant benefits may have their own waiting period or cap. Every plan summary lists its waiting periods up front.' },
+  { q: 'Can I add dental if I already have a Medicare Advantage plan?', a: 'Yes. A dental plan is a separate policy, so you can keep your Advantage plan and its built-in dental benefit and add one alongside it. Valley retirees often do this when a treatment plan from their dentist costs more than the Advantage plan’s yearly dental limit.' },
+  { q: 'Can someone help me pick a plan?', a: `Yes. Call ${site.agent.name} at ${site.phone.display}, ${site.hours.display}, or book a call online. Brian is based in Anthem, can look at your current Medicare plan’s dental benefit with you, and will help you enroll. There is no charge for his help.` },
 ];
 
 const schemaNodes = [
@@ -59,7 +66,7 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     inLanguage: 'en-US',
     datePublished: published,
-    dateModified: published,
+    dateModified: modified,
     author: { '@id': `${site.origin}/#organization` },
     reviewedBy: { '@id': `${site.origin}/#brian-penner` },
     publisher: { '@id': `${site.origin}/#organization` },
@@ -70,18 +77,19 @@ const schemaNodes = [
   },
 ];
 ---
-<BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs} schemaNodes={schemaNodes} publishedAt={published} modifiedAt={published}>
+<BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs} schemaNodes={schemaNodes} publishedAt={published} modifiedAt={modified}>
   <PageHero
-    eyebrow="Dental insurance · Enroll online today"
+    eyebrow="Phoenix-area dental insurance · Enroll online"
     title="Dental coverage with up to $10,000 a year in benefits"
-    lede="Medicare does not cover cleanings, fillings, crowns, dentures or implants. Add a dental plan with 100% cleanings, implant coverage and, on select plans, no waiting period for major work. Compare plans and enroll online in a few minutes."
+    lede="Whether your Medicare Advantage plan’s dental allowance runs short or you have Original Medicare with no dental at all, you can add a dental plan for your Arizona ZIP code with 100% cleanings and exams, implant benefits and, on select plans, no wait for major work."
     breadcrumbs={breadcrumbs}
   >
     <div class="dn__actions">
-      <a href={dental.url} target="_blank" rel="sponsored noopener" class="btn dn__big">See dental plans &amp; enroll online →</a>
-      <a href={site.phone.href} class="btn btn--ghost">Questions? {site.phone.display}</a>
+      <a href={dental.url} target="_blank" rel="sponsored noopener" class="btn dn__big">Enroll online in minutes →</a>
+      <a href="/book/" class="btn btn--ghost">Book a call</a>
+      <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
     </div>
-    <p class="dn__note">Plans start at $35/month. Prices and benefits vary by state and plan.</p>
+    <p class="dn__note">From $35 a month. Benefits and Arizona pricing depend on the plan you choose.</p>
     <ul class="dn__stats">
       {figures.map((f) => (<li><span class="dn__n">{f.n}</span><span class="dn__l">{f.l}</span></li>))}
     </ul>
@@ -89,21 +97,31 @@ const schemaNodes = [
 
   <section class="section band--tint">
     <div class="wrap">
-      <SectionHead eyebrow="Why add a dental plan" title="The coverage Medicare skips." />
+      <SectionHead eyebrow="Dental and Medicare in Arizona" title="The coverage Medicare skips." />
       <div class="grid dn__grid">
         {why.map((c) => (<div class="card"><h3>{c.t}</h3><p>{c.d}</p></div>))}
-      </div>
-      <div class="dn__actions" style="margin-top: var(--s-6);">
-        <a href={dental.url} target="_blank" rel="sponsored noopener" class="btn dn__big">Compare plans &amp; enroll →</a>
       </div>
     </div>
   </section>
 
   <section class="section">
     <div class="wrap">
-      <SectionHead eyebrow="Good questions" title="Dental coverage, answered." />
+      <SectionHead eyebrow="Online enrollment" title="Three steps to dental coverage." />
+      <ol class="grid dn__grid dn__steps">
+        {steps.map((st) => (<li class="card"><h3>{st.t}</h3><p>{st.d}</p></li>))}
+      </ol>
+      <div class="dn__actions" style="margin-top: var(--s-6);">
+        <a href={dental.url} target="_blank" rel="sponsored noopener" class="btn dn__big">Enroll online in minutes →</a>
+        <a href="/book/" class="btn btn--ghost">Prefer help? Book a free call</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow="Arizona dental questions" title="Dental coverage, answered." />
       <Faq items={faqs} openFirst />
-      <p class="dn__fine">{dental.disclosure} Benefit details are from the carrier's published plan summaries (November 2026). The plan certificate governs. Medicare's dental coverage rules are at <a href="https://www.medicare.gov/coverage/dental-services">Medicare.gov</a>.</p>
+      <p class="dn__fine">{dental.disclosure} Plan figures were taken from the insurer’s published summaries in November 2026, and the policy certificate controls if anything differs. Medicare’s own dental rules are explained on <a href="https://www.medicare.gov/coverage/dental-services">Medicare.gov</a>.</p>
     </div>
   </section>
 </BaseLayout>
@@ -117,5 +135,6 @@ const schemaNodes = [
   .dn__n { font-family: var(--font-display); font-size: var(--t-xl); line-height: 1.05; color: var(--navy); }
   .dn__l { font-size: var(--t-xs); color: var(--ink-muted); }
   .dn__grid { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: var(--s-5); }
+  .dn__steps { list-style: none; padding: 0; }
   .dn__fine { margin-top: var(--s-6); font-size: var(--t-xs); color: var(--ink-muted); max-width: 62rem; }
 </style>
