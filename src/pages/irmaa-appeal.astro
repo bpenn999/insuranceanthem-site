@@ -1,6 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
 import site, { abs } from '../config/site';
 import { PLAN_YEAR, IRMAA_TAX_YEAR, irmaaBrackets, irmaaSeparate, partB } from '../data/medicare-figures';
 
@@ -61,7 +62,37 @@ const EVENT_NOTES: [string, string][] = [
   ['A former employer paid you a settlement', 'Usually because that employer closed or went bankrupt.'],
 ];
 const sep1 = irmaaSeparate[1];
+const faqs = [
+  {
+    q: 'How far back does Social Security look for IRMAA?',
+    a: `Two years. Your ${PLAN_YEAR} surcharge is based on your ${IRMAA_TAX_YEAR} federal return: adjusted gross income plus tax-exempt interest. That is why the bill so often arrives after the paycheck has already stopped.`,
+  },
+  {
+    q: 'Does retiring count as a reason to appeal?',
+    a: 'Yes. Social Security calls it a work stoppage, and it is the most common reason people file form SSA-44. Cutting back your hours or pay counts too, as a work reduction.',
+  },
+  {
+    q: 'Can I appeal IRMAA after selling a house or taking a big IRA withdrawal?',
+    a: 'Not with form SSA-44. A one-time gain is not one of the life-changing events Social Security accepts. Those are worth timing with a tax professional before they happen.',
+  },
+  {
+    q: 'What happens if the appeal is approved?',
+    a: 'Social Security recalculates your premium using the lower income, removes or reduces the surcharge, and refunds what you overpaid. If it is denied, you can ask for a reconsideration.',
+  },
+  {
+    q: 'Does it cost anything to have 602 Medicare help?',
+    a: `No. We prepare the form and go over it with you at no charge. Call ${site.phone.display} or use the button at the top of this page. For questions about your taxes themselves, talk to your tax advisor.`,
+  },
+];
 const schemaNodes = [
+  {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
   {
     '@type': 'WebPage',
     '@id': `${abs(PATH)}#webpage`,
@@ -103,7 +134,7 @@ const schemaNodes = [
 
   <section class="section">
     <div class="wrap ia">
-      <h2>Why retirees in Arizona get this bill</h2>
+      <h2>Why do Arizona retirees get an IRMAA bill?</h2>
       <p>IRMAA stands for income-related monthly adjustment amount. It is an extra charge added to your Part B premium and your Part D drug coverage when income runs above a set level. For {PLAN_YEAR}, Social Security looks at your <strong>{IRMAA_TAX_YEAR}</strong> return: adjusted gross income plus any tax-exempt interest. So the letter often arrives just after the final working year, when the paycheck has already stopped. We see it most with people who retired and moved to the Valley in the last couple of years.</p>
 
       <h3>What each level costs per person in {PLAN_YEAR}</h3>
@@ -119,20 +150,23 @@ const schemaNodes = [
       </div>
       <p class="ia__small">If you are married, live with your spouse and file separately, the table is harsher: {usd2(partB.standardPremium)} through {usd(sep1.min)}, {usd2(sep1.partBTotal)} plus {usd2(sep1.partDSurcharge)} for Part D through {usd(sep1.max!)}, and {usd2(irmaaSeparate[2].partBTotal)} plus {usd2(irmaaSeparate[2].partDSurcharge)} beyond that. Figures from the CMS {PLAN_YEAR} Part A and Part B premium announcement.</p>
 
-      <h2>Which changes Social Security will accept</h2>
+      <h2>Which life changes will Social Security accept?</h2>
       <p>The appeal only works when the drop in income traces back to a life-changing event on Social Security's list. Here they are, most common first:</p>
       <ul class="ia__ev">
         {EVENT_NOTES.map(([t, d]) => <li><strong>{t}.</strong> <span>{d}</span></li>)}
       </ul>
       <p class="ia__small">A big one-off year is a different problem. Selling a house, a large capital gain, a Roth conversion or a heavy IRA withdrawal will not qualify, so those are worth timing with your tax preparer before they happen.</p>
 
-      <h2>What filing looks like, start to finish</h2>
+      <h2>How does filing work, start to finish?</h2>
       <ol class="ia__steps">
         <li><strong>Complete the SSA-44.</strong> Mark the event, give the month it happened, and enter the income that reflects your life now: last year's actual figure if it is filed, or a fair estimate if it is not.</li>
         <li><strong>Prove the event.</strong> For a retirement, a short letter from the employer confirming your last day or reduced hours is usually enough. For a death or divorce, the certificate or the decree.</li>
         <li><strong>Prove the income.</strong> Your most recent federal return, or your estimate for the current year. Social Security compares it with IRS records later, so keep it honest.</li>
         <li><strong>Get it to Social Security.</strong> Mail it, drop it at a Phoenix-area office (the <a class="link" href="https://www.ssa.gov/locator" target="_blank" rel="noopener">SSA office locator</a> finds yours by ZIP), or call 1-800-772-1213 to book an appointment. When it is approved, the surcharge comes off and any overpayment is refunded. When it is not, you can request a reconsideration.</li>
       </ol>
+
+      <h2>Common IRMAA appeal questions</h2>
+      <Faq items={faqs} />
     </div>
   </section>
 
