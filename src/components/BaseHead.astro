@@ -72,8 +72,8 @@ const UNICODE_LATIN =
   'U+2212, U+2215, U+FEFF, U+FFFD';
 
 const fontFaceCss = `
-@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:swap;src:url('${fonts.display}') format('woff2');unicode-range:${UNICODE_LATIN};}
-@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:swap;src:url('${fonts.inter}') format('woff2');unicode-range:${UNICODE_LATIN};}
+@font-face{font-family:'Source Serif 4';font-style:normal;font-weight:200 900;font-display:optional;src:url('${fonts.display}') format('woff2');unicode-range:${UNICODE_LATIN};}
+@font-face{font-family:'Inter';font-style:normal;font-weight:400 600;font-display:optional;src:url('${fonts.inter}') format('woff2');unicode-range:${UNICODE_LATIN};}
 `.trim();
 ---
 
@@ -154,9 +154,13 @@ const fontFaceCss = `
   fetched until the renderer finds text that needs it, which is one round trip
   too late for a font that styles the first thing on the page.
 
-  `font-display: swap` keeps text visible in the fallback throughout, so this
-  can never cause invisible text. The fallback stacks in global.css are metric-
-  adjacent on purpose, which is why CLS stays at 0 across the swap.
+  `font-display: optional` (was `swap` until 12/12/2026): PSI desktop on /book/
+  measured CLS 0.137 (score 95), reproduced locally with devtools throttling as a
+  0.131 "Web font loaded" shift of the whole booking section — the fallback and
+  web fonts wrap the heading differently. With both faces preloaded they win the
+  ~100 ms block period on normal connections, so they still render; on a slow
+  first visit the page keeps the fallback instead of jumping. Same fix MOM and NM
+  run (see their ds/tokens/fonts.css). Text is never invisible either way.
 -->
 <!--
   BOTH are preloaded. Measured, not assumed: preloading Inter alone (on the

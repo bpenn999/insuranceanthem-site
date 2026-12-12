@@ -8,6 +8,8 @@ import TurningSixtyFive from '../components/TurningSixtyFive.astro';
 import CheatSheetOffer from '../components/CheatSheetOffer.astro';
 import MedigapGuideOffer from '../components/MedigapGuideOffer.astro';
 import site, { abs } from '../config/site';
+import { blogWebpVariants } from '../lib/blog-webp.mjs';
+import { existsSync } from 'node:fs';
 
 /**
  * Layout for /blog/ posts.
@@ -131,6 +133,11 @@ if (d.faqs?.length) {
     })),
   });
 }
+
+// Responsive WebP for the featured photo (LCP on phones). Falls back to the plain
+// <img> when the copies haven't been generated (e.g. image isn't under /blog/).
+const webp = blogWebpVariants(d.image);
+const webpReady = webp.length > 0 && webp.every((v) => existsSync(v.file));
 ---
 
 <BaseLayout
@@ -169,15 +176,24 @@ if (d.faqs?.length) {
       </div>
 
       <div class="wrap wrap--narrow">
-        <img
-          class="post__image"
-          src={d.image}
-          alt={d.imageAlt}
-          width="1200"
-          height="630"
-          fetchpriority="high"
-          decoding="async"
-        />
+        <picture class="post__picture">
+          {webpReady && (
+            <source
+              type="image/webp"
+              srcset={webp.map((v) => `${v.url} ${v.width}w`).join(', ')}
+              sizes="(max-width: 820px) calc(100vw - 32px), 760px"
+            />
+          )}
+          <img
+            class="post__image"
+            src={d.image}
+            alt={d.imageAlt}
+            width="1200"
+            height="630"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
       </div>
     </header>
 
@@ -288,6 +304,7 @@ if (d.faqs?.length) {
   }
   .post__updated { color: var(--ink-faint); }
 
+  .post__picture { display: block; }
   .post__image {
     width: 100%;
     height: auto;
@@ -408,6 +425,8 @@ if (d.faqs?.length) {
     line-height: 1.65;
     margin-bottom: var(--s-6);
   }
+  /* Link was navy-on-near-black with no underline (PSI a11y link-in-text-block, 12/12/2026). */
+  .post__note a { text-decoration: underline; text-underline-offset: 2px; }
 
   /* --- bottom CTA --- */
   .post__cta {
