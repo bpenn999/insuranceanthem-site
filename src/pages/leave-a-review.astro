@@ -4,18 +4,18 @@ import PageHero from '../components/PageHero.astro';
 import site, { abs } from '../config/site';
 
 /**
- * LEAVE A REVIEW — the happy/sad face funnel, same shape as Medicare On Main
- * and New Mexico Medicare Help.
+ * LEAVE A REVIEW — one path for everyone (no review gating).
  *
- *   😊 Great     → a 5-star ask and ONE link, the Google Business Profile's
- *                  write-a-review URL from `site.links.review`.
- *   😞 Not great → a private "how can we improve?" form → POST /api/lead
- *                  (source 602medicare.com/leave-a-review). No public link on
- *                  this path, on purpose: unhappy visitors stay private.
+ * Every visitor sees the same Google Business Profile review link
+ * (`site.links.review`) and the same optional private-note form underneath.
+ * Nothing here asks how the visit went before deciding what to show, and the
+ * copy asks for an honest review, never a 5-star one.
  *
- * The face gate (not stars), the private sad path and the absence of a
- * "prefer to post publicly?" escape link are decided trade-offs. Don't add
- * them back for compliance or UX reasons. The DESTINATION is the variable.
+ * Changed 2026-12-12 (Brian): the old happy/sad face funnel sent only happy
+ * visitors to Google and routed unhappy ones to a private form. That is
+ * review gating, which Google's review policy prohibits and which risks
+ * removed reviews or a warning on the Business Profile. Do not put a
+ * sentiment gate, a star pre-rating or a "5-star" ask back on this page.
  */
 
 const REVIEW_LINK = site.links.review;
@@ -48,7 +48,7 @@ const schemaNodes = [
   <PageHero
     eyebrow="Your feedback"
     title="How was your experience?"
-    lede="Tap the face that fits. Either way, it takes about thirty seconds."
+    lede="Your honest feedback helps other Phoenix-metro families — and helps us."
     breadcrumbs={breadcrumbs}
     caustics="0.5"
   />
@@ -57,58 +57,46 @@ const schemaNodes = [
     <div class="wrap review-wrap">
       <div class="card review-card" id="review">
 
-        <!-- STEP 1: happy or sad -->
-        <div class="rv-step is-active" id="rv-rate">
-          <h2 class="rv-h2">How did we do?</h2>
-          <div class="faces">
-            <button type="button" class="face" id="rv-happy" aria-label="I had a great experience">
-              <span class="face-emoji" aria-hidden="true">😊</span>
-              <span class="face-label">Great!</span>
-            </button>
-            <button type="button" class="face" id="rv-sad" aria-label="My experience could have been better">
-              <span class="face-emoji" aria-hidden="true">😞</span>
-              <span class="face-label">Not great</span>
-            </button>
+        <!-- STEP 1: the same page for every visitor -->
+        <div class="rv-step is-active" id="rv-main">
+          <h2 class="rv-h2">Share your experience on Google</h2>
+          <p class="rv-msg">
+            An honest review of your experience with {site.agent.firstName} takes about thirty seconds
+            and helps other families in the Phoenix metro find local Medicare help.
+          </p>
+          <a class="btn btn--block rv-btn" id="rv-google" href={REVIEW_LINK} target="_blank" rel="noopener">
+            Leave a Google review
+          </a>
+
+          <div class="rv-private">
+            <h3 class="rv-h3">Want to tell {site.agent.firstName} something directly?</h3>
+            <p class="rv-msg rv-msg--sm">
+              Questions, suggestions or anything we could do better — this note goes straight to
+              {site.agent.firstName}. It's optional, and you're welcome to leave a Google review too.
+            </p>
+            <form id="rv-form" class="rv-form" novalidate>
+              <label class="sr-only" for="rv-text">Your note</label>
+              <textarea id="rv-text" name="message" rows="4" placeholder="Your note" required></textarea>
+              <label class="sr-only" for="rv-contact">Best phone or email for a reply</label>
+              <input id="rv-contact" name="contact" type="text" autocomplete="tel email" placeholder="Best phone or email for a reply" required />
+              <p class="rv-error" id="rv-error" aria-live="polite"></p>
+              <div class="rv-hp" aria-hidden="true">
+                <label for="rv-xtr">Leave this empty</label>
+                <input id="rv-xtr" name="xtr_field" type="text" tabindex="-1" autocomplete="off" />
+              </div>
+              <button type="submit" class="btn btn--ghost btn--block rv-btn" id="rv-submit">Send a private note</button>
+            </form>
           </div>
         </div>
 
-        <!-- STEP 2a: happy path -->
-        <div class="rv-step" id="rv-happy-step">
-          <p class="rv-emoji" aria-hidden="true">🎉</p>
-          <h2 class="rv-h2">Thank you — that means a lot.</h2>
-          <p class="rv-msg">
-            Would you take thirty seconds to leave a 5-star review on Google? It genuinely helps
-            other families in the Phoenix metro find honest Medicare help.
-          </p>
-          <a class="btn btn--block rv-btn" id="rv-google" href={REVIEW_LINK} target="_blank" rel="noopener">
-            ★★★★★ Leave a Google review
-          </a>
-        </div>
-
-        <!-- STEP 2b: sad path — private feedback -->
-        <div class="rv-step" id="rv-feedback">
-          <p class="rv-emoji" aria-hidden="true">😞</p>
-          <h2 class="rv-h2">We're sorry about that.</h2>
-          <p class="rv-msg">How can we improve? Your note goes straight to {site.agent.firstName}.</p>
-          <form id="rv-form" class="rv-form" novalidate>
-            <label class="sr-only" for="rv-text">What could we have done better?</label>
-            <textarea id="rv-text" name="message" rows="4" placeholder="What could we have done better?" required></textarea>
-            <label class="sr-only" for="rv-contact">Best phone or email so we can make it right</label>
-            <input id="rv-contact" name="contact" type="text" autocomplete="tel email" placeholder="Best phone or email so we can make it right" required />
-            <p class="rv-error" id="rv-error" aria-live="polite"></p>
-            <div class="rv-hp" aria-hidden="true">
-              <label for="rv-xtr">Leave this empty</label>
-              <input id="rv-xtr" name="xtr_field" type="text" tabindex="-1" autocomplete="off" />
-            </div>
-            <button type="submit" class="btn btn--block rv-btn" id="rv-submit">Send private feedback</button>
-          </form>
-        </div>
-
-        <!-- STEP 3: done -->
+        <!-- STEP 2: done -->
         <div class="rv-step" id="rv-done">
           <p class="rv-emoji" aria-hidden="true">✅</p>
           <h2 class="rv-h2">Got it — thank you.</h2>
-          <p class="rv-msg" id="rv-done-msg">{site.agent.firstName} will follow up personally to make it right.</p>
+          <p class="rv-msg" id="rv-done-msg">{site.agent.firstName} will read your note and follow up personally.</p>
+          <a class="btn btn--block rv-btn" href={REVIEW_LINK} target="_blank" rel="noopener">
+            Leave a Google review too
+          </a>
         </div>
 
       </div>
@@ -127,14 +115,12 @@ const schemaNodes = [
   >
     (function () {
       var $ = function (s) { return document.querySelector(s); };
-      var steps = { rate: $('#rv-rate'), happy: $('#rv-happy-step'), feedback: $('#rv-feedback'), done: $('#rv-done') };
+      var steps = { main: $('#rv-main'), done: $('#rv-done') };
       function show(n) {
         Object.keys(steps).forEach(function (k) { steps[k].classList.toggle('is-active', k === n); });
         var h = steps[n].querySelector('h2');
         if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); }
       }
-      $('#rv-happy').addEventListener('click', function () { show('happy'); });
-      $('#rv-sad').addEventListener('click', function () { show('feedback'); });
 
       var form = $('#rv-form');
       var err = $('#rv-error');
@@ -142,15 +128,15 @@ const schemaNodes = [
         e.preventDefault();
         var text = $('#rv-text').value.trim();
         var contact = $('#rv-contact').value.trim();
-        if (!text) { err.textContent = 'Please tell us what we could have done better.'; $('#rv-text').focus(); return; }
-        if (!contact) { err.textContent = 'Please leave a phone number or email so we can make it right.'; $('#rv-contact').focus(); return; }
+        if (!text) { err.textContent = 'Please write your note first.'; $('#rv-text').focus(); return; }
+        if (!contact) { err.textContent = 'Please leave a phone number or email so we can reply.'; $('#rv-contact').focus(); return; }
         err.textContent = '';
 
         // Honeypot: show the normal done state, send nothing.
         if ($('#rv-xtr').value) { show('done'); return; }
 
         var isEmail = contact.indexOf('@') > -1;
-        var message = 'Review page — NOT-GREAT experience.\nFeedback: ' + text;
+        var message = 'Review page — private note.\nNote: ' + text;
         var payload = {
           name: '',
           email: isEmail ? contact : '',
@@ -206,35 +192,13 @@ const schemaNodes = [
     to { opacity: 1; transform: none; }
   }
 
-  .faces {
-    display: flex;
-    justify-content: center;
-    gap: var(--s-4);
-    margin: var(--s-5) 0 var(--s-2);
-    flex-wrap: wrap;
+  .rv-private {
+    margin-top: var(--s-7);
+    padding-top: var(--s-5);
+    border-top: 1px solid var(--rule);
   }
-  .face {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-    cursor: pointer;
-    background: var(--surface);
-    border: 1px solid var(--rule);
-    border-radius: var(--radius);
-    padding: 1.15rem 1.75rem;
-    min-width: 9rem;
-    transition: transform 150ms ease, border-color 150ms ease, box-shadow 150ms ease;
-  }
-  .face:hover,
-  .face:focus-visible {
-    transform: scale(1.05);
-    border-color: var(--navy);
-    box-shadow: var(--shadow-md);
-  }
-  .face:focus-visible { outline: 2px solid var(--navy); outline-offset: 3px; }
-  .face-emoji { font-size: clamp(2.75rem, 12vw, 3.5rem); line-height: 1; }
-  .face-label { font-weight: 600; color: var(--navy); }
+  .rv-h3 { font-size: var(--t-lg); margin-bottom: var(--s-2); }
+  .rv-msg--sm { font-size: var(--t-sm); }
 
   .rv-emoji { font-size: 2.75rem; line-height: 1; margin-bottom: var(--s-3); }
   .rv-msg { font-size: var(--t-base); line-height: 1.6; color: var(--ink-body); }
@@ -269,6 +233,5 @@ const schemaNodes = [
 
   @media (prefers-reduced-motion: reduce) {
     .rv-step { animation: none; }
-    .face:hover, .face:focus-visible { transform: none; }
   }
 </style>

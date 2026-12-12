@@ -198,9 +198,9 @@ export const site = {
     quote: '/contact/?intent=quote',
     /**
      * The Google Business Profile "write a review" URL for 602 Medicare
-     * (visible on Maps since 2026-09-09). Only the happy path of
-     * /leave-a-review/ links here — unhappy visitors get a private form, never
-     * a public link. Re-point this one value if the listing ever changes.
+     * (visible on Maps since 2026-09-09). /leave-a-review/ shows this link to
+     * every visitor — no review gating (removed 2026-12-12). Re-point this one
+     * value if the listing ever changes.
      */
     review: 'https://g.page/r/Cbg2zM-XptwDEBM/review',
   },
