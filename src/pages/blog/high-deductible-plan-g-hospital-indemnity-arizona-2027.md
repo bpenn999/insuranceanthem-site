@@ -37,6 +37,8 @@ sources:
 
 **Partly, and it depends on what kind of bad year you have.** High-deductible Plan G has a **$3,050 deductible in {{figYear}}**, set by CMS in October. You pay Medicare-covered costs, including the {{partB.deductible}} Part B deductible, until your total for the calendar year reaches $3,050, and then it pays exactly what standard Plan G pays. A hospital indemnity policy pays you a fixed cash amount for each day you are admitted as an inpatient. It does not reimburse the deductible dollar for dollar. But a single admission puts the {{partA.deductible}} Part A deductible toward your $3,050, which is a little over half of it, so a daily benefit and a hospital stay fit together well. Outpatient care is where the pairing comes up short. Chemo, radiation and outpatient surgery fill the deductible 20% at a time, and most indemnity policies pay nothing for them.
 
+For how the plan itself works and who it suits, see our [high-deductible Plan G guide for Arizona](/high-deductible-plan-g-arizona/).
+
 That is the honest version of a pitch you may already have heard. Pairing a lower-premium Medigap plan with a small cash-benefit policy is a sensible way to get a smaller, steadier monthly bill, and I set it up for people. I would just rather you know which bills each piece answers before you buy either one.
 
 ## Where the $3,050 comes from in a bad year

@@ -35,6 +35,8 @@ sources:
 
 **High-deductible Plan G has a $3,050 deductible in 2027, up from $2,950 in 2026, according to CMS's October 2026 announcement.** You pay Medicare-covered costs, including the Part B deductible, until your total for the year reaches $3,050. After that the policy pays exactly what standard Plan G pays for the rest of the calendar year. It is open to anyone new to Medicare on or after January 1, 2020, which takes in everyone turning 65 in 2027. Whether it is worth it depends on two things: could you write a $3,050 check in a bad year without noticing, and are you content to keep this plan for life? In Arizona, switching later usually means answering health questions.
 
+For the whole topic on one page, from the deductible to pairing it with indemnity, see our [high-deductible Plan G guide for Arizona](/high-deductible-plan-g-arizona/).
+
 I get asked about it most by people turning 65 in Vistancia, Blackstone and the rest of the 85383 corridor. They are healthy and used to a high-deductible employer plan with an HSA, and they look at the gap between the two premiums and wonder why anyone pays full price. That is a fair question, and the answer is not "never." But the deductible is the least important part of the decision. What matters is a rule you only meet once.
 
 ## How the $3,050 actually works

@@ -37,6 +37,8 @@ sources:
 
 **Often, yes, but in Arizona it is the insurance company's decision, not your right.** No Arizona law makes an insurer let you move from standard Plan G down to its high-deductible version, so each company writes its own rule. Some let a current policyholder downgrade on a short form with few or no health questions. Others treat the request as a new application with full underwriting. For {{figYear}}, the high-deductible version has a **$3,050 deductible**, set by CMS. Compared with standard Plan G, which already leaves you the {{partB.deductible}} Part B deductible, that is up to **$2,758 more** you could owe in a year when you use a lot of care.
 
+New to the high-deductible version? Our [Arizona guide to high-deductible Plan G](/high-deductible-plan-g-arizona/) covers how it works before you ask your insurer about switching.
+
 I get this question most in December and January, when renewal letters land. The person asking is usually healthy, has a decent cushion in savings, and has just watched the Plan G premium climb again. The downgrade can be a good answer to that. It can also be a door that only swings one way, and it is worth knowing which before you sign.
 
 ## Who decides: the company, not Arizona

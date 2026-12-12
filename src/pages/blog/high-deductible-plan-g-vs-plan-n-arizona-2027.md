@@ -37,6 +37,8 @@ sources:
 
 **For 2027, high-deductible Plan G makes you pay up to $3,050 of Medicare-covered costs before it pays anything, according to CMS. Plan N pays from the first day but leaves you the {{partB.deductible}} Part B deductible, a copay of up to $20 at some office visits and up to $50 for an emergency room visit that does not lead to an admission.** Both usually cost less each month than standard Plan G. The difference is the shape of the bill: Plan N is a little, often; high-deductible G is nothing extra in a quiet year and up to $3,050 in a hard one.
 
+If you are still getting your bearings on the high-deductible version itself, start with our [high-deductible Plan G guide for Arizona](/high-deductible-plan-g-arizona/).
+
 That shape is why the comparison goes wrong when people look only at the monthly premium. The two plans are close in a healthy year and far apart in a hospital year, so the honest question is how many hospital years the premium gap has to pay for.
 
 I hear this one most from people around Vistancia, Blackstone and the Lake Pleasant Parkway and Happy Valley Road corridor in north Peoria, often recent retirees who had a high-deductible employer plan and liked it. It is a fair instinct. Here is the arithmetic to test it against.

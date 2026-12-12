@@ -1,0 +1,302 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import CtaBand from '../components/CtaBand.astro';
+import site, { abs } from '../config/site';
+import { PLAN_YEAR, partA, partB } from '../data/medicare-figures';
+
+/**
+ * Pillar page: High-Deductible Plan G in Arizona (Brian, 2026-12-12).
+ *
+ * The hub that SUMMARIZES and LINKS. The four HDG blog posts go deep on one
+ * question each (worth it / vs Plan N / switching from G / pairing with
+ * indemnity); this page answers the whole topic briefly and sends readers to
+ * them. Keep it that way: do not paste post sections in here (dup-guard checks
+ * same-site overlap < 40%).
+ *
+ * HDG_DEDUCTIBLE was verified on 2026-12-12 against CMS's notice
+ * "Deductible amount for Medigap high-deductible options F, G and J for
+ * calendar year 2027" (cy-2027-medigap-high-deductible-options-fjg.pdf):
+ * $3,050, a 3.40% CPI-U increase, rounded to the nearest $10, from a statutory
+ * base of $1,500 in 1998 (SSA §1882(p)(11)(C)). Update every October.
+ */
+const HDG_DEDUCTIBLE = 3050;
+const HDG_PRIOR = 2950;
+const HDG_SOURCE = 'https://www.cms.gov/files/document/cy-2027-medigap-high-deductible-options-fjg.pdf';
+
+const PATH = '/high-deductible-plan-g-arizona/';
+const published = '2026-12-12';
+const modified = '2026-12-12';
+const usd = (n: number) => '$' + n.toLocaleString('en-US');
+
+const title = `High-Deductible Plan G in Arizona (${PLAN_YEAR})`;
+const description = `High-deductible Plan G in Arizona: the ${usd(HDG_DEDUCTIBLE)} ${PLAN_YEAR} deductible, who it fits, when to apply, and pairing it with indemnity. Free quotes.`;
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Medicare Supplement', path: '/medicare-supplement/' },
+  { name: 'High-Deductible Plan G', path: PATH },
+];
+
+const hospitalYear = partA.deductible + partB.deductible;
+const extraVsG = HDG_DEDUCTIBLE - partB.deductible;
+
+const deeper = [
+  { href: '/blog/is-high-deductible-plan-g-worth-it-arizona-2027/', t: 'Is high-deductible Plan G worth it?', d: 'The turning-65 decision, and why the plan you pick at 65 is usually the one you keep.' },
+  { href: '/blog/high-deductible-plan-g-vs-plan-n-arizona-2027/', t: 'High-deductible Plan G vs Plan N', d: 'Three ordinary years run through each plan, side by side.' },
+  { href: '/blog/switch-from-plan-g-to-high-deductible-plan-g-arizona/', t: 'Switching from Plan G to the high-deductible version', d: 'How the request works with your current insurer, and why it is hard to undo.' },
+  { href: '/blog/high-deductible-plan-g-hospital-indemnity-arizona-2027/', t: 'Pairing it with hospital indemnity', d: 'Which bills a daily hospital benefit lines up with, and which it misses.' },
+  { href: '/tools/plan-g-vs-plan-n/', t: 'Plan G vs Plan N calculator', d: 'Run your own visit count and see where each plan lands.' },
+];
+
+const faqs = [
+  {
+    q: `What is the high-deductible Plan G deductible for ${PLAN_YEAR}?`,
+    a: `${usd(HDG_DEDUCTIBLE)}, set by CMS for calendar year ${PLAN_YEAR} (it was ${usd(HDG_PRIOR)} the year before). It resets every January 1. Once your Medicare-covered costs for the year reach that figure, the policy pays the same as regular Plan G until December 31.`,
+  },
+  {
+    q: 'Does the Part B deductible count toward it?',
+    a: `Yes. The ${usd(partB.deductible)} Part B deductible is simply the first money you spend toward the ${usd(HDG_DEDUCTIBLE)}. With regular Plan G you pay that ${usd(partB.deductible)} anyway, which is why the real difference between the two plans in a bad year is ${usd(extraVsG)}, not the full deductible.`,
+  },
+  {
+    q: 'Is high-deductible Plan G the same coverage as regular Plan G?',
+    a: 'After the deductible, yes, benefit for benefit: hospital and doctor coinsurance, Part B excess charges, skilled nursing coinsurance and foreign travel emergency care. The only difference is who pays first. Neither one covers prescriptions, so you still need a Part D plan.',
+  },
+  {
+    q: 'Can anyone in Arizona buy it?',
+    a: 'Anyone who became eligible for Medicare on or after January 1, 2020 can apply for it. Not every company that sells Plan G sells the high-deductible version, so ask with each quote. Outside your Medigap open enrollment period, Arizona insurers can ask health questions.',
+  },
+  {
+    q: 'When should I apply if I am turning 65?',
+    a: 'Up to six months before your Part B starts. Applying early locks the plan in so it is ready on day one, with no health questions. The six months after Part B begins is your protected open enrollment period, a safety net if you miss the early window, not the time to wait for.',
+  },
+  {
+    q: 'Can I pay the deductible with my HSA?',
+    a: 'Money already in a Health Savings Account can pay the deductible spending itself (hospital, doctor and coinsurance bills) tax-free. It cannot pay the Medigap premium, and you can no longer contribute to an HSA once any part of Medicare starts.',
+  },
+  {
+    q: 'Should I just pick the lowest-priced high-deductible Plan G?',
+    a: 'Usually not. The benefits are identical by law, so what you are really buying is the company\'s rate history. A rock-bottom starting price that climbs hard in your seventies is a poor trade if your health by then makes moving difficult.',
+  },
+];
+
+const schemaNodes = [
+  {
+    '@type': 'Article',
+    '@id': `${abs(PATH)}#article`,
+    headline: title,
+    description,
+    url: abs(PATH),
+    mainEntityOfPage: { '@id': `${abs(PATH)}#webpage` },
+    datePublished: published,
+    dateModified: modified,
+    author: { '@id': `${site.origin}/#brian-penner` },
+    publisher: { '@id': `${site.origin}/#organization` },
+    about: { '@type': 'Thing', name: 'High-deductible Medicare Supplement Plan G' },
+    citation: [HDG_SOURCE, 'https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles'],
+    inLanguage: 'en-US',
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({
+      '@type': 'Question',
+      name: f.q,
+      acceptedAnswer: { '@type': 'Answer', text: f.a },
+    })),
+  },
+];
+---
+
+<BaseLayout
+  title={title}
+  description={description}
+  path={PATH}
+  type="article"
+  breadcrumbs={breadcrumbs}
+  schemaNodes={schemaNodes}
+  publishedAt={published}
+  modifiedAt={modified}
+>
+  <PageHero
+    eyebrow="Medicare Supplement"
+    title={title}
+    lede="The same coverage as Plan G once you meet a yearly deductible, for a noticeably lower premium. Here is how it works in Arizona, who it suits, and where to read more."
+    breadcrumbs={breadcrumbs}
+    caustics="0.4"
+  >
+    <div class="btn-row">
+      <a href="/medicare-supplement-quote/" class="btn btn--lg" data-magnetic="0.3">Get my Plan G quotes</a>
+      <a href={site.phone.href} class="btn btn--ghost btn--lg" data-magnetic="0.22">Call {site.phone.display}</a>
+    </div>
+  </PageHero>
+
+  <section class="section section--tight" data-caustics="0.2">
+    <div class="wrap wrap--narrow hdg prose">
+      <p class="hdg__byline">
+        By <a href="/about/" class="link">{site.agent.name}</a>, {site.agent.title} · NPN {site.agent.npn} ·
+        Updated <time datetime={modified}>December 12, 2026</time>
+      </p>
+
+      <div class="hdg__answer">
+        <p>
+          <strong>Short answer:</strong> High-deductible Plan G is a Medicare Supplement that pays nothing until
+          you have paid {usd(HDG_DEDUCTIBLE)} of Medicare-covered costs in {PLAN_YEAR}, then pays exactly what
+          regular Plan G pays for the rest of the year. The {usd(partB.deductible)} Part B deductible counts
+          toward that {usd(HDG_DEDUCTIBLE)}. It fits healthy, budget-minded people who could cover the deductible
+          in a bad year without strain.
+        </p>
+      </div>
+
+      <h2>What is high-deductible Plan G?</h2>
+      <p>
+        It is one of the standardized Medigap plans, so its benefits are written into federal rules and are
+        the same from every company that sells it. Picture regular Plan G with a door in front of it. Until you
+        have spent the deductible on your own Medicare-approved bills, the door stays shut and the policy pays
+        nothing. Once you reach it, the door opens and you have full Plan G coverage through December 31. On
+        January 1 the door closes again.
+      </p>
+      <p>
+        In exchange for carrying that first stretch yourself, the monthly premium is a good deal lower than
+        regular Plan G. How much lower depends on your age, ZIP, tobacco use and the company, which is why it is
+        worth pricing before deciding.
+      </p>
+
+      <h2>What is the {PLAN_YEAR} deductible?</h2>
+      <p>
+        CMS set it at <strong>{usd(HDG_DEDUCTIBLE)} for {PLAN_YEAR}</strong>, up from {usd(HDG_PRIOR)}
+        (<a class="link" href={HDG_SOURCE} target="_blank" rel="noopener">CMS notice</a>). One detail few people
+        know: the amount is not chosen each year. The Social Security Act fixed it at $1,500 back in 1998 and
+        ties every increase since to consumer prices. For {PLAN_YEAR} that meant a 3.40% rise, rounded to the
+        nearest $10.
+      </p>
+      <p>Here is how a year with a hospital stay adds up against it, using CMS's {PLAN_YEAR} Medicare figures:</p>
+      <div class="hdg__tbl">
+        <table>
+          <thead><tr><th>Bill</th><th>{PLAN_YEAR} amount</th><th>Counts toward {usd(HDG_DEDUCTIBLE)}?</th></tr></thead>
+          <tbody>
+            <tr><td>Part B deductible</td><td>{usd(partB.deductible)} a year</td><td>Yes</td></tr>
+            <tr><td>Part A hospital deductible</td><td>{usd(partA.deductible)} per benefit period</td><td>Yes</td></tr>
+            <tr><td>Your 20% share of doctor and outpatient bills</td><td>Varies</td><td>Yes</td></tr>
+            <tr><td>Prescriptions</td><td>Part D, separate</td><td>No</td></tr>
+            <tr><td>Your monthly premium</td><td>Varies</td><td>No</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>
+        One admission plus the Part B deductible is already {usd(hospitalYear)}. The remaining
+        {usd(HDG_DEDUCTIBLE - hospitalYear)} would come from your 20% share of other Medicare bills that year.
+        Compared with regular Plan G, which would have left you only the {usd(partB.deductible)}, the most a bad
+        year can cost you extra is <strong>{usd(extraVsG)}</strong>. That number, set against the premium you
+        save every year, is the whole decision.
+      </p>
+
+      <h2>Who is it a good fit for, and who should skip it?</h2>
+      <div class="hdg__cols">
+        <div>
+          <h3>Tends to fit</h3>
+          <ul>
+            <li>You are healthy and see a doctor a few times a year at most.</li>
+            <li>You keep savings that could cover {usd(HDG_DEDUCTIBLE)} in a bad year without changing your plans.</li>
+            <li>You care most about a low, predictable monthly bill.</li>
+            <li>You came from a high-deductible employer plan and are used to paying first.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Usually a poor fit</h3>
+          <ul>
+            <li>You have a chronic condition or regular specialist visits.</li>
+            <li>A surprise bill of a few thousand dollars would genuinely hurt.</li>
+            <li>You might want regular Plan G later. In Arizona that move usually means passing health questions.</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2>When can you buy it in Arizona?</h2>
+      <p>
+        If you are turning 65, <strong>apply up to six months before your Part B starts</strong>. The plan is
+        locked in and ready on day one, with no health questions. The six months after Part B begins is your
+        Medigap open enrollment period, a protected safety net if you miss the early window.
+      </p>
+      <p>
+        After that, Arizona insurers can underwrite. Arizona does not have the birthday rule some states do, and
+        there is no yearly window to change Supplements. That makes your first choice unusually permanent:
+        moving down from regular Plan G to the high-deductible version later is up to the insurer, and moving
+        back up almost always means answering health questions. Only people new to Medicare on or after
+        January 1, 2020 can buy Plan G's high-deductible version.
+      </p>
+
+      <h2>Can you pair it with hospital indemnity or critical illness coverage?</h2>
+      <p>
+        Some people add a small limited-benefit policy so a bad year does not land on savings. The structure is
+        simple, but the two kinds work differently:
+      </p>
+      <ul>
+        <li><strong>Hospital indemnity</strong> pays a set cash amount for each day you are admitted as an inpatient. It lines up with the costliest kind of year, but most of these policies pay nothing for outpatient treatment or a night under observation.</li>
+        <li><strong>Critical illness</strong> pays a lump sum when you are diagnosed with a covered condition such as a heart attack, stroke or cancer, whether the care happens in the hospital or not.</li>
+      </ul>
+      <p>
+        The test is arithmetic, not a sales pitch: the premium you save by choosing the high-deductible version
+        has to be clearly larger than what the add-on costs, or you have just moved money around. Both are
+        separate applications, usually with their own health questions, and neither is ever required. We price
+        them side by side with your actual quotes rather than guessing.
+      </p>
+
+      <h2>Why not just pick the lowest price?</h2>
+      <p>
+        Because the benefits are identical, the only real differences are the price and how that price behaves
+        over time. Companies that win on the lowest opening rate often make it back with steep increases later,
+        and by then your health may rule out leaving. What tends to hold up is a middle-of-the-road company: a
+        fair price, a steady record of increases in Arizona, and a household discount if you qualify. That is
+        what I steer people toward.
+      </p>
+
+      <h2>Where can you read more?</h2>
+      <p>Each of these goes deep on one question this page only touches:</p>
+      <ul class="hdg__links">
+        {deeper.map((l) => (
+          <li><a class="link" href={l.href}>{l.t}</a><span> {l.d}</span></li>
+        ))}
+      </ul>
+
+      <h2>Common questions about high-deductible Plan G</h2>
+    </div>
+    <div class="wrap wrap--narrow">
+      <Faq items={faqs} openFirst />
+      <div class="hdg__sources">
+        <h2>Sources</h2>
+        <ul>
+          <li><a class="link" href={HDG_SOURCE} target="_blank" rel="noopener">CMS: Deductible amount for Medigap high-deductible options F, G and J, calendar year {PLAN_YEAR}</a></li>
+          <li><a class="link" href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" target="_blank" rel="noopener">CMS: {PLAN_YEAR} Medicare Parts A and B premiums and deductibles</a></li>
+          <li><a class="link" href="https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits" target="_blank" rel="noopener">Medicare.gov: Compare Medigap plan benefits</a></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CtaBand
+    title="See what high-deductible Plan G costs for you."
+    body={`Quotes from several companies for your age and ZIP, with each one's rate history, priced against regular Plan G and Plan N. No cost. Or call ${site.phone.display} and talk to ${site.agent.name} directly.`}
+    cta="Get my free quotes"
+  />
+</BaseLayout>
+
+<style>
+  .hdg__byline { font-size: var(--t-sm); color: var(--ink-muted); }
+  .hdg__answer {
+    margin: var(--s-5) 0 var(--s-6);
+    padding: var(--s-5);
+    border-left: 4px solid var(--red);
+    background: var(--surface);
+    border-radius: 10px;
+  }
+  .hdg__answer p { margin: 0; }
+  .hdg__tbl { overflow-x: auto; margin: var(--s-4) 0; }
+  .hdg__tbl table { width: 100%; min-width: 30rem; border-collapse: collapse; font-size: var(--t-sm); }
+  .hdg__tbl th { background: var(--navy); color: #fff; text-align: left; padding: 0.6rem 0.8rem; }
+  .hdg__tbl td { padding: 0.55rem 0.8rem; border-bottom: 1px solid var(--rule-soft); }
+  .hdg__cols { display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); }
+  .hdg__links { display: grid; gap: var(--s-3); }
+  .hdg__links span { color: var(--ink-muted); }
+  .hdg__sources { margin-top: var(--s-7); font-size: var(--t-sm); }
+  .hdg__sources h2 { font-size: var(--t-lg); }
+</style>

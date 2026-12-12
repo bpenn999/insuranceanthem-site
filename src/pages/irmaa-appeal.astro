@@ -29,6 +29,7 @@ const PATH = '/irmaa-appeal/';
 const title = `How to Appeal IRMAA: Form SSA-44 Help (${PLAN_YEAR})`;
 const description = `Paying IRMAA after retiring? Form SSA-44 asks Social Security to use your lower income. The ${PLAN_YEAR} brackets, the 8 events, and free help filing.`;
 const published = '2026-11-18';
+const modified = '2026-12-12';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'IRMAA appeal (SSA-44)', path: PATH },
@@ -47,6 +48,18 @@ const EVENTS = [
   ['pension', 'Loss of pension income', 'a pension ended or was cut'],
   ['settlement', 'Employer settlement payment', 'from a former employer that closed or went bankrupt'],
 ];
+/** The same eight SSA events, explained in 602's words and ordered by how
+ *  often they come up in this office (retirement first). The form below keeps
+ *  SSA's own order and labels, which the PDF checkbox numbers depend on. */
+const EVENT_NOTES: [string, string][] = [
+  ['You stopped working', 'The big one. Most of the SSA-44s we file are for a paycheck that ended when someone retired to Anthem or the West Valley.'],
+  ['You cut back your hours or pay', 'Going part-time, consulting less, or taking a lower-paid role counts too.'],
+  ['A pension stopped or shrank', 'A plan that ended or a pension that was reduced.'],
+  ['Your spouse died', 'Household income often drops sharply, and so can the surcharge.'],
+  ['You married, divorced or had a marriage annulled', 'A change in filing status can move you to a different bracket.'],
+  ['You lost property that produced income', 'Only through a disaster, theft or fraud. Selling a rental does not count.'],
+  ['A former employer paid you a settlement', 'Usually because that employer closed or went bankrupt.'],
+];
 const sep1 = irmaaSeparate[1];
 const schemaNodes = [
   {
@@ -58,25 +71,25 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     inLanguage: 'en-US',
     datePublished: published,
-    dateModified: published,
+    dateModified: modified,
     publisher: { '@id': `${site.origin}/#organization` },
   },
 ];
 ---
 <BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs}
-  schemaNodes={schemaNodes} publishedAt={published} modifiedAt={published}>
+  schemaNodes={schemaNodes} publishedAt={published} modifiedAt={modified}>
   <PageHero
     eyebrow="Medicare IRMAA"
     title="Lower your IRMAA with form SSA-44"
-    lede={`Retired, or had another big life change? If your income dropped, Social Security can stop charging the surcharge on your ${PLAN_YEAR} Part B and Part D premiums. We’ll help you ask.`}
+    lede={`Social Security sets your ${PLAN_YEAR} Medicare surcharge from a tax return that is two years old. If you have since retired, or your income fell for another reason on Social Security's list, you can ask them to use the lower number. 602 Medicare walks Arizona retirees through it at no charge.`}
     breadcrumbs={breadcrumbs}
   >
     <div class="fx__choose">
-      <p class="fx__choose-h">Have us fill it out for you</p>
+      <p class="fx__choose-h">Let 602 Medicare prepare it</p>
       {X_FORM ? (
         <>
-          <p class="fx__choose-p">Answer a few questions and 602 Medicare fills out your SSA-44, then calls to go over it before you sign. Free.</p>
-          <a class="btn" href={X_FORM} target="_blank" rel="noopener">Fill out my SSA-44 for me ↗</a>
+          <p class="fx__choose-p">Tell us what changed and roughly what you earn now. We complete the SSA-44, then phone you to walk through every line before anything is signed. There is no fee.</p>
+          <a class="btn" href={X_FORM} target="_blank" rel="noopener">Prepare my SSA-44 ↗</a>
         </>
       ) : (
         <>
@@ -85,38 +98,40 @@ const schemaNodes = [
         </>
       )}
     </div>
-    <p class="fx__private"><span aria-hidden="true">🔒</span> <strong>Or do it yourself below, privately:</strong> your Social Security number and income stay on this device. We only get your name and how to reach you, so we can help if you get stuck.</p>
+    <p class="fx__private"><span aria-hidden="true">🔒</span> <strong>Prefer to do it on your own?</strong> The form further down builds the PDF inside your browser. Your Social Security number and income figures are never sent to us; we receive only your name and phone number so we can follow up if you want a hand.</p>
   </PageHero>
 
   <section class="section">
     <div class="wrap ia">
-      <h2>The {PLAN_YEAR} IRMAA brackets</h2>
-      <p>IRMAA (income-related monthly adjustment amount) is a surcharge on Part B and Part D for higher incomes. Your {PLAN_YEAR} amount is based on the modified adjusted gross income (AGI plus tax-exempt interest) on your <strong>{IRMAA_TAX_YEAR}</strong> tax return. That two-year lookback is why people get hit after they’ve already retired.</p>
+      <h2>Why retirees in Arizona get this bill</h2>
+      <p>IRMAA stands for income-related monthly adjustment amount. It is an extra charge added to your Part B premium and your Part D drug coverage when income runs above a set level. For {PLAN_YEAR}, Social Security looks at your <strong>{IRMAA_TAX_YEAR}</strong> return: adjusted gross income plus any tax-exempt interest. So the letter often arrives just after the final working year, when the paycheck has already stopped. We see it most with people who retired and moved to the Valley in the last couple of years.</p>
+
+      <h3>What each level costs per person in {PLAN_YEAR}</h3>
       <div class="ia__tbl">
         <table>
-          <thead><tr><th>{IRMAA_TAX_YEAR} income, single</th><th>{IRMAA_TAX_YEAR} income, joint</th><th>Part B / month</th><th>Part D added / month</th></tr></thead>
+          <thead><tr><th>Part B each month</th><th>Part D surcharge each month</th><th>Single filer, {IRMAA_TAX_YEAR} income</th><th>Joint filers, {IRMAA_TAX_YEAR} income</th></tr></thead>
           <tbody>
             {irmaaBrackets.map((b) => (
-              <tr><td>{band(b.singleMin, b.singleMax)}</td><td>{band(b.jointMin, b.jointMax)}</td><td>{usd2(b.partBTotal)}{b.tier === 0 ? ' (standard)' : ''}</td><td>{b.partDSurcharge ? '+' + usd2(b.partDSurcharge) : '$0'}</td></tr>
+              <tr><td>{usd2(b.partBTotal)}{b.tier === 0 ? ' (no surcharge)' : ''}</td><td>{b.partDSurcharge ? usd2(b.partDSurcharge) + ' extra' : 'none'}</td><td>{band(b.singleMin, b.singleMax)}</td><td>{band(b.jointMin, b.jointMax)}</td></tr>
             ))}
           </tbody>
         </table>
       </div>
-      <p class="ia__small">Per person. Married filing separately (and lived with your spouse): {usd2(partB.standardPremium)} up to {usd(sep1.min)}, then {usd2(sep1.partBTotal)} (+{usd2(sep1.partDSurcharge)} Part D) up to {usd(sep1.max!)}, and {usd2(irmaaSeparate[2].partBTotal)} (+{usd2(irmaaSeparate[2].partDSurcharge)}) above that. Source: CMS {PLAN_YEAR} Medicare Parts A &amp; B premiums and deductibles.</p>
+      <p class="ia__small">If you are married, live with your spouse and file separately, the table is harsher: {usd2(partB.standardPremium)} through {usd(sep1.min)}, {usd2(sep1.partBTotal)} plus {usd2(sep1.partDSurcharge)} for Part D through {usd(sep1.max!)}, and {usd2(irmaaSeparate[2].partBTotal)} plus {usd2(irmaaSeparate[2].partDSurcharge)} beyond that. Figures from the CMS {PLAN_YEAR} Part A and Part B premium announcement.</p>
 
-      <h2>The 8 life-changing events that qualify</h2>
-      <p>Form SSA-44 asks Social Security to use your newer, lower income instead of the old tax return, but only if the drop came from one of these:</p>
-      <ol class="ia__ev">
-        {EVENTS.map(([, t, d]) => <li><strong>{t}</strong>{d && <span> ({d})</span>}</li>)}
-      </ol>
-      <p class="ia__small">Selling a house, a one-time capital gain or a big IRA withdrawal is not on the list. Those need planning ahead, not an appeal. Talk to your tax professional about timing.</p>
+      <h2>Which changes Social Security will accept</h2>
+      <p>The appeal only works when the drop in income traces back to a life-changing event on Social Security's list. Here they are, most common first:</p>
+      <ul class="ia__ev">
+        {EVENT_NOTES.map(([t, d]) => <li><strong>{t}.</strong> <span>{d}</span></li>)}
+      </ul>
+      <p class="ia__small">A big one-off year is a different problem. Selling a house, a large capital gain, a Roth conversion or a heavy IRA withdrawal will not qualify, so those are worth timing with your tax preparer before they happen.</p>
 
-      <h2>How the appeal works</h2>
+      <h2>What filing looks like, start to finish</h2>
       <ol class="ia__steps">
-        <li><strong>Fill out form SSA-44.</strong> Check your event and its date, then give your lower income: the actual amount if the year is done, or your best estimate if it isn’t.</li>
-        <li><strong>Attach proof of the event.</strong> Retired? A letter from your employer with your last day or new hours. Spouse passed? The death certificate. Divorce? The decree.</li>
-        <li><strong>Attach proof of the lower income.</strong> Your newest tax return, or your estimate for this year. Social Security checks it against the IRS later.</li>
-        <li><strong>Send it to Social Security.</strong> Mail it or bring it to your local office, or call 1-800-772-1213 for an appointment. If it’s approved, your premium drops and they refund what you overpaid. If it’s denied, you can ask them to reconsider.</li>
+        <li><strong>Complete the SSA-44.</strong> Mark the event, give the month it happened, and enter the income that reflects your life now: last year's actual figure if it is filed, or a fair estimate if it is not.</li>
+        <li><strong>Prove the event.</strong> For a retirement, a short letter from the employer confirming your last day or reduced hours is usually enough. For a death or divorce, the certificate or the decree.</li>
+        <li><strong>Prove the income.</strong> Your most recent federal return, or your estimate for the current year. Social Security compares it with IRS records later, so keep it honest.</li>
+        <li><strong>Get it to Social Security.</strong> Mail it, drop it at a Phoenix-area office (the <a class="link" href="https://www.ssa.gov/locator" target="_blank" rel="noopener">SSA office locator</a> finds yours by ZIP), or call 1-800-772-1213 to book an appointment. When it is approved, the surcharge comes off and any overpayment is refunded. When it is not, you can request a reconsideration.</li>
       </ol>
     </div>
   </section>
@@ -209,18 +224,18 @@ const schemaNodes = [
       </form>
 
       <aside class="fx__out" id="fx-out" hidden tabindex="-1">
-        <h2>Your SSA-44 is ready</h2>
-        <div class="fx__dl"><a class="btn btn--lg" id="dl-44" download="SSA-44-filled.pdf">Download my SSA-44</a></div>
+        <h2>Your SSA-44 is filled in</h2>
+        <div class="fx__dl"><a class="btn btn--lg" id="dl-44" download="SSA-44-filled.pdf">Save the PDF</a></div>
         <ol class="fx__next">
-          <li><strong>Sign it</strong> on page 3 (Step 5).</li>
-          <li><strong>Attach your proof:</strong> something showing the event and its date (like a letter from your employer with your last day), plus your newest tax return or your income estimate.</li>
-          <li><strong>Send it to Social Security:</strong> mail it or take it to your local office, or call 1-800-772-1213 to set up an appointment.
-            <div class="fx__links"><a class="link" href="https://www.ssa.gov/locator" target="_blank" rel="noopener">Find your local office ↗</a></div>
+          <li><strong>Sign Step 5</strong> on the third page.</li>
+          <li><strong>Gather two kinds of proof:</strong> one document for the event and its date, and one for the lower income (a recent return or this year's estimate).</li>
+          <li><strong>Deliver the packet</strong> by mail or in person, or phone 1-800-772-1213 for an appointment.
+            <div class="fx__links"><a class="link" href="https://www.ssa.gov/locator" target="_blank" rel="noopener">Phoenix-area SSA offices by ZIP ↗</a></div>
           </li>
         </ol>
         <div class="fx__check">
-          <p><strong>Want us to check it before you send it?</strong> A missing date or the wrong year can get it sent back. Book a free call and we’ll go over it with you.</p>
-          <a class="btn" href={BOOK}>Book my free call</a>
+          <p><strong>Second pair of eyes?</strong> Forms come back for small things like a missing month or the wrong tax year. Book a short call and Brian will look it over with you first.</p>
+          <a class="btn" href={BOOK}>Book a review call</a>
           <p class="fx__or">or call <a class="link" href={site.phone.href}>{site.phone.display}</a></p>
         </div>
       </aside>
@@ -319,6 +334,7 @@ const schemaNodes = [
   .ia { max-width: 52rem; }
   .ia h2 { margin: var(--s-6) 0 var(--s-3); color: var(--navy); }
   .ia h2:first-child { margin-top: 0; }
+  .ia h3 { margin: var(--s-5) 0 var(--s-2); font-size: var(--t-lg); color: var(--navy); }
   .ia p { line-height: 1.65; }
   .ia__tbl { overflow-x: auto; margin: var(--s-4) 0 var(--s-2); }
   .ia__tbl table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: var(--t-sm); }
@@ -327,7 +343,7 @@ const schemaNodes = [
   .ia__tbl td:first-child { font-weight: 700; color: var(--navy); }
   .ia__tbl tr:nth-child(even) td { background: var(--surface); }
   .ia__small { font-size: var(--t-sm); color: var(--ink-muted); }
-  .ia__ev { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-2) var(--s-6); padding-left: 1.4rem; }
+  .ia__ev { display: grid; gap: var(--s-2); padding-left: 1.4rem; line-height: 1.6; }
   .ia__ev span { color: var(--ink-muted); font-size: var(--t-sm); }
   .ia__steps { display: grid; gap: var(--s-3); padding-left: 1.4rem; line-height: 1.6; }
   .fx__h { margin: 0; color: var(--navy); }
