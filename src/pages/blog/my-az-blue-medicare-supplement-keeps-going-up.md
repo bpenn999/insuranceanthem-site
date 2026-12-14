@@ -45,6 +45,10 @@ That is the short answer to a question I hear from Blue Cross clients almost eve
 
 If you want the general version of why Medigap premiums rise at any company, I wrote that in [why did my Medicare supplement premium go up](/blog/why-did-my-medicare-supplement-premium-go-up-arizona/). This post is only about AZ Blue.
 
+> **Real example:** on December 14, 2026, a Scottsdale man in his 70s with an AZ Blue Medicare Supplement qualified with another company on one phone call and is projected to save over $2,400 a year once the new policy takes effect. [Here is how it worked](/blog/real-example-switched-from-az-blue-medicare-supplement-saved-2400/).
+
+Have an AARP Supplement instead? See [why did my AARP Medicare Supplement go up](/blog/why-did-my-aarp-medicare-supplement-go-up-arizona/).
+
 ## Why does my Blue Cross Blue Shield of Arizona Medicare Supplement keep going up?
 
 An AZ Blue Medicare Supplement premium rises in two separate ways. First, AZ Blue resets rates for everyone with the same policy at its annual renewal on April 1; its 2026 renewal notes put that year's increase down to "a record-breaking increase in the cost of healthcare." Second, the early-enrollment discount you got for joining at 65 to 72 "is reduced annually through the age of 76," so your price steps up each year even without a rate filing.

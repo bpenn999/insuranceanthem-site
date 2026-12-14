@@ -6,6 +6,7 @@ description: 'Yes. Bankers Fidelity Life has a rate adjustment on its closed Ari
 summary: 'Bankers Fidelity Life Insurance Company is notifying Arizona Medicare Supplement policyholders of a rate adjustment effective September 22, 2026, on a product that is closed to new buyers. Here is what a closed block is, why its premiums tend to keep climbing, what to check on your notice, and the four realistic choices a Peoria or north Valley policyholder has, including the ones that lower the premium without giving up predictable costs.'
 category: Medicare Supplement
 publishedAt: 2026-12-01
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/bankers-fidelity-medigap-rate-increase-arizona-2026-photo.jpg
 imageAlt: 'A white-haired man in a white shirt sits by a sunny window reading a sheet of paper, holding a pen over a notebook beside an open laptop.'
@@ -23,6 +24,8 @@ faqs:
   - q: Should I switch to the lowest Medigap rate I can find?
     a: Not automatically. A rate far below the rest of the market can be a sign the company priced low to win business, and increases often follow. What tends to hold up better over ten or twenty years is a company with a fair starting price, a steady rate-increase history and a household discount if you qualify.
 sources:
+  - label: 'AM Best via Business Wire (September 13, 2023) — Atlantic Capital Life Assurance Company, a wholly owned subsidiary of Bankers Fidelity Life Insurance Company'
+    url: https://www.businesswire.com/news/home/20230913065102/en/AM-Best-Assigns-Credit-Ratings-to-Atlantic-Capital-Life-Assurance-Company
   - label: 'Bankers Fidelity Life Insurance Company — company website'
     url: https://www.bankersfidelity.com/
   - label: 'Arizona Department of Insurance and Financial Institutions — Medicare Supplement insurance carriers actively marketing in Arizona (as of November 7, 2024)'
@@ -42,6 +45,12 @@ sources:
 If you own one of these policies, nothing about your coverage changes. Your plan letter, your benefits and your freedom to see any doctor who takes Medicare stay exactly as they were. What changed is the price, and with a closed product the price is worth a closer look than usual, because closed blocks have a habit of rising again.
 
 I work with Medicare Supplement policyholders across the northwest Valley, from Vistancia and the Lake Pleasant Parkway corridor in [north Peoria](/service-area/peoria-az/) down to Westbrook Village and Sun City. This post is what I would tell a client who brought this letter to the kitchen table.
+
+## Update December 14, 2026: Atlantic Capital Life policies too
+
+Bankers Fidelity's newer company, Atlantic Capital Life Assurance Company, also sells Medicare Supplement policies under the Bankers Fidelity name. AM Best describes it as a wholly owned subsidiary of Bankers Fidelity Life Insurance Company. Arizona policyholders with an Atlantic Capital Life Medicare Supplement have been notified of a rate change effective August 1, 2026. No percentage has been published, so your renewal notice is the source for your new premium.
+
+If your policy paperwork names Atlantic Capital Life rather than Bankers Fidelity Life, everything below still applies: same benefits, a new price, and the same choices. Two other companies' increases are covered in this series: [my AZ Blue Medicare Supplement keeps going up](/blog/my-az-blue-medicare-supplement-keeps-going-up/) and [why did my AARP Medicare Supplement go up](/blog/why-did-my-aarp-medicare-supplement-go-up-arizona/).
 
 ## What Bankers Fidelity told Arizona policyholders
 
