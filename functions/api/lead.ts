@@ -51,6 +51,9 @@ interface Env extends TrackEnv {
   GOGURUX_TOPIC_MOVE_WEBHOOK_URL?: string;
   GOGURUX_TOPIC_TERM_WEBHOOK_URL?: string;
   GOGURUX_TOPIC_RETIRE_WEBHOOK_URL?: string;
+  /** 602 (Arizona) Medigap rate check, /medigap-rate-check/ (2026-12-14): source
+   *  "602 Medigap Rate Check — HEALTH YES|Health clear" → its own X workflow, pipeline + calendar. Secret. */
+  GOGURUX_602_RATECHECK_WEBHOOK_URL?: string;
 }
 
 /** The slice of Pages' EventContext this function actually uses. */
@@ -254,10 +257,12 @@ export const onRequest = async (context: Context): Promise<Response> => {
   // Medigap quiz leads carry the health answer in the source ("… — HEALTH YES"),
   // so a Yes can open a different X opportunity. Unset secrets fall back to the general hook.
   const medigap = payload.source.startsWith('Medigap Rate Check');
+  const rc602 = payload.source.startsWith('602 Medigap Rate Check');
   // Free cheat-sheet form (CheatSheetOffer, 2026-12-05) → its own X delivery workflow.
   const topic = payload.source.startsWith('602 Topic — Moving a Parent') ? env.GOGURUX_TOPIC_MOVE_WEBHOOK_URL
     : payload.source.startsWith('602 Topic — Term Life') ? env.GOGURUX_TOPIC_TERM_WEBHOOK_URL
     : payload.source.startsWith('602 Topic — Retirement Check-Up') ? env.GOGURUX_TOPIC_RETIRE_WEBHOOK_URL
+    : rc602 ? (env.GOGURUX_602_RATECHECK_WEBHOOK_URL || (/HEALTH YES/.test(payload.source) ? env.GOGURUX_MEDIGAP_UW_WEBHOOK_URL : env.GOGURUX_MEDIGAP_WEBHOOK_URL))
     : undefined;
   const webhook = topic
     || (payload.source.startsWith('Cheat Sheet') && env.GOGURUX_CHEATSHEET_WEBHOOK_URL)
@@ -315,7 +320,7 @@ export const onRequest = async (context: Context): Promise<Response> => {
       if (context.waitUntil) context.waitUntil(job); else await job;
     }
 
-    if (medigap && env.BRIDGE_SECRET) {
+    if ((medigap || rc602) && env.BRIDGE_SECRET) {
       const bridge = fetch('https://medicareonmain.com/api/bridge/start', {
         method: 'POST',
         headers: { 'content-type': 'application/json', 'x-bridge-key': env.BRIDGE_SECRET },

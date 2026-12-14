@@ -1,0 +1,201 @@
+---
+/**
+ * /medigap-rate-check/ — 602 Medicare (ARIZONA) Medigap rate check, 2026-12-14.
+ * The AZ twin of medicareonmain.com/medigap-rate-check/. MedigapRateHike.com geo-routes
+ * Arizona visitors here (everyone else → MOM). FB: 602 brand runs AZ only.
+ * Quiz → /api/lead, source "602 Medigap Rate Check — HEALTH YES|Health clear" →
+ * Pages secret GOGURUX_602_RATECHECK_WEBHOOK_URL → X wf 615a0413 (note, tags, opp in
+ * "602 Medigap Rate Check (AZ) - Website Leads", notify Brian, High task, +15 min text+email).
+ * Booking = X calendar 💲 602 MEDIGAP RATE REVIEW (0fd43ffe), slug 602-medigap-rate-review.
+ * Meta pixel "Turning 65" 1480958159463999: PageView, Lead (quiz submit, + CAPI via __capi), Contact (tel:).
+ * Arizona has no Medigap birthday/anniversary rule: switching = health questions.
+ * `landing` = noindex, no site chrome; out of the sitemap; in audit STANDALONE_DOCS.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import MedigapRateQuiz from '../components/MedigapRateQuiz.astro';
+import site from '../config/site';
+import { tpmoText, nonAffiliation } from '../data/compliance';
+
+const title = 'Check Your Medicare Supplement Rate — Same Letter, Same Benefits';
+const description =
+  'Got a Medigap rate increase? Same letter, same benefits. Answer 8 quick questions and a licensed Arizona agent compares what you could be paying.';
+const tel = site.phone.href;
+const phone = site.phone.display;
+const bookHref = 'https://my.gogurux.com/book/medicareonmain-com/602-medigap-rate-review';
+
+const faqs = [
+  { q: 'Is a Plan G from one company really the same as another company’s Plan G?', a: 'Yes. Medigap plans are standardized by federal law. The official Medicare & You 2027 handbook (page 79) says all Medigap plans with the same letter offer the same basic benefits, no matter where you live or which insurance company you buy the policy from. What differs is the price, how the company raises rates over time, and extras like household discounts.' },
+  { q: 'Will I have to answer health questions to switch?', a: 'Usually, yes. Outside your first six-month Medigap open enrollment, most companies in Arizona ask health questions before approving a new policy. We check that with you first, and you keep your current plan until the new one is approved — so there is no gap.' },
+  { q: 'Does Arizona have a birthday rule for Medigap?', a: 'No. A few states let you change Medigap plans around your birthday each year without health questions. Arizona does not, so after your first six-month Medigap open enrollment, switching companies usually means answering health questions. That is why we check your health answers first, before you apply anywhere.' },
+  { q: 'What is a household discount?', a: 'Many companies take a percentage off your premium when you live with another adult — often a spouse — and sometimes only if they also have a policy with the same company. The percentage and the rules differ by company, so we confirm whether you qualify before you apply.' },
+  { q: 'Why don’t you just show me a price?', a: 'Because the right price depends on your ZIP, age, health answers, tobacco use and whether you qualify for a household discount — and the cheapest rate today is often the one that climbs fastest later. We look at all of that, then show you the companies, their rate-increase history and their discounts side by side, and you pick.' },
+  { q: 'What does this cost me?', a: 'Nothing. We are paid by the insurance company you choose, and the premium is the same whether you buy through us or directly. There is no obligation.' },
+];
+---
+
+<BaseLayout {title} {description} path="/medigap-rate-check/" density="light" landing>
+  <header class="lp-head">
+    <div class="wrap lp-head__row">
+      <a class="lp-brand" href="/" aria-label={`${site.name} home`}>
+        <img src="/logo/v3/602medicare-logo-240.png" width="87" height="52" alt="602 Medicare logo" />
+      </a>
+      <a class="lp-head__call" href={tel}>📞 {phone}</a>
+    </div>
+  </header>
+
+  <section class="lp-hero">
+    <div class="wrap lp-hero__grid">
+      <div class="lp-copy">
+        <p class="eyebrow">Medicare Supplement rate check · Arizona</p>
+        <h1>Same letter. Same benefits. <span class="lp-hl">Why pay more?</span></h1>
+        <p class="lp-lede">Got a rate increase letter? If your Medicare Supplement premium goes up year after year, read what Medicare’s own handbook says — then answer 8 quick questions and we’ll find out what you could be paying.</p>
+      </div>
+
+      <figure class="hb">
+        <img class="hb__cover" src="/img/medicare-you-2027-cover.webp" width="360" height="467" alt="Cover of the official Medicare & You 2027 handbook" />
+        <div>
+          <img class="hb__page" src="/img/medicare-you-2027-p79b.webp" width="900" height="189" alt="Medicare & You 2027, page 79: All Medigap plans with the same letter offer the same basic benefits, no matter where you live or which insurance company you buy the policy from." />
+          <figcaption>“Medicare &amp; You 2027,” the official U.S. government Medicare handbook, page 79.</figcaption>
+        </div>
+      </figure>
+
+      <div class="qt" id="quote">
+        <MedigapRateQuiz brand={site.name} phone={phone} phoneHref={tel} siteKey="602" sourceBase="602 Medigap Rate Check" bookHref={bookHref} heading="Are you overpaying for the same plan?" newHref="/enroll-in-medicare/" />
+      </div>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-sec--soft" id="book">
+    <div class="wrap lp-narrow">
+      <h2>Schedule your free rate-reset call</h2>
+      <p class="lp-note lp-note--top">Pick a time and Brian calls you. He checks every Arizona company we represent in your ZIP, their rate-increase history and whether you qualify for a household discount, then shows you what you'd pay. No cost, no obligation, and you keep your current plan until a new one is approved. Arizona has no Medigap birthday rule, so he also goes over the health questions with you first.</p>
+      <a class="lp-cta" href={bookHref} target="_blank" rel="noopener" data-book-link>Pick my rate review time →</a>
+      <p class="lp-note">Rather not pick a time? Call or text <a href={tel}>{phone}</a>.</p>
+    </div>
+  </section>
+
+  <section class="lp-sec">
+    <div class="wrap lp-narrow">
+      <h2>Why rates climb — and what you can do</h2>
+      <div class="lp-two">
+        <div class="lp-card">
+          <p class="lp-card__tag">The benefits</p>
+          <h3>Fixed by law</h3>
+          <p>A Plan G pays the same Medicare-approved costs with every company. A Plan N does too. Switching companies doesn’t change your doctors either — any provider that takes Medicare takes your supplement.</p>
+        </div>
+        <div class="lp-card">
+          <p class="lp-card__tag">The price</p>
+          <h3>Set by each company</h3>
+          <p>Each company prices and raises its own rates. Two neighbors with the same Plan G can pay very different premiums. Shopping every couple of years is how you keep yours in check.</p>
+        </div>
+      </div>
+      <p class="lp-note"><strong>The Arizona catch:</strong> there's no birthday rule here, so moving to a lower-priced company usually means answering health questions. The sooner you check, the more options you tend to have. We look at that with you before you apply, and you keep your current plan until the new one is approved.</p>
+    </div>
+  </section>
+
+  <section class="lp-sec lp-sec--soft">
+    <div class="wrap lp-narrow">
+      <h2>Common questions</h2>
+      <div class="lp-faq">
+        {faqs.map((f) => (<details><summary>{f.q}</summary><p>{f.a}</p></details>))}
+      </div>
+    </div>
+  </section>
+
+  <footer class="lp-foot">
+    <div class="wrap">
+      <p>{tpmoText()} {nonAffiliation} {site.agent.name} · NPN {site.agent.npn} · licensed independent insurance agent. Savings vary by person and are not guaranteed; switching may require health questions and not everyone qualifies. Premiums, discounts and eligibility are determined by the insurance company. Household discount amounts and rules vary by company and state. Medicare Supplement insurance is not connected with or endorsed by the U.S. government or the federal Medicare program. The Medicare &amp; You handbook is a publication of the Centers for Medicare &amp; Medicaid Services.</p>
+      <p>© {new Date().getFullYear()} {site.legalName}, a DBA of {site.parentCompany} · {site.address.display} · <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p class="lp-foot__links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/">602medicare.com</a></p>
+    </div>
+  </footer>
+
+  <script is:inline>
+    /* Meta pixel "Turning 65" (1480958159463999), act_42845669 — 602 AZ Medigap rate check (2026-12-14).
+       PageView on load; Lead on quiz submit (MedigapRateQuiz, + CAPI); Contact on tel: tap; custom BookingClick on the X calendar link. */
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','1480958159463999');fbq('track','PageView');
+    document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href^="tel:"]'); if (a) fbq('track', 'Contact', { content_name: 'Medigap rate page call' }); var b = e.target.closest && e.target.closest('[data-book-link],[data-mrq-booklink]'); if (b) fbq('trackCustom', 'BookingClick', { content_name: '602 Medigap rate review' }); });
+  </script>
+</BaseLayout>
+
+<style>
+  [hidden] { display: none !important; }
+  .lp-head { background: #fff; border-bottom: 1px solid var(--rule); }
+  .lp-head__row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: 0.6rem; }
+  .lp-brand { display: flex; align-items: center; gap: 0.6rem; text-decoration: none; }
+  .lp-brand img { width: auto; height: 52px; display: block; }
+  .lp-word { font-family: var(--font-display, inherit); font-weight: 800; font-size: 1.45rem; color: var(--navy); letter-spacing: -0.01em; }
+  .lp-word__mark { color: var(--red); }
+  .lp-head__call { font-weight: 800; font-size: 1.05rem; white-space: nowrap; color: var(--navy); text-decoration: none; }
+  .lp-hero { padding: clamp(1.5rem, 4vw, 3.5rem) 0; background: #fff; }
+  .lp-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 400px); grid-template-areas: 'copy quote' 'fig quote'; gap: 0 2.5rem; align-items: start; }
+  .lp-copy { grid-area: copy; } .hb { grid-area: fig; } .qt { grid-area: quote; }
+  .lp-hero h1 { font-size: clamp(1.9rem, 4.4vw, 3rem); margin: 0.3em 0 0.45em; color: var(--ink); line-height: 1.1; }
+  .lp-hl { color: var(--red); }
+  .lp-lede { font-size: clamp(1.05rem, 1.3vw, 1.2rem); max-width: 58ch; margin: 0 0 1.4rem; color: var(--ink-body); }
+  .hb { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 1rem; align-items: center; margin: 0; padding: 1rem; border: 1px solid var(--rule); border-radius: 14px; background: var(--navy-wash); }
+  .hb__cover { width: 110px; height: auto; border-radius: 4px; box-shadow: 0 6px 18px rgba(0, 0, 0, 0.18); transform: rotate(-3deg); }
+  .hb__page { width: 100%; height: auto; border-radius: 6px; background: #fff; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1); }
+  .hb figcaption { font-size: 0.85rem; color: var(--ink-muted); margin-top: 0.5rem; }
+  .qt { min-width: 0; --accent-cool: var(--red); --line: var(--rule); --soft: var(--navy-wash); --text-muted: var(--ink-muted); }
+  .qt__h { font-size: 1.4rem; margin: 0 0 1rem; color: var(--navy); }
+  .qt__form { display: grid; gap: 0.85rem; }
+  .qt__plans { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  .qt__plans label { position: relative; }
+  .qt__plans input { position: absolute; opacity: 0; }
+  .qt__plans span { display: flex; align-items: center; justify-content: center; min-height: 52px; border: 2px solid var(--rule); border-radius: 10px; font-weight: 800; font-size: 1.15rem; color: var(--ink); cursor: pointer; }
+  .qt__plans input:checked + span { border-color: var(--navy); background: var(--navy); color: #fff; }
+  .qt__plans input:focus-visible + span { outline: 3px solid var(--red); outline-offset: 2px; }
+  .qt__row { display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem; }
+  .qt__f { display: grid; gap: 0.3rem; font-weight: 700; font-size: 0.98rem; color: var(--ink); }
+  .qt input:not([type]), .qt input[inputmode], .qt select { min-height: 50px; padding: 0 0.8rem; border: 1.5px solid var(--rule-strong, #b8c0cc); border-radius: 8px; font-size: 1.1rem; background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
+  .qt__chk { display: flex !important; grid-template-columns: none; align-items: flex-start; gap: 0.55rem; font-weight: 500 !important; font-size: 0.95rem !important; color: var(--ink-body) !important; }
+  .qt__chk input { width: 22px; height: 22px; margin-top: 2px; flex-shrink: 0; }
+  .qt__btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 58px; border: 0; border-radius: 10px; background: var(--red); color: #fff; font-weight: 800; font-size: 1.2rem; cursor: pointer; text-decoration: none; }
+  .qt__btn:hover { background: var(--red-deep); color: #fff; }
+  .qt__btn[disabled] { opacity: 0.6; }
+  .qt__err { margin: 0; color: var(--red-deep); font-weight: 700; }
+  .qt__res { text-align: center; }
+  .qt__label { margin: 0; font-weight: 700; color: var(--ink-muted); }
+  .qt__price { margin: 0.2rem 0 0.4rem; font-family: var(--font-display, inherit); font-weight: 800; font-size: clamp(2.6rem, 7vw, 3.4rem); color: var(--navy); line-height: 1.1; }
+  .qt__price small { font-size: 1.1rem; color: var(--ink-muted); font-weight: 700; }
+  .qt__save { margin: 0 0 0.6rem; padding: 0.7rem; border-radius: 10px; background: #e8f5ec; color: #11512a; font-size: 1.02rem; }
+  .qt__hh { margin: 0 0 0.8rem; padding: 0.7rem; border-radius: 10px; background: #fff6d6; color: var(--ink); font-size: 1.02rem; }
+  .qt__fine { font-size: 0.8rem; color: var(--ink-muted); margin: 0 0 1rem; }
+  .qt__call { display: block; margin-top: 0.7rem; font-weight: 700; color: var(--navy); }
+  .qt__again { margin-top: 0.6rem; background: none; border: 0; color: var(--navy); text-decoration: underline; font-size: 0.95rem; cursor: pointer; min-height: 44px; }
+  .lp-sec { padding: clamp(2rem, 5vw, 3.5rem) 0; background: #fff; }
+  .lp-sec--soft { background: var(--navy-wash); }
+  .lp-sec h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); margin: 0 0 0.6em; color: var(--ink); }
+  .lp-narrow { max-width: 860px; }
+  .lp-note { margin: 1.2rem 0 0; max-width: 70ch; font-size: 1.05rem; color: var(--ink-body); }
+  .lp-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 58px; padding: 0 2rem; border-radius: 10px; background: var(--red); color: #fff; font-weight: 800; font-size: 1.2rem; text-decoration: none; }
+  .lp-cta:hover { background: var(--red-deep); color: #fff; }
+  .lp-note--top { margin: 0 0 1.2rem; }
+  .lp-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .lp-card { border: 1px solid var(--rule); border-radius: 14px; padding: 1.3rem; background: #fff; }
+  .lp-card__tag { margin: 0 0 0.3rem; font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--red); }
+  .lp-card h3 { font-size: 1.3rem; margin: 0 0 0.4rem; color: var(--ink); }
+  .lp-card p { margin: 0; font-size: 1.02rem; color: var(--ink-body); }
+  .lp-faq details { border-bottom: 1px solid var(--rule); padding: 0.9rem 0; }
+  .lp-faq summary { font-weight: 700; font-size: 1.1rem; cursor: pointer; color: var(--ink); }
+  .lp-faq p { margin: 0.6rem 0 0; font-size: 1.02rem; color: var(--ink-body); }
+  .lp-foot { padding: 2rem 0 3rem; border-top: 1px solid var(--rule); font-size: 0.85rem; color: var(--ink-muted); line-height: 1.6; background: #fff; }
+  .lp-foot a { color: inherit; }
+  @media (max-width: 860px) {
+    .lp-hero__grid, .lp-two { grid-template-columns: 1fr; }
+    .lp-hero__grid { grid-template-areas: 'copy' 'quote' 'fig'; gap: 1.4rem; }
+    .lp-word { font-size: 1.2rem; }
+    .lp-brand img { width: auto; height: 42px; }
+    .lp-head__call { font-size: 0.95rem; }
+  }
+  @media (max-width: 520px) {
+    .hb { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+    .hb__cover { width: 90px; }
+  }
+</style>

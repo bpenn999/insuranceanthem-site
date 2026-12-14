@@ -27,6 +27,10 @@ interface Props {
   intro?: string;
   /** Where to send people who are new to Medicare (this check is for current Medigap holders). */
   newHref?: string;
+  /** Override the CRM source prefix (default "Medigap Rate Check — <siteKey>"); the health suffix is still added. */
+  sourceBase?: string;
+  /** Optional booking-page link shown on the done step (own X calendar). */
+  bookHref?: string;
 }
 const {
   brand,
@@ -37,10 +41,12 @@ const {
   heading = "Is your Medigap plan costing too much?",
   intro = "8 quick questions, about 2 minutes. Free, no obligation.",
   newHref,
+  sourceBase,
+  bookHref,
 } = Astro.props;
 const hasSlot = Astro.slots.has("default");
 ---
-<div class="mrq" data-mrq data-endpoint={endpoint} data-site={siteKey} data-brand={brand}>
+<div class="mrq" data-mrq data-endpoint={endpoint} data-site={siteKey} data-brand={brand} data-source={sourceBase || ("Medigap Rate Check — " + siteKey)}>
   <div class="mrq__top">
     <h2 class="mrq__h">{heading}</h2>
     <p class="mrq__intro">{intro}</p>
@@ -159,6 +165,7 @@ const hasSlot = Astro.slots.has("default");
     <p class="mrq__check" aria-hidden="true">✓</p>
     <h3 data-mrq-thanks>Got it. We’re on it.</h3>
     <p>We’re comparing prices for your ZIP now and will call you, usually within one business day. Questions before then? Call or text <a href={phoneHref}>{phone}</a>. You keep your current plan until a new one is approved.</p>
+    {bookHref && <a class="mrq__btn" href={bookHref} target="_blank" rel="noopener" data-mrq-booklink>Rather pick a time? Schedule my call →</a>}
     {hasSlot && <button type="button" class="mrq__btn" data-mrq-book>Rather pick a time? Schedule my call →</button>}
   </section>
 
@@ -230,7 +237,7 @@ const hasSlot = Astro.slots.has("default");
     var payload = {
       first: first, last: last, phone: phone, email: email, zip: a.zip, gender: a.sex || '', tobacco_use: a.tobacco || '', marital_status: a.household === 'Yes' ? 'Married' : '', insurance: 'Medicare Supplement ' + (a.plan || '') + (/^\d+$/.test(a.pay || '') ? ' · $' + a.pay + '/mo' : ''),
       tool: 'medigap-rate-check', site: location.hostname, page: location.pathname + location.search,
-      source: 'Medigap Rate Check — ' + root.dataset.site + (a.health === 'Yes' ? ' — HEALTH YES' : ' — Health clear'),
+      source: root.dataset.source + (a.health === 'Yes' ? ' — HEALTH YES' : ' — Health clear'),
       message: (a.health === 'Yes' ? 'MEDIGAP RATE CHECK (HEALTH YES — check GI/underwriting options) — ' : 'MEDIGAP RATE CHECK — ') + sum,
       tags: ['medigap-rate-check', 'medigap-rate-lead', a.health === 'Yes' ? 'medigap-uw-flag' : 'medigap-uw-clear'],
       consent: true, hp: String(d.get('hp') || '')

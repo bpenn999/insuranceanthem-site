@@ -48,6 +48,7 @@ const STANDALONE_DOCS = new Set([
   '/medicare-101-class/',             // evergreen class registration (2026-11-19): noindex, own slim chrome
   '/medicare-101-class/watch/',       // class room (2026-11-19): noindex, own slim chrome
   '/medicare-supplement-quote/',      // Medigap rate-check landing (2026-11-19): noindex, own slim chrome
+  '/medigap-rate-check/',             // 602 (AZ) Medigap rate check for MedigapRateHike.com + FB (2026-12-14): noindex, own X calendar/workflow
   '/rate-check/',                     // Brock-style Medigap rate-check funnel (2026-12-03): noindex, bare page
   '/medicare-101-seminar/',           // in-person seminar registration (2026-11-11): noindex, own slim chrome
 ]);
@@ -132,7 +133,7 @@ const BOOKING_TENANT_SLUG = 'medicareonmain-com';
 const BOOKING_EMBED = `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/602-medicare?embed=1`;
 // Topic funnels (2026-12-14) each book on their own X calendar under the same tenant.
 // Exact URLs only, same narrowness as above.
-const TOPIC_BOOKING = ['moving-parent-medicare', 'term-life-call', 'retirement-checkup']
+const TOPIC_BOOKING = ['moving-parent-medicare', 'term-life-call', 'retirement-checkup', '602-medigap-rate-review']
   .map((slug) => `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/${slug}`);
 
 for (const f of htmls) {
