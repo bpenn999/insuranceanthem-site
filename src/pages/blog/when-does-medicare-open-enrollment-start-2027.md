@@ -1,17 +1,22 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'When does Medicare open enrollment start in Arizona for 2027?'
-seoTitle: 'When Does Medicare Open Enrollment Start for 2027?'
-description: 'Medicare open enrollment for 2027 coverage runs October 15 through December 7, 2026. Changes take effect January 1 — here is what to do in Peoria first.'
+seoTitle: 'Medicare Open Enrollment Dates 2027: When Does It Start?'
+description: 'October 15 to December 7 every year, Arizona included; 2027 changes start Jan. 1. Missed it? January 1 to March 31 is Medicare Advantage Open Enrollment.'
 summary: 'The window itself is the easy part: October 15 to December 7, same as every year. The part people miss is what lands in the mailbox before it opens, and the fact that in north Peoria the thing most likely to have changed is not the premium — it is which Arrowhead and Sun City practices the network still reaches.'
 category: Enrollment
 publishedAt: 2026-08-17
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/when-does-medicare-open-enrollment-start-2027-photo.jpg
 imageAlt: 'Two gray-haired women hug and smile on a green sofa with an open laptop on a small table nearby.'
 faqs:
   - q: When does Medicare open enrollment start for 2027?
     a: Medicare's annual open enrollment period runs October 15 through December 7, 2026, and anything you change in that window takes effect January 1, 2027. The dates are the same every year and they are national — there is no separate Arizona window, and no early start for Maricopa County. December 7 is a hard deadline, not a soft one.
+  - q: What is the Medicare annual enrollment period in Arizona?
+    a: It is the federal Annual Enrollment Period, October 15 to December 7 every year, and Arizona follows it exactly; there is no state version. In that window you can switch Medicare Advantage or Part D plans or move between Original Medicare and Advantage, and the change starts January 1. The next one runs October 15 to December 7, 2027, for 2028 coverage.
+  - q: What are the Medicare open enrollment dates?
+    a: Three windows matter. The Annual Enrollment Period is October 15 to December 7, with changes starting January 1. The Medicare Advantage Open Enrollment Period is January 1 to March 31, when someone already in an Advantage plan can make one switch. The General Enrollment Period for Part A and Part B is also January 1 to March 31, for people who missed signing up.
   - q: What is the Medicare Annual Notice of Change letter?
     a: It is the notice your Medicare Advantage or Part D plan is required to send you each fall, by mail or electronically, no later than September 30, spelling out what changes about that plan on January 1 — premiums, deductibles, copays, the drug formulary and the provider network. Original Medicare does not send one, because Parts A and B are set by federal law rather than by a plan. It is thick, it looks like junk mail, and it is the single most useful document you will get all year.
   - q: What happens if I do nothing during Medicare open enrollment?
@@ -48,6 +53,10 @@ October 15, 2026. It closes December 7, 2026, and the coverage you pick starts J
 Inside that window you can join, drop or switch a Medicare Advantage plan; join, drop or switch a standalone Part D drug plan; and move between Original Medicare and Medicare Advantage in either direction. Whatever you choose replaces what you have on January 1 — you do not need to cancel the old plan, and you should not try to.
 
 December 7 is a real deadline. The plan finder does not stay open a few extra days, and "I meant to look at it" is not a Special Enrollment Period.
+
+## What is the Medicare annual enrollment period in Arizona?
+
+Arizona uses the federal Annual Enrollment Period: October 15 to December 7 every year, no state version and no early start. Changes made in it take effect January 1. The 2027 window closed December 7, 2026. Someone already in a Medicare Advantage plan can still make one switch from January 1 to March 31, 2027.
 
 ## The letter that arrives before the window opens
 

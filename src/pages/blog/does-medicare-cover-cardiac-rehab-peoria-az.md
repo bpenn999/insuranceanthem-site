@@ -1,17 +1,20 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Does Medicare cover cardiac rehab in Peoria, AZ?'
-seoTitle: 'Does Medicare Cover Cardiac Rehab? Peoria, AZ Costs'
-description: 'Yes. Part B covers up to 36 cardiac rehab sessions, up to two a day over 36 weeks, and you pay 20% after the $283 deductible. Intensive rehab: up to 72.'
+seoTitle: 'Does Medicare Cover Cardiac Rehab? 2027 Costs, Peoria AZ'
+description: 'Yes. Part B covers up to 36 cardiac rehab sessions, up to 2 a day over 36 weeks; you pay 20% after the $292 deductible in 2027. Intensive rehab: up to 72.'
 summary: 'Part B pays for supervised cardiac rehab after a heart attack, bypass, stent, valve surgery, stable angina, a transplant or qualifying heart failure. The standard program is 36 sessions with an option for 36 more, intensive programs get 72, and the bill depends on whether the program runs in a doctor office or a hospital. Here is how it works for a north Peoria retiree on Original Medicare, a Medigap plan or a Maricopa County Advantage plan.'
 category: Coverage
 publishedAt: 2026-11-07
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/does-medicare-cover-cardiac-rehab-peoria-az-photo.jpg
 imageAlt: 'A gray-haired man in a red long-sleeved athletic shirt rides a stationary exercise bike in a bright white room with green trim.'
 faqs:
   - q: Does Medicare cover cardiac rehab?
     a: Yes. Medicare Part B covers cardiac rehabilitation if you have had a heart attack in the last 12 months, coronary bypass surgery, stable angina, a heart valve repair or replacement, an angioplasty or stent, a heart or heart-lung transplant, or stable chronic heart failure. A doctor has to refer you, and the program has to run in a doctor office or a hospital outpatient department with a practitioner immediately available.
+  - q: Does Medicare cover cardiac rehabilitation after a stent?
+    a: Yes. Coronary angioplasty or a stent is one of the qualifying conditions in the federal rule, alongside a heart attack in the last 12 months, bypass surgery, stable angina, a valve repair or replacement, a heart or heart-lung transplant and qualifying heart failure. Your doctor refers you into a program, and Part B pays for up to 36 sessions.
   - q: How many cardiac rehab sessions does Medicare cover?
     a: Up to 36 one-hour sessions, no more than two a day, over up to 36 weeks. Your Medicare contractor can approve up to 36 more if your doctor documents why you need them. Intensive cardiac rehab, a separate benefit available only through a short list of programs CMS has approved, covers up to 72 one-hour sessions, up to six a day, over up to 18 weeks.
   - q: How much does cardiac rehab cost with Medicare?
@@ -38,6 +41,10 @@ sources:
 **Yes. Medicare Part B covers cardiac rehab after a heart attack, bypass surgery, a stent or angioplasty, a valve repair or replacement, stable angina, a heart or heart-lung transplant, or qualifying heart failure. The standard benefit is up to 36 one-hour sessions, no more than two a day, over up to 36 weeks, and on Original Medicare you pay {{partB.coinsurance}} of the Medicare-approved amount after the {{partB.deductible}} Part B deductible.** In a hospital outpatient program you also pay the hospital a copayment. Your Medicare contractor can approve up to 36 more sessions, and intensive cardiac rehab, a separate benefit, allows up to 72.
 
 Those are the national rules, set in federal regulation (42 CFR 410.49), and they are the same in Peoria as anywhere else. What varies is the bill, the drive and, on an Advantage plan, the paperwork before the first session. Most of the calls I get about cardiac rehab come from a spouse, a week or two after the hospital discharge, asking whether the program the cardiologist mentioned is going to cost anything.
+
+## Does Medicare pay for cardiac rehab?
+
+Yes. Medicare Part B pays for cardiac rehab when a doctor refers you after a qualifying heart event, such as a heart attack in the last 12 months, bypass surgery, a stent or a valve replacement. It covers up to 36 sessions over up to 36 weeks, and on Original Medicare you pay {{partB.coinsurance}} after the {{partB.deductible}} Part B deductible in {{figYear}}.
 
 ## Who qualifies for cardiac rehab under Medicare
 

@@ -1,11 +1,12 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'What is a C-SNP Medicare plan, and which ones are in Arizona for 2027?'
-seoTitle: 'What Is a C-SNP Medicare Plan? Arizona 2027 Plans'
-description: 'A C-SNP is a Medicare Advantage plan for one chronic condition. Maricopa County has 25 for 2027, up from 20: 20 heart-diabetes, 4 kidney, 1 lung.'
+seoTitle: '2027 Diabetes C-SNP Plans in Arizona: What Is a C-SNP?'
+description: 'A C-SNP is a Medicare Advantage plan for one chronic condition. Arizona diabetes C-SNPs for 2027: 20 in Maricopa incl. Mesa, 18 in Pima, 12 in Pinal.'
 summary: 'While the ordinary Medicare Advantage shelf in Maricopa County shrank by a plan for 2027, the chronic-condition shelf grew from 20 plans to 25. Here is what a C-SNP is, which diagnoses the Valley plans actually accept, the two that ended, the enrollment rule that lets you join outside the fall window, and how a Peoria household with diabetes, heart disease or kidney disease should weigh one against a Medicare Supplement.'
 category: Medicare Advantage
 publishedAt: 2026-10-13
+updatedAt: 2026-12-14
 readMinutes: 9
 image: /blog/what-is-a-c-snp-medicare-plan-arizona-2027-photo.jpg
 imageAlt: 'A gray-bearded man and a woman in a pink headscarf laugh over a plate of fresh greens in a bright kitchen with oranges on the counter.'
@@ -14,6 +15,12 @@ faqs:
     a: A Chronic Condition Special Needs Plan is a Medicare Advantage plan that only enrolls people with a specific severe or disabling chronic condition, or a group of related ones. It covers everything Parts A and B cover, must include Part D drug coverage, and builds its drug list, provider network and care coordination around that condition. You keep paying your Part B premium, and you use the plan's network like any other Medicare Advantage member.
   - q: What conditions qualify for a C-SNP?
     a: The federal definition at 42 CFR 422.2 lists 22 categories, from cancer and dementia to autoimmune and neurologic disorders. A plan only has to pick from that list, though, and in Maricopa County the 25 plans for 2027 cover four groups. Twenty take diabetes, chronic heart failure or a cardiovascular disorder such as atrial fibrillation or coronary artery disease. Three take chronic kidney disease, one takes kidney disease or post-kidney-transplant care, and one takes chronic lung disorders such as COPD.
+  - q: Are diabetes C-SNPs available in Maricopa County?
+    a: Yes. For 2027 Maricopa County has 20 C-SNPs that accept diabetes, chronic heart failure or cardiovascular disease, out of 25 chronic-condition plans in the county. They are sold across the county, so the same list applies in Phoenix, Mesa, Glendale, Peoria and Scottsdale; your ZIP and your doctors decide which of them fits.
+  - q: Are diabetes C-SNPs available in Pinal County?
+    a: Yes. The CMS 2027 landscape file lists 12 C-SNPs in Pinal County for diabetes, chronic heart failure or cardiovascular disease, plus 2 for chronic kidney disease, 14 chronic-condition plans in all, up from 10 in 2026. Check that the plan's network includes the doctors you use in Casa Grande, San Tan Valley or the East Valley.
+  - q: Is there a diabetes C-SNP in Mesa, AZ?
+    a: Yes. Mesa is in Maricopa County, which has 20 diabetes-and-heart C-SNPs for 2027. Plan availability is set by county, so a Mesa resident with a diabetes diagnosis can choose from the same 20 plans as anyone else in Maricopa; the networks differ, so the deciding question is which plan includes your endocrinologist and pharmacy.
   - q: Can I enroll in a C-SNP at any time?
     a: Yes, once. Federal rules give anyone with a qualifying condition a special enrollment period to join a C-SNP in any month of the year, and that period ends when the enrollment takes effect. After that you are on the ordinary calendar, the October 15 to December 7 Annual Enrollment Period and the January through March Medicare Advantage window, unless you are moving to a C-SNP for a different condition you also have.
   - q: Do I need a doctor's note to join a C-SNP?
@@ -43,7 +50,11 @@ sources:
 
 **A C-SNP, or Chronic Condition Special Needs Plan, is a Medicare Advantage plan that only accepts people with a particular chronic diagnosis and is built around treating it. Maricopa County will have 25 of them in {{nextYear}}, up from 20 this year. Twenty are for diabetes, heart failure or cardiovascular disease, four are for kidney disease and one is for chronic lung disease. Every one is an HMO, and 21 of the 25 carry a $0 plan premium.**
 
-That growth runs against the rest of the shelf. The ordinary Medicare Advantage menu in the county slipped from 46 plans to 45 for {{nextYear}} and [eight general plans ended outright](/blog/medicare-advantage-plans-ending-arizona-2027/). Carriers trimmed the plans that take everybody and added plans that take a defined group. If you live in Peoria and manage one of these conditions, that shift is worth ten minutes before December 7, whether or not you ever enroll in one.
+That growth runs against the rest of the shelf. The ordinary Medicare Advantage menu in the county slipped from 46 plans to 45 for {{nextYear}} and [eight general plans ended outright](/blog/medicare-advantage-plans-ending-arizona-2027/). Carriers trimmed the plans that take everybody and added plans that take a defined group. If you live in Peoria and manage one of these conditions, that shift is worth ten minutes whether or not you ever enroll in one, and a C-SNP has its own enrollment window, so you do not have to wait for next fall.
+
+## Are diabetes C-SNPs available in Arizona for 2027?
+
+Yes. For 2027 the CMS landscape file lists 20 C-SNPs for diabetes, chronic heart failure or cardiovascular disease in Maricopa County, which takes in Phoenix, Mesa and Peoria, plus 18 in Pima County and 12 in Pinal County. Each is a Medicare Advantage plan with its own network, so the plan has to include your doctors as well as accept your diagnosis.
 
 ## What a C-SNP is, in plain terms
 

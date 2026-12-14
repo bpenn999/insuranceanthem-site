@@ -1,27 +1,32 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Does Mayo Clinic Arizona accept Medicare Advantage?'
-seoTitle: 'Does Mayo Clinic Arizona Take Medicare Advantage? 2027'
-description: 'Mostly no. Mayo Clinic Arizona takes Original Medicare and Medigap, not non-contracted Advantage plans. To switch for 2027, act by December 7, 2026.'
+seoTitle: 'Does Mayo Clinic Accept Medicare Advantage? Phoenix 2027'
+description: 'Yes for Original Medicare and every Medigap plan; no for most Medicare Advantage plans. To leave an Advantage plan for Mayo, use Jan 1 to March 31, 2027.'
 summary: 'Plenty of north Peoria retirees picked Arizona partly because Mayo Clinic is within an easy drive. Whether they can actually be seen there depends less on the diagnosis than on which kind of Medicare they chose. Here is what Mayo says it accepts in Arizona, why a PPO does not open the door, what still gets covered in an emergency, and the windows in which an Arizona retiree can move to coverage Mayo does take.'
 category: Medicare Advantage
 publishedAt: 2026-10-18
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/does-mayo-clinic-arizona-accept-medicare-advantage-v2-photo.jpg
 imageAlt: 'Modern hospital buildings under a blue sky.'
 faqs:
-  - q: Does Mayo Clinic Arizona accept Medicare Advantage?
+  - q: Does Mayo Clinic accept Medicare Advantage plans?
     a: For most plans, no. Mayo Clinic says it does not accept Medicare Advantage plans it has no contract with, and it describes itself as out of network for most of them. In Arizona the plans people buy on their own during open enrollment are generally not contracted. Some employer and retirement-system group plans have their own arrangement, so a retiree in one of those should ask the plan administrator directly.
   - q: Does Mayo Clinic accept Medicare?
     a: Yes. Mayo Clinic says it participates in Original Medicare, Parts A and B, along with Part D drug coverage and Medicare Supplement (Medigap) policies, at its Arizona campuses as well as its others. Original Medicare has no network, so a Medicare patient with a supplement is billed the same way at Mayo as at any other hospital that takes Medicare.
-  - q: Can I go to Mayo Clinic with a Medicare Advantage PPO?
+  - q: Does Mayo Clinic Phoenix accept Medicare?
+    a: Yes. Mayo Clinic Hospital in Phoenix and the Scottsdale campus accept Original Medicare, Part D drug plans and Medicare Supplement policies. What they generally do not accept is a Medicare Advantage plan Mayo has no contract with, which describes most of the individual Advantage plans sold in Maricopa County.
+  - q: Is Mayo Clinic in Arizona not accepting Medicare?
+    a: Mayo Clinic in Arizona still accepts Medicare. The news stories were about Medicare Advantage, where Mayo says it is out of network for most plans. A patient on Original Medicare, with or without a supplement, is billed the same way at Mayo as at any other hospital that takes Medicare.
+  - q: Does Mayo Clinic accept Medicare Advantage PPO plans?
     a: Usually not for scheduled care. A PPO pays something toward out-of-network visits, but only if the provider agrees to see you and bill the plan. Mayo says it does not accept non-contracted Advantage plans, so the out-of-network benefit is never triggered. Call Mayo's insurance office with your plan's full name before you count on it.
   - q: Will Medicare Advantage pay for an emergency at Mayo Clinic?
     a: Yes. Federal rules require every Medicare Advantage plan to cover emergency care at any hospital, in network or not, at in-network cost-sharing. The emergency room visit and the stabilizing treatment are covered. Follow-up appointments, scheduled surgery and ongoing specialist care at Mayo afterwards are not covered as emergencies.
-  - q: What Medicare supplement does Mayo Clinic accept?
-    a: Any of them. A Medigap policy pays after Original Medicare pays, so if Mayo accepts the Medicare claim, the supplement follows it. The plan letter and the insurance company do not matter to Mayo. In Arizona the hard part is buying the supplement, because outside a guaranteed issue window the insurer can ask health questions and decline you.
+  - q: Does Mayo Clinic accept Medicare supplement plans?
+    a: Yes, any of them. A Medigap policy pays after Original Medicare pays, so if Mayo accepts the Medicare claim, the supplement follows it. The plan letter and the insurance company do not matter to Mayo. In Arizona the hard part is buying the supplement, because outside a guaranteed issue window the insurer can ask health questions and decline you.
   - q: Can I switch from Medicare Advantage to Original Medicare to go to Mayo Clinic?
-    a: Yes, between October 15 and December 7, 2026, for coverage starting January 1, 2027, or in the January to March Medicare Advantage open enrollment period. Leaving the Advantage plan is guaranteed. Getting a Medigap policy without health questions is not, unless you are in your first six months with Part B, your plan is being discontinued, or you are within a first-year trial right. Get the supplement approved before you leave the Advantage plan.
+    a: Yes. From January 1 to March 31, 2027, the Medicare Advantage Open Enrollment Period lets you drop an Advantage plan for Original Medicare and a stand-alone drug plan, starting the first of the next month. The next fall window is October 15 to December 7, 2027. Leaving the Advantage plan is guaranteed. Getting a Medigap policy without health questions is not, unless you are in your first six months with Part B, your plan is being discontinued, or you are within a first-year trial right. Get the supplement approved before you leave the Advantage plan.
 sources:
   - label: 'Mayo Clinic — Medicare and Medicare Advantage plans accepted'
     url: https://www.mayoclinic.org/billing-insurance/insurance/accepted-insurance/medicare
@@ -43,9 +48,13 @@ sources:
     url: https://www.kff.org/medicare/medigap-enrollment-and-consumer-protections-vary-across-states/
 ---
 
-**For most plans, no. Mayo Clinic accepts Original Medicare, Part D and every Medicare Supplement at its Arizona campuses, but it does not accept Medicare Advantage plans it has no contract with, and the individual Advantage plans sold in Maricopa County during open enrollment are generally not contracted. A PPO does not get around that. If being seen at Mayo matters to you, the decision to make is between now and December 7, 2026, and in Arizona the order you do it in matters.**
+**For most plans, no. Mayo Clinic accepts Original Medicare, Part D and every Medicare Supplement at its Arizona campuses, but it does not accept Medicare Advantage plans it has no contract with, and the individual Advantage plans sold in Maricopa County during open enrollment are generally not contracted. A PPO does not get around that. If being seen at Mayo matters to you, the next window to act is January 1 to March 31, 2027, and in Arizona the order you do it in matters.**
 
 I hear this question more in north Peoria than anywhere else I work. Households in Vistancia, Trilogy at Vistancia and Blackstone often moved here with Mayo on the list of reasons, and the hospital in northeast Phoenix is a drive of roughly 40 minutes east along Happy Valley Road and the 101. Then a $0 Advantage plan arrives in the mail, it looks like a good deal next to a supplement premium, and nobody mentions Mayo until a specialist suggests a referral there. That is the conversation this post is meant to happen before.
+
+## Does Mayo Clinic take Medicare?
+
+Yes. Mayo Clinic in Phoenix and Scottsdale takes Original Medicare (Parts A and B), Part D drug plans and every Medicare Supplement policy. Medicare Advantage is the exception: Mayo says it does not accept Advantage plans it has no contract with, and that includes most individual HMO and PPO plans sold in Maricopa County.
 
 ## What Mayo Clinic accepts in Arizona, by type of coverage
 
@@ -124,8 +133,8 @@ If you are on an Advantage plan now and want Mayo in reach for 2027, the order i
 
 1. **Apply for the supplement first.** If you have no guaranteed issue right, you need an approval letter before anything else changes. The [Advantage-to-Medigap post](/blog/can-i-switch-from-medicare-advantage-to-medigap-in-arizona/) explains why.
 2. **Pick a stand-alone Part D plan.** Original Medicare does not cover most outpatient prescriptions. Arizona's stand-alone drug plan list shrank for 2027 and has no $0-premium option, so price it; the [Arizona Part D post](/blog/medicare-part-d-plans-arizona-2027/) has the list.
-3. **Enroll in the drug plan by December 7.** Joining a stand-alone Part D plan during open enrollment takes you out of the Advantage plan automatically for January 1.
-4. **Line up the supplement to start January 1** so there is no gap.
+3. **Enroll in the drug plan between January 1 and March 31, 2027.** In the Medicare Advantage Open Enrollment Period, joining a stand-alone Part D plan takes you out of the Advantage plan automatically on the first of the next month.
+4. **Line up the supplement to start that same first of the month** so there is no gap.
 5. **Call Mayo's insurance office in January** with your new Medicare card and supplement card, and ask how new-patient appointments are requested for the department you need.
 
 If health questions might be a problem, do not drop the Advantage plan on hope. Staying put and using Mayo for emergencies only is a legitimate choice. Losing both the plan you know and the supplement you wanted is not.
@@ -136,4 +145,4 @@ That depends on what you are buying. A supplement plus a drug plan costs more ea
 
 Two things do not change either way. Income-related premiums follow you: if [IRMAA](/blog/do-you-pay-irmaa-with-a-medicare-advantage-plan/) applies to your Part B and Part D today, it applies on Original Medicare too. And care at Arrowhead, Sun City and the West Valley hospitals is available on many Maricopa Advantage plans, so the question is specifically whether Mayo is a place you expect to need.
 
-The rest of the local picture, including how plans differ along the Peoria–Glendale–Sun City ZIP seam, is on the [Peoria service-area page](/service-area/peoria-az/). If you would like me to check your current plan, your doctors and your supplement options against the December 7 deadline, you can [book a time on my calendar](/book/).
+The rest of the local picture, including how plans differ along the Peoria–Glendale–Sun City ZIP seam, is on the [Peoria service-area page](/service-area/peoria-az/). If you would like me to check your current plan, your doctors and your supplement options before the March 31 deadline, you can [book a time on my calendar](/book/).

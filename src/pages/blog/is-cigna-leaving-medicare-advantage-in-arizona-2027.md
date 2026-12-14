@@ -2,17 +2,19 @@
 layout: ../../layouts/BlogLayout.astro
 title: 'Is Cigna leaving Medicare Advantage in Arizona for 2027?'
 seoTitle: 'Is Cigna Leaving Medicare Advantage in Arizona? 2027'
-description: 'No. Cigna sold its Medicare plans to HCSC in March 2025; they are HealthSpring now. 1 of 5 Maricopa plans ends for 2027, 4 continue, 1 renamed Preferred.'
+description: 'No. Cigna plans are HealthSpring (HCSC) now; 1 of 5 Maricopa plans ends for 2027. Drug plan S5617-138 moves to S5715-045 at $9.30; S5617-378 ends.'
 summary: 'Cigna left Medicare Advantage everywhere on March 19, 2025, when it sold the business to Health Care Service Corporation, and since January the same plans have been sold as HealthSpring. For 2027 HealthSpring stays in Maricopa, Pima and Pinal counties with four general plans instead of five: HealthSpring Preferred H0354-001, about 11,000 Maricopa members, is not in the CMS file, while the much larger Alliance HMO continues under the Preferred name at a $900 higher cap. Both HealthSpring drug plans leave their old contract too. Here is the plan-by-plan picture for a Peoria household holding a HealthSpring letter, which letter it is, and where the Medicare Supplement door beats another plan.'
 category: Medicare Advantage
 publishedAt: 2026-10-08
-updatedAt: 2026-12-08
+updatedAt: 2026-12-14
 readMinutes: 11
 image: /blog/is-cigna-leaving-medicare-advantage-in-arizona-2027-photo.jpg
 imageAlt: 'An older woman with a sweater over her shoulders sits on a sofa and types on a laptop at home.'
 faqs:
   - q: Is Cigna leaving Medicare Advantage in 2027?
     a: Cigna already left. It completed the sale of its Medicare Advantage, Part D and Medicare supplement businesses to Health Care Service Corporation on March 19, 2025, and those plans have been sold under the HealthSpring name since January 1, 2026. There are no Cigna-branded Medicare plans for 2027 anywhere. The company that now runs them, HCSC, is shrinking its Medicare Advantage footprint for 2027 from 948 counties to 450 by one analysis of the CMS file, but in Arizona it keeps four of its five general plans in Maricopa, Pima and Pinal counties.
+  - q: What are Cigna's Medicare Advantage plans for 2027?
+    a: There are none under the Cigna name. The former Cigna plans are sold as HealthSpring, and for 2027 HealthSpring offers four general Medicare Advantage plans plus the Achieve chronic-condition plan in Maricopa, Pima and Pinal counties, one general plan fewer than 2026 because HealthSpring Preferred H0354-001 ends December 31, 2026.
   - q: Is HealthSpring the same as Cigna?
     a: HealthSpring is the new name for the Medicare business Cigna sold to Health Care Service Corporation in March 2025. The plans, the contract numbers and the networks carried over, and members got HealthSpring ID cards for 2026. HCSC is the parent of the Blue Cross Blue Shield plans in Illinois, Texas, Oklahoma, Montana and one other state. It is not related to Blue Cross Blue Shield of Arizona, so HealthSpring and AZ Blue Best Life are different companies with different networks. Cigna itself now states it has no affiliation with HealthSpring.
   - q: Which HealthSpring plans are being discontinued in Arizona for 2027?
@@ -21,6 +23,12 @@ faqs:
     a: Read the contract number on your card. H0354-001 ends on December 31, 2026 and its members get a non-renewal letter. H0354-028, sold in 2026 as HealthSpring Alliance (HMO) with about 31,000 Maricopa members, continues in 2027 under the name HealthSpring Preferred (HMO), with its cap rising from $2,300 to $3,200 and its drug deductible from $200 to $500. Those members get an Annual Notice of Change. The two plans share a name for 2027 but not a contract, and by HonorHealth's own 2026 list they do not share a primary-care network.
   - q: What happens if my HealthSpring plan is discontinued?
     a: Your coverage under that plan ends December 31, 2026, but your Medicare does not end. You choose how Medicare is delivered from January 1, either another Medicare Advantage plan, which you can switch to by February 28, 2027 (a December choice starts January 1, January starts February 1, February starts March 1), or Original Medicare with a stand-alone drug plan and, if you want one, a Medicare Supplement. A plan leaving Medicare is a federal guaranteed-issue situation, so a supplement must be issued without health questions from November 1, 2026 through March 4, 2027. If you do nothing, you are in Original Medicare on January 1 with no drug coverage and no annual cap.
+  - q: What is S5617-138?
+    a: S5617-138 is the CMS contract and plan number of HealthSpring Assurance Rx (PDP), the stand-alone drug plan formerly sold by Cigna, in Arizona for 2026, at $0 a month with a $615 deductible and about 42,600 Arizona members in September 2026. S5617-138 is not in the 2027 CMS file. Arizona's 2027 HealthSpring Assurance Rx is contract S5715-045.
+  - q: What is S5617-378?
+    a: S5617-378 is HealthSpring Extra Rx (PDP), the enhanced stand-alone drug plan formerly sold by Cigna, at $66.40 a month in Arizona for 2026 with about 6,400 Arizona members. It has no 2027 Arizona listing under any contract, so its coverage ends December 31, 2026 and members need a new drug plan; a plan picked by February 28, 2027 under the special enrollment period starts the first of the next month.
+  - q: What is S5715-045?
+    a: S5715-045 is HealthSpring Assurance Rx (PDP) for 2027 in Arizona, a basic stand-alone Part D plan run by Health Care Service Corporation at $9.30 a month with a $700 deductible. It replaces the 2026 Assurance Rx contract S5617-138, which was $0 with a $615 deductible. Your letter says whether you were moved to it automatically.
   - q: Is HealthSpring Part D going up in 2027?
     a: In Arizona, yes, and the contract number changes. HealthSpring Assurance Rx had about 42,600 Arizona members in September at $0 a month with a $615 deductible. The 2027 Arizona file lists a HealthSpring Assurance Rx at $9.30 a month with a $700 deductible on contract S5715-045, the drug-plan contract HCSC's Blue Cross plans already use in other states, while the 2026 plan's contract S5617-138 is absent. HealthSpring Extra Rx, about 6,400 Arizona members at $66.40, has no 2027 listing under any contract. Whether you are moved to the new contract automatically or must enroll is what your letter says.
 sources:
@@ -73,6 +81,10 @@ I am writing this for Peoria, and I am writing it because "Cigna" is still what 
 Cigna announced in January 2024 that it would sell its Medicare businesses, and the sale to Health Care Service Corporation closed on March 19, 2025, for a reported $3.3 billion. The package was the whole Medicare line: Medicare Advantage, stand-alone Part D, Medicare supplement, and a care-management arm. Cigna kept selling the plans under its own name through the end of 2025, then HCSC rebranded them for the 2026 plan year. Members got new ID cards; the contract numbers, benefits and networks carried over unchanged from the 2025 plans. Cigna's own site now says plainly that it has no affiliation with HealthSpring. If the name sounds old, that is because it is: Cigna bought a company called HealthSpring in 2012 to get into Medicare Advantage in the first place, and HCSC has simply put the old name back on the door.
 
 Two things about HCSC matter to an Arizona reader. First, it is the parent of the Blue Cross Blue Shield plans in Illinois, Texas, Oklahoma, Montana and one other state, and it is **not** related to Blue Cross Blue Shield of Arizona. HealthSpring and AZ Blue Best Life are different companies with different contracts and different networks, whatever the blue cross on HCSC's corporate letterhead suggests. Second, HCSC is the carrier making the deepest 2027 cuts in the country by county count. The Commission's October 3 analysis of the CMS landscape file has HCSC's standard-plan footprint falling from 948 counties to 450, its plan count from 283 to 200, with 48 PPOs and 35 HMOs cut and its special-needs plan count held at 51; it leaves seven markets entirely, Connecticut, Kansas, Montana, New York, Oregon and Washington, D.C. among them, and in Texas it goes from 229 counties to 47. Goodsurance's September 19 piece reads the same file as a pivot toward HMOs and chronic-condition and dual-eligible special-needs plans. None of that is a judgment on anyone's plan; a carrier redrawing its map is a business decision made across thirty states. In Arizona, the redrawing came to one contract.
+
+## What happened to S5617-138 and S5617-378?
+
+HealthSpring Assurance Rx, contract S5617-138, is not in the 2027 CMS file. Arizona's 2027 HealthSpring Assurance Rx is S5715-045, at $9.30 a month with a $700 deductible, up from $0 and $615. HealthSpring Extra Rx, S5617-378, has no 2027 Arizona listing, so that drug coverage ends December 31, 2026. The [Arizona Part D post](/blog/medicare-part-d-plans-arizona-2027/) lists every 2027 replacement.
 
 ## Plan by plan: HealthSpring in Arizona, 2026 against 2027
 

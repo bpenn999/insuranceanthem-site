@@ -20,7 +20,7 @@ const { product } = Astro.props;
 
 const others = products.filter((p) => p.slug !== product.slug);
 
-const title = `${product.fullName} in Anthem, AZ`;
+const title = product.seoTitle ?? `${product.fullName} in Anthem, AZ`;
 // Per-product, and capped at 155 in src/data/products.ts. It used to be
 // `${product.blurb} + a fixed tail`, which put every one of the four pages
 // between 179 and 186 characters — over the limit by construction.

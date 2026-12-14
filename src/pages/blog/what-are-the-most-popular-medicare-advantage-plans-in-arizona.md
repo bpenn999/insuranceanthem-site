@@ -1,17 +1,20 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'What are the most popular Medicare Advantage plans in Arizona?'
-seoTitle: 'Most Popular Medicare Advantage Plans in Arizona, 2027'
-description: 'UHC''s AARP AZ-002P HMO-POS led Maricopa with 39,353 members in Sept 2026. All ten largest plans continue in 2027; all ten raise the drug deductible.'
+seoTitle: 'Medicare Advantage Plans in Arizona 2027: 10 Most Popular'
+description: 'Maricopa County has 45 Medicare Advantage plans with drug coverage for 2027. The biggest, UHC''s AARP AZ-002P (39,353 members), and the top 10 all continue.'
 summary: 'CMS counts every Medicare Advantage member by plan and county each month. In Maricopa County, which takes in Peoria, ten plans hold almost three of every four people in a general Medicare Advantage plan, and the same names sit at the top that sat there a year ago. None of the ten is ending for 2027. All ten charge more at the pharmacy before coverage starts, seven raise the out-of-pocket cap, and one of them absorbs another plan with a similar name. Here is the list, what each plan changes on January 1, and what popularity does and does not tell a Peoria household picking a plan before December 7.'
 category: Medicare Advantage
 publishedAt: 2026-10-26
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/what-are-the-most-popular-medicare-advantage-plans-in-arizona-photo.jpg
 imageAlt: 'Tall saguaro cacti and a flowering ocotillo stand in green Sonoran Desert scrub under a deep blue sky, with low mountains on the horizon.'
 faqs:
   - q: What is the most popular Medicare Advantage plan in Arizona?
     a: 'By CMS enrollment counts for September 2026, the largest general Medicare Advantage plan in Maricopa County, where about half of Arizona''s Medicare Advantage members live, is AARP Medicare Advantage from UHC AZ-002P (HMO-POS), with 39,353 members. Humana Gold Plus H0028-074 (HMO) is second with 34,588, followed by HealthSpring Alliance (HMO) with 31,264 and Blue Best Life Classic (HMO) with 27,848. Those four plans hold close to half of everyone in a general Medicare Advantage plan in the county.'
+  - q: What Medicare Advantage plans are available in Arizona for 2027?
+    a: In Maricopa County, which includes Phoenix, Peoria, Glendale and Mesa, the CMS 2027 landscape file lists 45 general Medicare Advantage plans with drug coverage, one fewer than 2026, plus 7 without drug coverage and 25 chronic-condition plans. Plans are approved county by county, so Pima, Pinal and the rural counties have their own, shorter lists. Medicare's Plan Finder shows the exact list for your ZIP code.
   - q: Which Medicare Advantage company has the most members in Arizona?
     a: 'It depends on what you count. In Maricopa County in September 2026, Humana and UnitedHealthcare were nearly tied in general Medicare Advantage plans, with 73,366 and 72,198 members, about 26% each, followed by HealthSpring at about 20% and AZ Blue at about 11%. Counting special needs plans too, UnitedHealthcare leads with about 126,000 of 371,000 individual members. Member counts are not a measure of quality; they mostly reflect how long a company has sold in the county and how many $0-premium HMOs it offers.'
   - q: Are the most popular Medicare Advantage plans in Arizona changing for 2027?
@@ -40,6 +43,10 @@ sources:
 **The most popular Medicare Advantage plan in Arizona's largest market is AARP Medicare Advantage from UHC AZ-002P, an HMO-POS with 39,353 members in Maricopa County in September 2026, according to CMS's own enrollment counts. Humana Gold Plus H0028-074, HealthSpring Alliance and Blue Best Life Classic come next. All ten of the county's largest plans continue in 2027, but every one of them raises its drug deductible and seven raise the out-of-pocket cap.** Popular means large and familiar. It does not mean your doctors are in it.
 
 Peoria sits inside Maricopa County, so the Medicare Advantage list a Vistancia or Westbrook Village household sees is the county list, give or take a ZIP code at the edge of a service area. The county is also where about half of Arizona's Medicare Advantage members live. When someone in Trilogy says "everybody here is on the same plan," this is the list they are describing.
+
+## What Medicare Advantage plans are in Arizona for 2027?
+
+Maricopa County, home to about half of Arizona's Medicare Advantage members, has 45 general Medicare Advantage plans with drug coverage for 2027, down from 46, plus 7 without drug coverage and 25 chronic-condition plans. Eight general plans from 2026 ended. All ten of the county's largest plans continue, led by AARP Medicare Advantage from UHC AZ-002P.
 
 ## The ten largest Medicare Advantage plans in Maricopa County
 

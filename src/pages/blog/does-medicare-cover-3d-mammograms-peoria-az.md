@@ -1,17 +1,20 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Does Medicare cover 3D mammograms in Peoria, AZ?'
-seoTitle: 'Does Medicare Cover 3D Mammograms? Peoria, AZ 2026'
-description: 'Yes. A 3D screening mammogram costs $0 once every 12 months for women 40 and over; a diagnostic one is 20% after the $283 Part B deductible in 2026.'
+seoTitle: 'Does Medicare Cover 3D Mammograms? 2027 Costs, Peoria AZ'
+description: 'Yes. Medicare covers a 3D screening mammogram at $0 once every 12 months for women 40+; a 3D diagnostic one is 20% past the $292 Part B deductible in 2027.'
 summary: 'Medicare pays for 3D mammography (breast tomosynthesis) as an add-on to the regular mammogram, so the 3D part follows the same rules: no cost for a yearly screening, 20% coinsurance when the test is diagnostic. The bill most Peoria women do not expect comes from a callback, a history of breast cancer, or a follow-up ultrasound. Here is how each one is paid on Original Medicare, a Medigap plan and a Maricopa County Advantage plan.'
 category: Coverage
 publishedAt: 2026-10-29
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/does-medicare-cover-3d-mammograms-peoria-az-photo.jpg
 imageAlt: 'A smiling woman with long gray hair and a yellow cardigan holds a glass of tea at a sunny outdoor table, talking with a man in the foreground.'
 faqs:
-  - q: Does Medicare pay for 3D mammograms?
+  - q: Does Medicare cover 3D mammograms?
     a: Yes. Medicare pays for 3D mammography, called digital breast tomosynthesis, as an add-on to a standard mammogram. A 3D screening mammogram is covered once every 12 months for women 40 and older with no Part B deductible or coinsurance, as long as the facility accepts assignment. A 3D diagnostic mammogram is covered when medically necessary, and you pay 20% of the Medicare-approved amount after the Part B deductible.
+  - q: Are 3D mammograms covered by Medicare Advantage?
+    a: Yes. A Medicare Advantage plan has to cover everything Original Medicare covers, including the 3D add-on to a screening mammogram, and an in-network screening carries no copay. Diagnostic 3D mammograms are covered too, with the plan's own imaging copay or coinsurance. On an HMO the imaging center has to be in the plan's network, so check it before you book.
   - q: How often will Medicare pay for a screening mammogram?
     a: Once every 12 months for women 40 and older. The federal rule says at least 11 full months must pass after the month of your last screening, so a mammogram any day in October 2026 can be repeated any day from October 1, 2027. Women 35 to 39 get one baseline mammogram. There is no upper age limit.
   - q: Why did I get a bill for my mammogram with Medicare?
@@ -42,6 +45,10 @@ sources:
 **Yes. Medicare covers 3D mammograms, which CMS calls digital breast tomosynthesis, as an add-on to the standard mammogram. A 3D screening mammogram is covered once every 12 months for women 40 and older, and you pay nothing if the facility accepts assignment: no Part B deductible and no coinsurance. A 3D diagnostic mammogram is covered whenever it is medically necessary, and you pay {{partB.coinsurance}} of the Medicare-approved amount after the Part B deductible ({{partB.deductible}} in {{figYear}}).**
 
 That is the national rule from Medicare.gov and the federal regulation, and it applies the same way at an imaging center off Lake Pleasant Parkway as anywhere else in the country. The 3D part does not change the price; the word in front of "mammogram" does. Almost every surprise bill I hear about from women in Peoria comes from a visit that started as a screening and ended up partly diagnostic.
+
+## Are 3D mammograms covered by Medicare?
+
+Yes. Medicare Part B covers 3D mammograms, which CMS calls digital breast tomosynthesis. A 3D screening mammogram costs $0 once every 12 months for women 40 and older at a facility that accepts assignment. A 3D diagnostic mammogram, ordered because of a symptom or a history of breast disease, costs {{partB.coinsurance}} of the approved amount after the {{partB.deductible}} Part B deductible in {{figYear}}.
 
 ## Screening or diagnostic: the word that sets the bill
 

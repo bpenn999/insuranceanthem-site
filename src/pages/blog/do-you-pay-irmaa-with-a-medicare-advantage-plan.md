@@ -1,11 +1,12 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Do you pay IRMAA with a Medicare Advantage plan?'
-seoTitle: 'Do You Pay IRMAA With Medicare Advantage? Arizona 2026'
+seoTitle: 'Do You Pay IRMAA With Medicare Advantage? Arizona 2027'
 description: 'Yes. Advantage plans do not remove IRMAA: in 2027 Part B runs $293.10 to $711.80 a month above $112,000 of income, plus $15.40 to $96.40 for drugs.'
 summary: 'A $0-premium Medicare Advantage plan does not take a higher-income household out of IRMAA. The Part B surcharge applies to everyone with Part B, and the Part D surcharge applies to any Advantage plan with drug coverage. Here is which charge follows which kind of coverage, how Social Security collects it, the seven Maricopa County plans with no drug coverage, and what changes for 2027.'
 category: IRMAA
 publishedAt: 2026-10-17
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/do-you-pay-irmaa-with-a-medicare-advantage-plan-photo.jpg
 imageAlt: 'A white-haired woman in glasses, a tan sweater and a long pearl necklace types on a laptop on a leather sofa in warm window light.'
@@ -46,6 +47,10 @@ sources:
 **Yes. A Medicare Advantage plan does not take you out of IRMAA. You still pay the Part B premium in an Advantage plan, so the income-related Part B surcharge comes with it: {{irmaa.t1.partB}} to {{irmaa.t5.partB}} a month in {{figYear}} instead of {{partB.premium}}, once a single filer's {{irmaaTaxYear}} income passes {{irmaa.singleStart}} ({{irmaa.jointStart}} filing jointly). If the plan includes drug coverage, as most do, the Part D surcharge of {{irmaa.t1.partD}} to {{irmaa.t5.partD}} a month applies as well. A $0 plan premium changes neither.**
 
 I hear the opposite assumption every fall in north Peoria. A couple in Vistancia or Trilogy sells a house in the Midwest, takes a big IRA distribution to cover the move, or does a Roth conversion in the first year of retirement, and two years later a letter from Social Security raises their Part B. When the Annual Enrollment Period opens, someone at the table says, "We'll take one of the $0 Advantage plans and get out of that." It is a reasonable guess, and it is wrong. IRMAA is charged by Medicare on your income, not by the plan on its price, and the plan you pick has almost nothing to do with it.
+
+## Do you pay IRMAA with Medicare Advantage in {{figYear}}?
+
+Yes. In {{figYear}} a Medicare Advantage member whose {{irmaaTaxYear}} income passed {{irmaa.singleStart}} single or {{irmaa.jointStart}} joint pays a Part B total of {{irmaa.t1.partB}} to {{irmaa.t5.partB}} a month instead of {{partB.premium}}, plus {{irmaa.t1.partD}} to {{irmaa.t5.partD}} a month on top of the plan's drug premium. Social Security sets and bills IRMAA; the Advantage plan has no say in it.
 
 ## Which IRMAA charge follows which kind of coverage
 

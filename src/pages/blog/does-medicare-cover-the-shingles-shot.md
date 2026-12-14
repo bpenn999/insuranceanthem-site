@@ -1,11 +1,12 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Does Medicare cover the shingles shot?'
-seoTitle: 'Does Medicare Cover the Shingles Shot?'
-description: 'Yes — through Part D, not Part A or Part B. With a drug plan you pay nothing. With Original Medicare and no drug plan, you pay the retail price yourself.'
+seoTitle: 'Does Medicare Cover the Shingles Vaccine? $0 With Part D'
+description: 'Yes. The shingles vaccine is covered by Medicare Part D, not Part B, and costs $0 with a drug plan in 2027. With no drug plan you pay the retail price.'
 summary: 'The shingles vaccine is the one shot that falls on the drug side of Medicare rather than the medical side, and that single fact decides whether it costs you nothing or several hundred dollars. In north Peoria, where a lot of households pair a Medicare Supplement with no drug plan at all, it is the difference people find out about at the pharmacy counter.'
 category: Part D
 publishedAt: 2026-09-06
+updatedAt: 2026-12-14
 readMinutes: 9
 image: /blog/does-medicare-cover-the-shingles-shot-photo.jpg
 imageAlt: 'An older woman with long gray hair and glasses reads the label on a medicine container while seated at a wooden counter.'
@@ -22,6 +23,10 @@ faqs:
     a: CDC recommends it anyway. Its guidance is two doses for adults 50 and older regardless of whether you remember having chickenpox, have already had a case of shingles, or previously received the older Zostavax vaccine, and it notes there is no maximum age. Whether it is right for you is your doctor's call, not mine — my part of this is making sure Medicare pays for it when you decide to go.
   - q: I have a Medicare Supplement and no drug plan. Will my Medigap policy pay for it?
     a: No. Medigap policies fill in Original Medicare's cost sharing — deductibles, coinsurance, copays on Part A and Part B — and the shingles shot is not a Part A or Part B benefit, so there is nothing there for a supplement to fill in. That combination, a good supplement with no Part D beside it, is common in the Vistancia and Westbrook Village households I sit with, and this is one of the places where it costs real money.
+  - q: Does Physicians Mutual insurance pay for the shingles shot?
+    a: Not through a Medicare Supplement. Physicians Mutual sells Medigap policies, and no Medigap plan from any company pays for the shingles vaccine, because the shot is a Part D drug and a supplement only pays after Part A or Part B. With any Part D plan the shot costs $0. For a dental or other non-Medigap policy, that policy's own list of benefits is the answer.
+  - q: Does Medicare cover the shingles vaccine in Florida?
+    a: Yes, the same way it does in Arizona and every other state. Part D drug coverage is a federal benefit, so with a stand-alone Part D plan or a Medicare Advantage plan that includes drug coverage, both doses of the shingles vaccine cost $0. With Original Medicare and no drug plan, Medicare pays nothing toward it.
 sources:
   - label: 'Medicare.gov — Shingles shots coverage'
     url: https://www.medicare.gov/coverage/shingles-shots
@@ -42,6 +47,10 @@ sources:
 **Yes — but through Medicare drug coverage, not through Part A or Part B.** Medicare's own coverage page says it in one line: Part D covers the shingles vaccine, and you pay nothing for it if you have Part D. If you have a standalone drug plan next to Original Medicare, or a Medicare Advantage plan with drug coverage built in, both doses are $0. If you have Parts A and B and no drug plan at all, Medicare pays nothing toward it and the pharmacy charges you retail.
 
 That is the whole answer, and it is also where the trouble starts. I have this conversation most often in north Peoria, with people who did everything else right — Original Medicare, a strong Medicare Supplement, no prescriptions to speak of, so no drug plan — and then found out at the counter that the shot they came in for was going to be a few hundred dollars.
+
+## Is the shingles vaccine covered by Medicare?
+
+Yes, by Medicare Part D. Any Part D plan, stand-alone or built into a Medicare Advantage plan, covers both doses of the shingles vaccine at $0 in {{figYear}}, the same in every state. Part A and Part B do not cover it, so someone with Original Medicare and a Medicare Supplement but no drug plan pays the pharmacy's retail price.
 
 ## Which part of Medicare pays for the shingles vaccine?
 

@@ -129,10 +129,11 @@ export const locations: Location[] = [
     zips: ['85086'],
     county: 'Maricopa County',
     primary: true,
+    seoTitle: 'Medicare Agents in Anthem, AZ 85086',
     summary:
       'Independent Medicare help for Anthem residents — Medicare Advantage, Supplement, Part D and long-term care planning, from an advisor who lives here.',
     seoDescription:
-      'Independent Medicare help for Anthem, AZ 85086 — Advantage, Supplement, Part D and long-term care, from an advisor who lives in the community.',
+      '602 Medicare is an independent Medicare agency in Anthem, AZ 85086, with a licensed local agent comparing Advantage, Supplement and Part D plans for you.',
     local: [
       'Anthem sits at the north end of Maricopa County along I-17, split between the gated Country Club side and Parkside. It is far enough up the corridor to feel separate from Phoenix and close enough that the city is where most serious medical care actually happens — which is the tension underneath nearly every coverage decision made here.',
       'A large share of the community is at or approaching Medicare age, and word travels. Most of my referrals start as a conversation at Anthem Community Park or across a fence rather than as a form on a website, which has a useful side effect: people arrive already knowing what their neighbor was told. That is worth something, but it is also how a plan that suited one household gets adopted by three more it does not fit. Doctors, prescriptions and travel differ house to house even on the same street.',
@@ -142,6 +143,10 @@ export const locations: Location[] = [
       'Because the office is here, an Anthem review can be genuinely unhurried — there is no drive to build around it on either side. That matters more than it sounds like it should. The reviews that catch an expensive problem are the ones where somebody brought the actual pill bottles and the actual insurance cards instead of trying to remember what they were.',
     ],
     faqs: [
+      {
+        q: 'Are there Medicare agents in Anthem, AZ?',
+        a: 'Yes. 602 Medicare is an independent Medicare agency with its office in Anthem, ZIP 85086, run by a licensed agent who lives in the community. We compare Medicare Advantage, Medicare Supplement and Part D plans from several carriers against your doctors and prescriptions, and meet in Anthem, at your kitchen table, or by phone or video.',
+      },
       {
         q: 'Where do you meet Anthem clients?',
         a: 'Wherever you like. The office is here in 85086, so in-person is easy — but plenty of Anthem clients would rather I come to the kitchen table, and plenty more prefer to do the whole thing by phone or video. The comparison work is identical either way; only the setting changes.',
@@ -164,7 +169,7 @@ export const locations: Location[] = [
       { label: 'Medigap: when you can buy without health questions', url: 'https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy' },
       { label: 'Find & compare plans by ZIP', url: 'https://www.medicare.gov/plan-compare/' },
     ],
-    reviewed: '2026-08-18',
+    reviewed: '2026-12-14',
     proximity: 'This is home base — appointments here are in person whenever you want them to be.',
   },
   {
@@ -185,6 +190,10 @@ export const locations: Location[] = [
       'Part D is where Glendale households lose money quietly, and it is worth separating from the medical plan entirely. Drug plans use preferred pharmacies, and the same prescription filled at a preferred chain versus a non-preferred one down the street can differ by a meaningful amount every month. A plan can also drop a drug from its formulary or move it to a higher tier in January without the premium moving at all — which is why a stable premium is not evidence that nothing changed. Bring the actual bottles, not a remembered list; the dose and the manufacturer both matter to the pricing.',
     ],
     faqs: [
+      {
+        q: 'Can I buy a Medicare Supplement in Glendale, AZ?',
+        a: 'Yes. Medicare Supplement (Medigap) plans are sold statewide, so a Glendale resident chooses from the same standardized letters as anyone in Arizona, Plan G, Plan N and the rest, and every company\'s Plan G pays the same benefits. The premium depends on the company, your age, tobacco use and where you live. Arizona has no birthday rule, so the six months after your Part B starts are the main window to buy without health questions.',
+      },
       {
         q: 'Does my plan need to cover Banner Thunderbird or Abrazo Arrowhead?',
         a: 'It needs to cover whichever one you actually use, and they are not carried identically by every Advantage plan in Maricopa County. This decides more Glendale comparisons than premium does. It is also worth knowing that a hospital being in network does not guarantee the physician groups practicing inside it are — anesthesiology, radiology and hospitalist groups contract separately. I check the hospital and the doctors as two different questions.',
@@ -207,7 +216,7 @@ export const locations: Location[] = [
       { label: 'Medicare alongside other coverage you already have', url: 'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage' },
       { label: 'Part D: pharmacy networks and drug costs', url: 'https://www.medicare.gov/drug-coverage-part-d/costs-for-medicare-drug-coverage' },
     ],
-    reviewed: '2026-08-18',
+    reviewed: '2026-12-14',
     proximity:
       'About 30 minutes south-west of the Anthem office — I-17 down to the Loop 101 and straight across.',
   },
@@ -217,10 +226,11 @@ export const locations: Location[] = [
     label: 'Peoria, AZ',
     zips: ['85345', '85381', '85382', '85383', '85385'],
     county: 'Maricopa County',
+    seoTitle: 'Independent Medicare Advisor in Peoria, AZ',
     summary:
       'Medicare help across Peoria, from the Vistancia and Westbrook Village communities to the older 85345 core — plans checked against your own doctors and prescriptions.',
     seoDescription:
-      'Medicare help across Peoria, AZ — from Vistancia and Westbrook Village to the 85345 core, checked against your own doctors and prescriptions.',
+      'An independent Medicare advisor for Peoria, AZ: 602 Medicare compares plans from several carriers against your doctors, from Vistancia to the 85345 core.',
     local: [
       'Peoria stretches nearly thirty miles north to south, and the Medicare conversation is genuinely different at each end. Vistancia and the north 85383 corridor are newer, with a lot of recent arrivals still on a plan they bought in another state; 85345 and Westbrook Village have households that have been with the same doctor for twenty years.',
       'That north–south split matters because provider access does too. North Peoria residents drive to Arrowhead or into Sun City for most specialist care, which puts the deciding weight on how far a plan network actually reaches rather than on what it advertises. Sun City in particular has a concentration of practices built around Medicare patients, and a great many north Peoria households end up receiving care there regardless of which side of the city line they sleep on — so a plan needs to be judged against where you actually go, not against the town on your mailing address.',
@@ -229,6 +239,10 @@ export const locations: Location[] = [
       'North Peoria is still building, and coverage decisions made on the assumption that the medical offices nearby will stay nearby tend to age badly in a fast-growing corridor. New practices open, existing ones get absorbed into larger groups, and a group changing ownership can change which plans it accepts for reasons that have nothing to do with you. This is an argument for reviewing annually rather than for picking any particular plan — the right answer in 85383 in 2023 is not automatically the right answer now, and the only way to know is to check.',
     ],
     faqs: [
+      {
+        q: 'Is there an independent Medicare advisor in Peoria, AZ?',
+        a: 'Yes. 602 Medicare is an independent, licensed Medicare agency that works across Peoria ZIPs 85345, 85381, 85382, 85383 and 85385. Independent means we are not tied to one insurance company: we compare Medicare Advantage, Medicare Supplement and Part D plans from several carriers. We come to your home, or meet by phone or video; the office is about 25 minutes away in Anthem.',
+      },
       {
         q: 'I am in Vistancia or Trilogy and I am away part of the year. Advantage or Supplement?',
         a: 'That seasonal split usually points toward a Medicare Supplement, and it is the most common reason I recommend one in north Peoria. A Supplement pairs with Original Medicare and works with any provider in the country who accepts Medicare, so four months in another state is a non-event. Most Advantage plans build their network around Maricopa County and cover you elsewhere only for emergencies and urgent care — which is fine until routine care is what you need. The decision is worth making before January rather than after, because the rights to move into a Supplement without health questions are time-limited.',
@@ -251,7 +265,7 @@ export const locations: Location[] = [
       { label: 'Medicare Advantage plans and their networks', url: 'https://www.medicare.gov/health-drug-plans/health-plans' },
       { label: 'Find & compare plans by ZIP', url: 'https://www.medicare.gov/plan-compare/' },
     ],
-    reviewed: '2026-08-18',
+    reviewed: '2026-12-14',
     proximity:
       'Roughly 25 minutes from Anthem — out the Carefree Highway and down Lake Pleasant Parkway into north Peoria.',
   },

@@ -6,6 +6,7 @@ description: '$5.30 to $191.50 a month. Arizona has 9 stand-alone Part D plans f
 summary: 'Every stand-alone drug plan sold in Arizona raises its premium for 2027, the four $0 plans disappear, one HealthSpring plan ends and another moves to a new contract. Here is the plan-by-plan table from the CMS files, why it happened, and what a north Peoria household on a Medicare Supplement should check before December 7.'
 category: Part D
 publishedAt: 2026-10-14
+updatedAt: 2026-12-14
 readMinutes: 9
 image: /blog/medicare-part-d-plans-arizona-2027-photo.jpg
 imageAlt: 'A gray-haired woman in glasses types on a laptop at a marble table while a bearded man beside her watches, with notebooks open in front of them.'
@@ -59,13 +60,13 @@ These come straight from the CMS landscape files for the two years, Arizona rows
     <tr><td>Wellcare Value Script</td><td>Enhanced</td><td>$0 → <strong>$5.30</strong></td><td>$615 → $700</td><td>3</td></tr>
     <tr><td>Humana Basic Rx</td><td>Basic</td><td>$0 → <strong>$6.30</strong></td><td>$615 → $700</td><td>4.5</td></tr>
     <tr><td>Wellcare Classic</td><td>Basic</td><td>$0 → <strong>$7.30</strong></td><td>$615 → $700</td><td>3</td></tr>
-    <tr><td>HealthSpring Assurance Rx</td><td>Basic</td><td>$0 → <strong>$9.30</strong> (new contract number)</td><td>$615 → $700</td><td>2.5</td></tr>
+    <tr><td>HealthSpring Assurance Rx (S5617-138 → S5715-045)</td><td>Basic</td><td>$0 → <strong>$9.30</strong> (new contract number)</td><td>$615 → $700</td><td>2.5</td></tr>
     <tr><td>Humana Value Rx</td><td>Enhanced</td><td>$2.50 → <strong>$22.30</strong></td><td>$601 → $687</td><td>4.5</td></tr>
     <tr><td>AARP Medicare Rx Saver from UHC</td><td>Basic</td><td>$38.70 → <strong>$79.80</strong></td><td>$615 → $700</td><td>3</td></tr>
     <tr><td>Humana Premier Rx</td><td>Enhanced</td><td>$119.20 → <strong>$137.60</strong></td><td>$0 → $350</td><td>4.5</td></tr>
     <tr><td>SilverScript Choice (Aetna)</td><td>Basic</td><td>$94.90 → <strong>$152.70</strong></td><td>$615 → $700</td><td>2.5</td></tr>
     <tr><td>AARP Medicare Rx Preferred from UHC</td><td>Enhanced</td><td>$97.50 → <strong>$191.50</strong></td><td>$130 → $300</td><td>3</td></tr>
-    <tr><td>HealthSpring Extra Rx</td><td>Enhanced</td><td>$66.40 → <strong>Ended</strong></td><td>—</td><td>—</td></tr>
+    <tr><td>HealthSpring Extra Rx (S5617-378)</td><td>Enhanced</td><td>$66.40 → <strong>Ended</strong></td><td>—</td><td>—</td></tr>
   </tbody>
 </table>
 </div>
@@ -91,9 +92,9 @@ CMS's own projection was mild: an average stand-alone premium of $36 a month in 
 
 HealthSpring is the Medicare brand that used to be Cigna's and now belongs to Health Care Service Corporation. In Arizona its two drug plans go two different ways.
 
-**HealthSpring Assurance Rx continues under the same name but a new contract number**, moving from a Cigna-era contract to an HCSC one, and its premium goes from $0 to $9.30. Whether a current member is carried across automatically or has to enroll again is the question your letter answers, so read which letter you got. An Annual Notice of Change means the plan continues for you. A non-renewal letter means it does not. Never assume from the name — the same thing happened on the Medicare Advantage side this year, which [the HealthSpring post](/blog/is-cigna-leaving-medicare-advantage-in-arizona-2027/) covers.
+**HealthSpring Assurance Rx continues under the same name but a new contract number**, moving from the Cigna-era contract S5617-138 to HCSC's S5715-045, and its premium goes from $0 to $9.30. Whether a current member is carried across automatically or has to enroll again is the question your letter answers, so read which letter you got. An Annual Notice of Change means the plan continues for you. A non-renewal letter means it does not. Never assume from the name — the same thing happened on the Medicare Advantage side this year, which [the HealthSpring post](/blog/is-cigna-leaving-medicare-advantage-in-arizona-2027/) covers.
 
-**HealthSpring Extra Rx ends.** It was the enhanced plan at $66.40 a month, and AARP's reporting names it among plans leaving multiple regions. If you are on it, your coverage under it stops December 31, 2026 and nobody moves you to a new stand-alone plan for you. Federal rules at 42 CFR §423.38 give you a special enrollment period because the plan is no longer offered. Do not lean on it: pick a replacement between October 15 and December 7 and it starts January 1 with no gap. A stretch without creditable drug coverage is how a [Part D late-enrollment penalty](/learn/late-enrollment-penalties/) begins, and that penalty lasts for life.
+**HealthSpring Extra Rx, S5617-378, ends.** It was the enhanced plan at $66.40 a month, and AARP's reporting names it among plans leaving multiple regions. If you are on it, your coverage under it stops December 31, 2026 and nobody moves you to a new stand-alone plan for you. Federal rules at 42 CFR §423.38 give you a special enrollment period because the plan is no longer offered. That special enrollment period runs through February 28, 2027: a replacement picked by December 31 starts January 1 with no gap, and one picked later starts the first of the next month. A stretch without creditable drug coverage is how a [Part D late-enrollment penalty](/learn/late-enrollment-penalties/) begins, and that penalty lasts for life.
 
 One difference from a discontinued Medicare Advantage plan: losing a stand-alone drug plan does **not** open a guaranteed-issue window for a Medicare Supplement. That right comes from losing the medical plan. If you already have a supplement, you keep it, and only the drug side changes.
 

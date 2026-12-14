@@ -1,17 +1,20 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'Medigap Plan G vs Plan N in Arizona: which should I choose?'
-seoTitle: 'Plan G vs Plan N in Arizona: Which Should I Choose?'
-description: 'Plan G covers more; Plan N costs less and adds small copays. In Arizona the choice is only cheap once, so here is how to decide in Peoria and the Valley.'
+seoTitle: 'Medicare Plan G vs Plan N in Arizona: Which to Choose?'
+description: 'Plan G covers all but the $292 Part B deductible in 2027. Plan N costs less but adds up to $20 office and $50 ER copays, plus excess charges, legal in AZ.'
 summary: 'The two Medicare Supplements almost everyone in Arizona ends up choosing between differ by three things and a monthly premium. Which one fits depends on how often you see a doctor, whether your practices accept Medicare assignment, and one timing rule that makes the decision far easier to get into than out of. Here is how I walk a Peoria household through it.'
 category: Medicare Supplement
 publishedAt: 2026-09-12
+updatedAt: 2026-12-14
 readMinutes: 9
 image: /blog/plan-g-vs-plan-n-arizona-which-should-i-choose-photo.jpg
 imageAlt: 'A smiling advisor in a shirt and tie shows a document to an older couple seated on a green sofa beside a laptop.'
 faqs:
   - q: What is the difference between Medicare Plan G and Plan N?
     a: Both are standardised Medicare Supplement plans that pay the hospital and doctor costs Original Medicare leaves behind, and both leave you the annual Part B deductible. Plan G then covers everything else Medicare approves. Plan N covers everything else too, except three things — a copay of up to $20 for some office visits, a copay of up to $50 for an emergency room visit that does not end in admission, and any Part B excess charge from a provider who does not accept Medicare assignment. In exchange, Plan N carries a lower monthly premium.
+  - q: What are the copay differences between Plan G and Plan N in 2027?
+    a: Plan G has no copays at all once you have paid the $292 Part B deductible for 2027. Plan N, after the same deductible, charges up to $20 for some office visits and up to $50 for an emergency room visit that does not end in a hospital admission. Plan N also leaves you any Part B excess charge, up to 15% above the Medicare-approved amount.
   - q: Is Medicare Plan N worth it?
     a: It can be, for someone who sees a doctor a handful of times a year, uses practices that accept Medicare assignment, and would rather keep the premium difference. Run the arithmetic honestly, with real quotes for both plans, the number of office visits you actually had last year, and any provider who bills above the Medicare-approved amount. If the yearly premium saving comfortably exceeds the copays you would have paid, Plan N earns its keep. If you are a frequent specialist patient, or you simply do not want a bill after a visit, Plan G is the plan that lets you stop thinking about it.
   - q: What does Plan N not cover?
@@ -41,7 +44,9 @@ sources:
 
 What makes this an Arizona question rather than a generic one is the timing. Arizona has no birthday rule, no anniversary rule, and no year-round guaranteed issue. You choose a letter inside your six-month Medigap window with no health questions, and after that most changes go through underwriting. So the decision is cheap once. I walk Peoria households through it most weeks, from the new arrivals in Vistancia who are choosing for the first time in this state to the long-time 85345 residents who have had Plan G for a decade and want to know whether N would have been smarter. Here is the whole comparison, in order.
 
-## What actually differs between Plan G and Plan N
+## What is the difference between Medicare Plan G and Plan N?
+
+Plan G pays everything Original Medicare leaves except the {{partB.deductible}} Part B deductible in {{figYear}}. Plan N pays the same hospital and doctor bills for a lower premium, but you owe up to $20 at some office visits, up to $50 for an ER visit without admission, and any Part B excess charges.
 
 Medicare Supplement benefits are standardised by federal law. A Plan G from one carrier pays exactly what a Plan G from another pays, so the comparison is never which company, it is which letter, at what premium. Here is the full picture for {{year}}.
 

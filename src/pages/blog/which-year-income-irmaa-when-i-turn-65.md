@@ -6,12 +6,15 @@ description: 'Income from two years back. Turn 65 in 2027 and your 2025 return s
 summary: "Social Security prices your first Medicare premium from the tax return you filed two years earlier, which for most people turning 65 is the year they turned 63. Here is which return applies to a 2027 or 2028 birthday, when Social Security actually pulls it, what happens if your return is still on extension, and the one calendar fact that matters for anyone turning 65 in 2028: the income year that sets their first premium closes on December 31."
 category: Turning 65
 publishedAt: 2026-11-16
+updatedAt: 2026-12-14
 readMinutes: 8
 image: /blog/which-year-income-irmaa-when-i-turn-65-v3-photo.jpg
 imageAlt: 'Hands hold a printed financial statement over a desk covered in paperwork.'
 faqs:
   - q: What year's income is used for IRMAA in 2027?
     a: Generally your 2025 federal tax return. Social Security uses the most recent tax information the IRS can provide, which is normally from two years before the premium year and never more than three. If the IRS does not have your 2025 return yet, Social Security can use 2024 instead and correct it once the 2025 figures arrive.
+  - q: Is IRMAA calculated every year?
+    a: Yes. Social Security redetermines IRMAA every year from the most recent tax return the IRS gives it, normally the one from two years before. Your 2027 premiums come from your 2025 return and your 2028 premiums from your 2026 return, so a surcharge can start, change tier or disappear each January, and a notice arrives late in the year before.
   - q: Is IRMAA based on your income at 63?
     a: For most people, yes. Because of the two-year lookback, the premium you pay in the year you turn 65 is usually set from the tax year in which you turned 63. That is why the planning conversation about IRMAA starts well before the Medicare card arrives, typically with a tax advisor around age 62 or 63.
   - q: Can I appeal IRMAA in my first year of Medicare?
@@ -62,6 +65,10 @@ The rule is mechanical, so the table is short.
 </div>
 
 The same two-year lookback then runs every year for the rest of your life. Your second year on Medicare uses the year you turned 64, your third uses the year you turned 65, and so on. That is why the most expensive Medicare years for a high earner are often the first two: they are priced from working years.
+
+## Is IRMAA calculated every year?
+
+Yes. Social Security recalculates IRMAA every year, using the most recent tax return the IRS supplies, normally the one from two years back. Your {{figYear}} Part B and Part D premiums come from your {{irmaaTaxYear}} return; the next year's come from the following return. One high-income year therefore raises premiums for one year, not for life.
 
 ## What "income" means here
 

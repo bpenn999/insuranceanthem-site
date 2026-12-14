@@ -9,6 +9,8 @@ export interface Product {
   name: string;
   /** Full name — page H1s, schema */
   fullName: string;
+  /** Optional <title> override, ≤60 chars, in the words people search (default: `${fullName} in Anthem, AZ`). */
+  seoTitle?: string;
   /** One line, plain English */
   blurb: string;
   /**
@@ -99,9 +101,10 @@ export const products: Product[] = [
     slug: 'medicare-supplement',
     name: 'Medicare Supplement',
     fullName: 'Medicare Supplement Insurance (Medigap)',
+    seoTitle: 'Medicare Supplement Plans in Arizona: Plan G and Plan N',
     blurb: 'Fills the gaps in Original Medicare. Any doctor that takes Medicare.',
     seoDescription:
-      'Medigap fills the gaps Original Medicare leaves, and any doctor who takes Medicare takes it. Independent guidance in Anthem, Scottsdale & the Valley.',
+      'Arizona Medicare Supplement plans pay the same at every company. Buy in the 6 months after Part B starts to skip health questions; AZ has no birthday rule.',
     intro:
       'A Medicare Supplement — often called Medigap — works alongside Original Medicare instead of replacing it. It pays the deductibles and coinsurance Medicare leaves behind, so your costs become far more predictable. There is no network: if a provider accepts Medicare, they accept your supplement.',
     icon: 'plus',
@@ -118,7 +121,7 @@ export const products: Product[] = [
       'You travel, snowbird, or split time between states',
       'You are in your Medigap open enrollment window or can pass underwriting',
     ],
-    reviewed: '2026-08-18',
+    reviewed: '2026-12-14',
     sources: [
       { label: 'Medigap basics', url: 'https://www.medicare.gov/health-drug-plans/medigap/basics' },
       { label: 'When you can buy Medigap without health questions', url: 'https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy' },
@@ -132,6 +135,10 @@ export const products: Product[] = [
       {
         q: 'Can I be turned down for a Medicare Supplement?',
         a: 'During your six-month Medigap open enrollment period, which starts when you are 65 and enrolled in Part B, you cannot be turned down or charged more for health reasons. Outside that window, and outside a guaranteed-issue situation, Arizona carriers can use medical underwriting. Timing matters enormously here.',
+      },
+      {
+        q: 'Does Arizona have a birthday rule for Medicare supplements?',
+        a: 'No. Arizona has no birthday rule, no anniversary rule and no year-round guaranteed issue for Medicare Supplements. Your six-month Medigap open enrollment period, which starts the month you are 65 and enrolled in Part B, is the time to buy any plan without health questions. After that, switching plans or companies in Arizona usually means answering health questions, unless a federal guaranteed-issue right applies.',
       },
       {
         q: 'Does a supplement cover my prescriptions?',

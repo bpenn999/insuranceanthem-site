@@ -21,8 +21,9 @@ import site, { abs } from '../../config/site';
 
 const PATH = '/enroll-in-medicare/forms/';
 const title = 'Fill Out Medicare Forms CMS-40B and CMS-L564 Online';
-const description = 'Fill out CMS-40B and CMS-L564 on your own device, then download them ready to sign. Your SSN and Medicare number never leave it. Free help: ' + site.phone.display + '.';
+const description = 'Leaving job coverage? The 2 Medicare forms are CMS-40B (Part B application) and CMS-L564 (employer proof). Fill both here; your SSN stays on your device.';
 const published = '2026-11-07';
+const modified = '2026-12-14';
 const breadcrumbs = [
   { name: 'Home', path: '/' },
   { name: 'How to Enroll in Medicare', path: '/enroll-in-medicare/' },
@@ -39,13 +40,13 @@ const schemaNodes = [
     isPartOf: { '@id': `${site.origin}/#website` },
     inLanguage: 'en-US',
     datePublished: published,
-    dateModified: published,
+    dateModified: modified,
     publisher: { '@id': `${site.origin}/#organization` },
   },
 ];
 ---
 <BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs}
-  schemaNodes={schemaNodes} publishedAt={published} modifiedAt={published}>
+  schemaNodes={schemaNodes} publishedAt={published} modifiedAt={modified}>
   <PageHero
     eyebrow="Leaving employer coverage"
     title="Fill out your Part B forms"
