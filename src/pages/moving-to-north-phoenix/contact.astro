@@ -1,0 +1,27 @@
+---
+import TopicContact from '../../components/TopicContact.astro';
+---
+<TopicContact
+  path="/moving-to-north-phoenix/contact/"
+  parent={{ name: 'Moving a Parent to North Phoenix', path: '/moving-to-north-phoenix/' }}
+  title="Moving a Parent to Arizona? Ask Brian | 602 Medicare"
+  description="Send Brian Penner a quick note about moving a parent's Medicare to the North Phoenix area, or pick a 30-minute call time. Free, by phone."
+  eyebrow="Moving a parent"
+  heading="Tell me about the move."
+  lede="Where your parent is moving from, when, and what coverage they have now. I'll call you back and we'll sort out what changes and what has to happen first."
+  source="602 Topic — Moving a Parent"
+  question="Where are things right now?"
+  options={[
+    { value: 'planning', label: 'The move is coming up in the next few months' },
+    { value: 'just-moved', label: 'They just moved here' },
+    { value: 'moved-a-while', label: 'They moved a while ago and never changed plans' },
+    { value: 'medigap', label: 'They have a Medigap / supplement plan' },
+    { value: 'advantage', label: 'They have a Medicare Advantage plan' },
+    { value: 'not-sure', label: "Not sure what they have" },
+  ]}
+  consentTopic="Medicare plan options for my family"
+  messagePlaceholder="Where they're moving from, their current plan, doctors or medications that matter."
+  bookHref="https://my.gogurux.com/book/medicareonmain-com/moving-parent-medicare"
+  bookLabel="Pick a call time"
+  bookNote="A 30-minute phone call about your parent's move. You and your parent are both welcome on the call."
+/>

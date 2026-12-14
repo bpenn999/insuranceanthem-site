@@ -46,6 +46,11 @@ interface Env extends TrackEnv {
    *  /api/bridge/start, which rings Brian's cell then dials the lead from 602.
    *  Same value as the MOM worker's BRIDGE_SECRET. Unset → no bridge. */
   BRIDGE_SECRET?: string;
+  /** Topic contact pages (2026-12-14), each with its own X workflow, calendar and pipeline.
+   *  Sources: "602 Topic — Moving a Parent" / "— Term Life" / "— Retirement Check-Up". Secrets. */
+  GOGURUX_TOPIC_MOVE_WEBHOOK_URL?: string;
+  GOGURUX_TOPIC_TERM_WEBHOOK_URL?: string;
+  GOGURUX_TOPIC_RETIRE_WEBHOOK_URL?: string;
 }
 
 /** The slice of Pages' EventContext this function actually uses. */
@@ -250,7 +255,12 @@ export const onRequest = async (context: Context): Promise<Response> => {
   // so a Yes can open a different X opportunity. Unset secrets fall back to the general hook.
   const medigap = payload.source.startsWith('Medigap Rate Check');
   // Free cheat-sheet form (CheatSheetOffer, 2026-12-05) → its own X delivery workflow.
-  const webhook = (payload.source.startsWith('Cheat Sheet') && env.GOGURUX_CHEATSHEET_WEBHOOK_URL)
+  const topic = payload.source.startsWith('602 Topic — Moving a Parent') ? env.GOGURUX_TOPIC_MOVE_WEBHOOK_URL
+    : payload.source.startsWith('602 Topic — Term Life') ? env.GOGURUX_TOPIC_TERM_WEBHOOK_URL
+    : payload.source.startsWith('602 Topic — Retirement Check-Up') ? env.GOGURUX_TOPIC_RETIRE_WEBHOOK_URL
+    : undefined;
+  const webhook = topic
+    || (payload.source.startsWith('Cheat Sheet') && env.GOGURUX_CHEATSHEET_WEBHOOK_URL)
     || (payload.source.startsWith('Medigap Guide') && env.GOGURUX_MEDIGAP_GUIDE_WEBHOOK_URL)
     || (payload.source === '602 Medicare 101 Seminar' && env.GOGURUX_SEMINAR_WEBHOOK_URL)
     || (medigap && (/HEALTH YES/.test(payload.source) ? env.GOGURUX_MEDIGAP_UW_WEBHOOK_URL : env.GOGURUX_MEDIGAP_WEBHOOK_URL))

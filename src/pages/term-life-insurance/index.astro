@@ -1,9 +1,9 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
-import SectionHead from '../components/SectionHead.astro';
-import Faq from '../components/Faq.astro';
-import site, { abs } from '../config/site';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHead from '../../components/SectionHead.astro';
+import Faq from '../../components/Faq.astro';
+import site, { abs } from '../../config/site';
 
 /**
  * Term life + mortgage protection (Brian, 2026-12-14), aimed at new homeowners in
@@ -88,7 +88,8 @@ const schemaNodes = [
     breadcrumbs={breadcrumbs}
   >
     <div class="tl__actions">
-      <a href="/book/" class="btn">Book a free coverage call →</a>
+      <a href="https://my.gogurux.com/book/medicareonmain-com/term-life-call" class="btn" target="_blank" rel="noopener">Book a free coverage call →</a>
+      <a href="/term-life-insurance/quote/" class="btn btn--ghost">Request a quote</a>
       <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
     </div>
     <p class="tl__note">Education first. No pressure to apply, and the call is free.</p>
@@ -128,7 +129,8 @@ const schemaNodes = [
       <SectionHead eyebrow="Common questions" title="What do new homeowners ask about life insurance?" />
       <Faq items={faqs} openFirst />
       <div class="tl__actions" style="margin-top: var(--s-6);">
-        <a href="/book/" class="btn">Book a free coverage call →</a>
+        <a href="https://my.gogurux.com/book/medicareonmain-com/term-life-call" class="btn" target="_blank" rel="noopener">Book a free coverage call →</a>
+      <a href="/term-life-insurance/quote/" class="btn btn--ghost">Request a quote</a>
         <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
       </div>
       <p class="tl__fine">Moving a parent here too? See <a href="/moving-to-north-phoenix/">the family guide to Medicare when a parent moves to the North Valley</a>. Life insurance is underwritten by the issuing insurer; approval, coverage and price depend on your application. This page is general education, not tax or legal advice.</p>

@@ -1,9 +1,9 @@
 ---
-import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHero from '../components/PageHero.astro';
-import SectionHead from '../components/SectionHead.astro';
-import Faq from '../components/Faq.astro';
-import site, { abs } from '../config/site';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PageHero from '../../components/PageHero.astro';
+import SectionHead from '../../components/SectionHead.astro';
+import Faq from '../../components/Faq.astro';
+import site, { abs } from '../../config/site';
 
 /**
  * Family-relocation page (Brian, 2026-12-14). The North Valley growth corridor
@@ -92,7 +92,8 @@ const schemaNodes = [
     breadcrumbs={breadcrumbs}
   >
     <div class="mv__actions">
-      <a href="/book/" class="btn">Book a free family call →</a>
+      <a href="https://my.gogurux.com/book/medicareonmain-com/moving-parent-medicare" class="btn" target="_blank" rel="noopener">Book a free family call →</a>
+      <a href="/moving-to-north-phoenix/contact/" class="btn btn--ghost">Ask a question</a>
       <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
     </div>
     <p class="mv__note">Brian is based in Anthem. You and your parent can join the same call from different states.</p>
@@ -135,7 +136,8 @@ const schemaNodes = [
       <SectionHead eyebrow="Questions families ask" title="What do adult children ask when a parent moves here?" />
       <Faq items={faqs} openFirst />
       <div class="mv__actions" style="margin-top: var(--s-6);">
-        <a href="/book/" class="btn">Book a free family call →</a>
+        <a href="https://my.gogurux.com/book/medicareonmain-com/moving-parent-medicare" class="btn" target="_blank" rel="noopener">Book a free family call →</a>
+      <a href="/moving-to-north-phoenix/contact/" class="btn btn--ghost">Ask a question</a>
         <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
       </div>
       <p class="mv__fine">Moving rules and guaranteed-issue rights are explained on <a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods">Medicare.gov</a> and in Medicare’s <a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy">Medigap buying guide</a>. Arizona Medicaid applications go through <a href="https://www.azahcccs.gov/">AHCCCS</a>.</p>

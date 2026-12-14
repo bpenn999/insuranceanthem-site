@@ -1,0 +1,28 @@
+---
+import TopicContact from '../components/TopicContact.astro';
+---
+<TopicContact
+  path="/retirement-check-up/"
+  parent={{ name: 'Home', path: '/' }}
+  title="Free Retirement Check-Up | 602 Medicare"
+  description="A free 30-minute Retirement Check-Up with Brian Penner: what your savings, CDs and old 401(k)s earn, and whether a guaranteed rate could do better."
+  eyebrow="Retirement Check-Up"
+  heading="Is your savings keeping up?"
+  lede="A free 30-minute phone call. We'll look at what your savings, CDs and old 401(k)s are earning, and whether a guaranteed-rate option makes sense. If what you have is already working, I'll tell you that too."
+  source="602 Topic — Retirement Check-Up"
+  question="What would you like to look at?"
+  options={[
+    { value: 'cd', label: 'A CD or savings account coming due' },
+    { value: '401k', label: 'An old 401(k), 403(b) or IRA' },
+    { value: 'income', label: 'Turning savings into steady income' },
+    { value: 'protect', label: 'Protecting money from market drops' },
+    { value: 'existing-annuity', label: 'Reviewing an annuity I already have' },
+    { value: 'not-sure', label: 'Not sure yet' },
+  ]}
+  consentTopic="retirement savings and annuity options"
+  messagePlaceholder="Rough amounts and where the money is now (bank, CD, 401(k)), and when you may need it."
+  bookHref="https://my.gogurux.com/book/medicareonmain-com/retirement-checkup"
+  bookLabel="Book my free check-up"
+  bookNote="30 minutes, by phone, no obligation."
+  fine="Annuities are insurance products. They are not bank deposits and are not FDIC insured. Guarantees are backed by the claims-paying ability of the issuing insurance company. Early withdrawals may be subject to surrender charges."
+/>

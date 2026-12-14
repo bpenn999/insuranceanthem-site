@@ -1,0 +1,81 @@
+---
+/**
+ * One page per topic funnel (2026-12-14): its own form → /api/lead with a
+ * "602 Topic — …" source (→ that topic's X workflow, pipeline and texts),
+ * plus that topic's own X calendar. Noindexed: thin by design, reached from
+ * the topic page.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from './PageHero.astro';
+import LeadForm from './LeadForm.astro';
+import site from '../config/site';
+
+interface Props {
+  path: string;
+  parent: { name: string; path: string };
+  title: string;
+  description: string;
+  eyebrow: string;
+  heading: string;
+  lede: string;
+  source: string;
+  question: string;
+  options: { value: string; label: string }[];
+  consentTopic: string;
+  messagePlaceholder: string;
+  bookHref: string;
+  bookLabel: string;
+  bookNote: string;
+  fine?: string;
+}
+const p = Astro.props;
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  p.parent,
+  { name: 'Contact', path: p.path },
+];
+---
+
+<BaseLayout title={p.title} description={p.description} path={p.path} breadcrumbs={breadcrumbs} noindex>
+  <PageHero eyebrow={p.eyebrow} title={p.heading} lede={p.lede} breadcrumbs={breadcrumbs} caustics="0.5" />
+
+  <section class="section section--tight" data-caustics="0.22">
+    <div class="wrap tc">
+      <div class="card tc__card">
+        <h2 class="tc__h2">Send me the details</h2>
+        <p class="tc__sub">Name and phone are required. I'll reach out the same business day.</p>
+        <LeadForm
+          source={p.source}
+          question={p.question}
+          options={p.options}
+          consentTopic={p.consentTopic}
+          messagePlaceholder={p.messagePlaceholder}
+          bookHref={p.bookHref}
+          bookLabel={p.bookLabel}
+        />
+      </div>
+
+      <aside class="card tc__aside">
+        <h2 class="tc__h3">Rather pick a time?</h2>
+        <p>{p.bookNote}</p>
+        <a href={p.bookHref} class="btn" target="_blank" rel="noopener">{p.bookLabel} &rarr;</a>
+        <p class="tc__or">Or call <a href={site.phone.href} class="link">{site.phone.display}</a><br /><span>{site.hours.display}</span></p>
+        <p class="tc__back"><a href={p.parent.path} class="link">&larr; Back to {p.parent.name}</a></p>
+        {p.fine && <p class="tc__fine">{p.fine}</p>}
+      </aside>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .tc { display: grid; gap: var(--s-6, 2rem); grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); align-items: start; }
+  @media (max-width: 860px) { .tc { grid-template-columns: 1fr; } }
+  .tc__card, .tc__aside { padding: clamp(1.25rem, 3vw, 2rem); }
+  .tc__h2 { margin: 0 0 0.35rem; }
+  .tc__sub { margin: 0 0 1.25rem; color: var(--ink-soft, #4a5163); font-size: var(--t-sm, 0.95rem); }
+  .tc__h3 { margin: 0 0 0.5rem; font-size: 1.25rem; }
+  .tc__aside p { margin: 0 0 1rem; }
+  .tc__or { margin-top: 1.25rem !important; }
+  .tc__or span { font-size: var(--t-sm, 0.9rem); color: var(--ink-soft, #4a5163); }
+  .tc__fine { font-size: 0.8rem; color: var(--ink-soft, #5b6475); }
+</style>

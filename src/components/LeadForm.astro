@@ -13,10 +13,35 @@ import site from '../config/site';
  * Honeypot is deliberately named `xtr_field`: browsers autofill fields called
  * "company", "website" or "address" even when told not to, which turns a
  * honeypot into a trap for real people.
+ *
+ * Topic pages (2026-12-14) reuse it with props: `source` routes the lead to that
+ * topic's own X workflow in /api/lead; `question`/`options` replace the
+ * "What's going on?" select; `consentTopic` names the subject in the TCPA box;
+ * `bookHref` adds a "Book a call" button to the thank-you panel.
  */
+interface Props {
+  source?: string;
+  question?: string;
+  options?: { value: string; label: string }[];
+  consentTopic?: string;
+  submitLabel?: string;
+  messagePlaceholder?: string;
+  bookHref?: string;
+  bookLabel?: string;
+}
+const {
+  source,
+  question = "What's going on?",
+  options,
+  consentTopic = 'Medicare plan options',
+  submitLabel = 'Send my request',
+  messagePlaceholder = "Doctors you want to keep, medications, questions — whatever's on your mind.",
+  bookHref,
+  bookLabel = 'Pick a call time',
+} = Astro.props;
 ---
 
-<form class="lead" data-lead data-endpoint={site.leadEndpoint || undefined} novalidate>
+<form class="lead" data-lead data-endpoint={site.leadEndpoint || undefined} data-source={source || undefined} novalidate>
   <div class="lead__grid">
     <p class="field">
       <label for="lead-name">Your name <span aria-hidden="true">*</span></label>
@@ -44,24 +69,28 @@ import site from '../config/site';
     </p>
 
     <p class="field field--full">
-      <label for="lead-situation">What's going on?</label>
+      <label for="lead-situation">{question}</label>
       <select id="lead-situation" name="situation">
         <option value="">Choose one…</option>
-        <option value="turning-65">I'm turning 65</option>
-        <option value="review">I have a plan and want it reviewed</option>
-        <option value="retiring">I'm retiring / losing employer coverage</option>
-        <option value="new-to-area">I just moved to Arizona</option>
-        <option value="rx">My prescription costs went up</option>
-        <option value="ltc">Long-term care planning</option>
-        <option value="helping-parent">I'm helping a parent</option>
-        <option value="other">Something else</option>
+        {options ? options.map((o) => <option value={o.value}>{o.label}</option>) : (
+          <>
+            <option value="turning-65">I'm turning 65</option>
+            <option value="review">I have a plan and want it reviewed</option>
+            <option value="retiring">I'm retiring / losing employer coverage</option>
+            <option value="new-to-area">I just moved to Arizona</option>
+            <option value="rx">My prescription costs went up</option>
+            <option value="ltc">Long-term care planning</option>
+            <option value="helping-parent">I'm helping a parent</option>
+            <option value="other">Something else</option>
+          </>
+        )}
       </select>
     </p>
 
     <p class="field field--full">
       <label for="lead-message">Anything you'd like me to know?</label>
       <textarea id="lead-message" name="message" rows="4"
-                placeholder="Doctors you want to keep, medications, questions — whatever's on your mind."></textarea>
+                placeholder={messagePlaceholder}></textarea>
     </p>
   </div>
 
@@ -74,8 +103,8 @@ import site from '../config/site';
   <p class="field field--consent">
     <input id="lead-consent" name="consent" type="checkbox" required />
     <label for="lead-consent">
-      I agree to be contacted by {site.name} at the phone number and email above about Medicare
-      plan options, including by phone, text and email. Consent is not a condition of purchase,
+      I agree to be contacted by {site.name} at the phone number and email above about {consentTopic},
+      including by phone, text and email. Consent is not a condition of purchase,
       message and data rates may apply, and I can opt out at any time. See our
       <a href="/privacy/" class="link">Privacy Policy</a>.
     </label>
@@ -84,7 +113,7 @@ import site from '../config/site';
 
   <div class="lead__submit">
     <button type="submit" class="btn btn--lg" data-magnetic="0.24" data-lead-submit>
-      Send my request
+      {submitLabel}
     </button>
     <p class="lead__alt">
       Prefer to talk now? Call <a href={site.phone.href} class="link">{site.phone.display}</a>.
@@ -105,6 +134,9 @@ import site from '../config/site';
   </svg>
   <h3 data-lead-done-title>Thanks — that's through.</h3>
   <p data-lead-done-body></p>
+  {bookHref && (
+    <p class="lead-done__book"><a href={bookHref} class="btn" target="_blank" rel="noopener">{bookLabel} &rarr;</a></p>
+  )}
   <p class="lead-done__next">
     In the meantime, the <a href="/tools/" class="link">free tools</a> will get you a head start,
     or call <a href={site.phone.href} class="link">{site.phone.display}</a> if you'd rather not wait.
@@ -369,7 +401,7 @@ import site from '../config/site';
           // requires the practice to be able to show the visitor agreed to be
           // contacted. Dropping it from the payload would quietly lose that.
           consent: data.consent || '',
-          source: `${site.domain}/contact`,
+          source: form.dataset.source || `${site.domain}/contact`,
         };
 
         setBusy(true);

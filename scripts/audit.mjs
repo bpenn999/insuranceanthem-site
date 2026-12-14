@@ -130,10 +130,17 @@ const RESIDUE = [/Western Slope/i, /Grand Junction/i, /\bMoab\b/i, /Palisade/i, 
  */
 const BOOKING_TENANT_SLUG = 'medicareonmain-com';
 const BOOKING_EMBED = `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/602-medicare?embed=1`;
+// Topic funnels (2026-12-14) each book on their own X calendar under the same tenant.
+// Exact URLs only, same narrowness as above.
+const TOPIC_BOOKING = ['moving-parent-medicare', 'term-life-call', 'retirement-checkup']
+  .map((slug) => `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/${slug}`);
 
 for (const f of htmls) {
   const html = readFileSync(f, 'utf8')
     .split(BOOKING_EMBED).join('[booking-embed]')
+    .split(TOPIC_BOOKING[0]).join('[topic-booking]')
+    .split(TOPIC_BOOKING[1]).join('[topic-booking]')
+    .split(TOPIC_BOOKING[2]).join('[topic-booking]')
     .split(`"${BOOKING_TENANT_SLUG}"`).join('"[booking-tenant]"');
   for (const re of RESIDUE) if (re.test(html)) note(`TEMPLATE RESIDUE ${re} on ${routeOf(f)}`);
 }
@@ -720,7 +727,9 @@ if (phones.size > 1) note(`MULTIPLE PHONE NUMBERS: ${[...phones].join(', ')}`);
 console.log(`Sitemap URLs: ${smUrls.size}`);
 // Standalone documents are noindex and deliberately absent from the sitemap;
 // listing them would invite Google to index a page telling it not to.
-const EXPECT_ABSENT = new Set(['/404.html','/404/', ...STANDALONE_DOCS]);
+// Topic contact pages (2026-12-14) are noindex form pages, excluded in astro.config.mjs.
+const TOPIC_CONTACT = ['/moving-to-north-phoenix/contact/', '/term-life-insurance/quote/', '/retirement-check-up/'];
+const EXPECT_ABSENT = new Set(['/404.html','/404/', ...STANDALONE_DOCS, ...TOPIC_CONTACT]);
 for (const r of routes) {
   if (EXPECT_ABSENT.has(r)) continue;
   if (!smUrls.has(r)) note(`NOT IN SITEMAP  ${r}`);

@@ -1,0 +1,28 @@
+---
+import TopicContact from '../../components/TopicContact.astro';
+---
+<TopicContact
+  path="/term-life-insurance/quote/"
+  parent={{ name: 'Term Life & Mortgage Protection', path: '/term-life-insurance/' }}
+  title="Term Life & Mortgage Protection Quote Request | 602 Medicare"
+  description="Ask Brian Penner for a term life or mortgage protection quote, or book a 20-minute call. North Phoenix, Anthem, North Peoria and New River."
+  eyebrow="Term life quote"
+  heading="Let's size the right coverage."
+  lede="Tell me a little about your household and I'll call you back with options. Most people are done in a 20-minute call."
+  source="602 Topic — Term Life"
+  question="What are you looking for?"
+  options={[
+    { value: 'mortgage', label: 'Mortgage protection for a new home' },
+    { value: 'family', label: 'Term life to protect my family' },
+    { value: 'replace-work', label: "Coverage that isn't tied to my job" },
+    { value: 'no-exam', label: 'A no-exam option' },
+    { value: 'review', label: 'Review a policy I already have' },
+    { value: 'not-sure', label: 'Not sure yet' },
+  ]}
+  consentTopic="life insurance options"
+  messagePlaceholder="Rough coverage amount, term length, mortgage balance, ages of anyone covered."
+  bookHref="https://my.gogurux.com/book/medicareonmain-com/term-life-call"
+  bookLabel="Pick a call time"
+  bookNote="A 20-minute phone call to go over coverage amount, term length and whether a no-exam option fits."
+  fine="Coverage, rates and no-exam eligibility depend on the insurer and your health and are not final until a policy is approved."
+/>
