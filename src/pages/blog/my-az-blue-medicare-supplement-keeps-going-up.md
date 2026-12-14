@@ -3,7 +3,7 @@ layout: ../../layouts/BlogLayout.astro
 title: 'My AZ Blue (BCBS Arizona) Medicare Supplement keeps going up. What can I do?'
 seoTitle: 'AZ Blue (BCBS AZ) Medicare Supplement Going Up? 2027'
 description: 'AZ Blue resets Medigap rates every April 1 and its early-enrollment discount shrinks yearly to age 76. You can move Plan G if you pass health questions.'
-summary: 'Blue Cross Blue Shield of Arizona, now AZ Blue, raises Medicare Supplement premiums in two ways at once: a yearly April 1 renewal and an early-enrollment discount that shrinks as you age. Here is what its own 2026 rate sheet shows, why Arizona has no birthday rule to fall back on, and the realistic options for a Peoria or north Valley policyholder, from moving the same plan letter to keeping the policy you have.'
+summary: 'Blue Cross Blue Shield of Arizona, now AZ Blue, raises Medicare Supplement premiums in two ways at once: a yearly April 1 renewal and an early-enrollment discount that shrinks as you age. Here is what its own 2026 rate sheet shows, what switching companies involves, and the realistic options for a Peoria or north Valley policyholder, from moving the same plan letter to keeping the policy you have.'
 category: Medicare Supplement
 publishedAt: 2026-12-14
 readMinutes: 8
@@ -14,10 +14,8 @@ faqs:
     a: It depends on your plan, age, tobacco use and whether you qualify for the lower BlueValue rate. AZ Blue's published rate sheet for April 1, 2026 through March 31, 2027 lists its Senior Security Plan G for a non-tobacco user at $226.12 a month at age 65 and $415.67 at 73 and older on the BlueValue rate, and $365.43 to $671.74 on the Standard rate. Your renewal notice shows your own premium.
   - q: Is BCBS a good Medicare Supplement?
     a: Every Plan G pays the same benefits whichever company sells it, because Medigap plans are standardized by federal law. So the question is really about price, rate history and discounts. AZ Blue is the Arizona Blue Cross Blue Shield licensee and has sold Medicare Supplements here for years. Whether it is a good value for you comes down to what it charges you today and how that premium is likely to move, compared with other companies for the same plan letter.
-  - q: Does Arizona have a birthday rule for Medicare Supplements?
-    a: No. The National Association of Insurance Commissioners' state chart, current as of May 11, 2026, lists Arizona as having no Medigap birthday rule. Outside your six-month Medigap open enrollment and a few federal guaranteed issue situations, a new company can ask health questions and decline you.
   - q: Can I switch from my AZ Blue Medicare Supplement to another company?
-    a: Yes, if the new company approves your application. Expect health questions, since Arizona has no birthday rule. Your plan letter keeps the same benefits at any company. Keep your AZ Blue policy in force until the new policy is approved and you have decided to keep it, then cancel AZ Blue in writing effective the day the new one starts.
+    a: Yes, if the new company approves your application. Switching to a different company usually means answering health questions, and the company can decline you. Your plan letter keeps the same benefits at any company. Keep your AZ Blue policy in force until the new policy is approved and you have decided to keep it, then cancel AZ Blue in writing effective the day the new one starts.
   - q: Why does my AZ Blue Medicare Supplement go up every year?
     a: Two things stack. AZ Blue renews its Medicare Supplement rates every April 1 for everyone with the same policy, and it has said recent increases reflect a record rise in the cost of healthcare. If you joined between 65 and 72, your early-enrollment discount is also reduced each year through age 76, so the premium climbs as the discount wears off.
   - q: Does blue cross blue shield have a medicare supplement plan in Arizona?
@@ -29,8 +27,6 @@ sources:
     url: https://www.azblue.com/medicare/broker-newsletter/0426/ms-rate-renewal
   - label: 'AZ Blue — Medicare Supplement plans (Senior Security, Senior Preferred, Senior Saver)'
     url: https://azblue.com/medicare/plans/supplement
-  - label: 'NAIC — State Medigap rules: "Birthday Rule" and coverage for under 65, as of May 11, 2026'
-    url: https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf
   - label: 'Arizona Revised Statutes §20-1133 — Medicare supplement insurance standards (early enrollment discounts)'
     url: https://www.azleg.gov/ars/20/01133.htm
   - label: 'Medicare.gov — Can I switch or drop my Medigap policy? (30-day free look)'
@@ -82,15 +78,11 @@ AZ Blue publishes its rates. The table below is from its 2026 rate sheet for the
 
 Read across the Plan G BlueValue column and the 73-and-older rate is about 84% higher than the age-65 rate, before any future April 1 increase. That gap is the discount wearing off. It is also why the AZ Blue renewal notice that finally gets your attention usually arrives somewhere in your early 70s. (AZ Blue also sells a newer, lower-premium line called Senior Saver, with its own rates from November 1, 2026.)
 
-## Does Arizona have a birthday rule for Medicare Supplements?
-
-No. Arizona has no Medigap birthday rule. The National Association of Insurance Commissioners' state chart, current as of May 11, 2026, lists Arizona as "NO." That means moving your AZ Blue Medicare Supplement to another company usually means answering health questions, and the new company can decline you. Your one window without health questions was your six-month Medigap open enrollment when you first had Part B at 65 or older.
-
-So the honest version of "just switch" is: you have to qualify. Diagnoses like recent cancer treatment, heart failure, COPD on oxygen, or insulin with complications often lead to a decline. I list what Arizona applications tend to ask in [what health conditions disqualify you from Medigap](/blog/what-health-conditions-disqualify-you-from-medigap-arizona/). If you can pass, the move is straightforward. If you can't, the options further down still help.
-
 ## Can I switch from AZ Blue to another company and keep Plan G?
 
-Yes, if the other company approves you. A Plan G pays the same benefits whether AZ Blue or anyone else sells it, because the plan letters are standardized by federal law. Moving your Plan G from AZ Blue changes three things: the monthly price, the company's rate-increase pattern from here on, and which discounts apply. Your doctors don't change. Any doctor who takes Medicare still takes you.
+Yes, if the other company approves you. Switching to a different company usually means answering health questions, and the company can decline you. Diagnoses like recent cancer treatment, heart failure, COPD on oxygen, or insulin with complications often lead to a decline. I list what Arizona applications tend to ask in [what health conditions disqualify you from Medigap](/blog/what-health-conditions-disqualify-you-from-medigap-arizona/). If you can't pass, the options further down still help.
+
+If you qualify, a Plan G pays the same benefits whether AZ Blue or anyone else sells it, because the plan letters are standardized by federal law. Moving your Plan G from AZ Blue changes three things: the monthly price, the company's rate-increase pattern from here on, and which discounts apply. Your doctors don't change. Any doctor who takes Medicare still takes you.
 
 That is why I treat a switch as a pricing decision, not a coverage decision. Before you move, I'd want to know what the new company charges at your age today, how it has handled increases in Arizona the past few years, and whether you and a spouse or partner both qualify for its household discount. More on how often this is worth checking: [how often should I shop my Medicare Supplement](/blog/how-often-should-i-shop-my-medicare-supplement-arizona/).
 

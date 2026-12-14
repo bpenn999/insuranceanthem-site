@@ -3,7 +3,7 @@ layout: ../../layouts/BlogLayout.astro
 title: 'Why Did My AARP Medicare Supplement Go Up in Arizona?'
 seoTitle: 'Why Did My AARP Medicare Supplement Go Up? Arizona 2027'
 description: 'Early-2026 Plan G filings from six insurers, UnitedHealthcare included, ran from 12% to over 26%. In Arizona, switching means passing health questions.'
-summary: 'AARP Medicare Supplement plans are insured by UnitedHealthcare, and UnitedHealthcare sets the premium, not AARP. Here is why those premiums have been climbing, what the national filings show, what Arizona members have been reporting, why there is no birthday rule here to lean on, and the realistic options for a Peoria or north Valley policyholder who just opened a higher bill.'
+summary: 'AARP Medicare Supplement plans are insured by UnitedHealthcare, and UnitedHealthcare sets the premium, not AARP. Here is why those premiums have been climbing, what the national filings show, what Arizona members have been reporting, what switching companies involves, and the realistic options for a Peoria or north Valley policyholder who just opened a higher bill.'
 category: Medicare Supplement
 publishedAt: 2026-12-14
 readMinutes: 8
@@ -17,7 +17,7 @@ faqs:
   - q: Do I have to be an AARP member to keep my AARP Medicare Supplement?
     a: You must be an AARP member to enroll, and UnitedHealthcare lists AARP membership at $20 a year for people who are not members yet. Keep your membership current while you own the policy, and if you are unsure whether a lapse affects your coverage, call UnitedHealthcare before letting it go.
   - q: Can I switch from AARP Plan G to another company in Arizona?
-    a: Yes, if the new company approves your application. Arizona has no Medigap birthday rule, so after your six-month Medigap open enrollment a new company can usually ask health questions and decline you. Every Plan G pays the same benefits, so a move changes the price and the company, not your coverage. Keep the AARP policy until the new one is approved.
+    a: Yes, if the new company approves your application. Switching to a different company usually means answering health questions, and the company can decline you. Every Plan G pays the same benefits, so a move changes the price and the company, not your coverage. Keep the AARP policy until the new one is approved.
   - q: Is AARP Medicare Supplement plan G good?
     a: Plan G benefits are identical at every company because the plan letters are standardized by federal law, so the AARP Plan G covers what any other Plan G covers. What differs is the premium, how often and how much it has gone up, and the discounts available. Judge it on those, at your age, against the same Plan G from other companies.
 sources:
@@ -25,8 +25,6 @@ sources:
     url: https://kffhealthnews.org/insurance/medigap-medicare-advantage-premiums-rate-increase-few-alternatives/
   - label: 'UnitedHealthcare — AARP Medicare Supplement Insurance Plans (membership requirement, insurer, royalty disclosure, guaranteed renewable)'
     url: https://www.uhc.com/medicare/shop/medicare-supplement-plans/wellness-extras.html
-  - label: 'NAIC — State Medigap rules: "Birthday Rule" and coverage for under 65, as of May 11, 2026'
-    url: https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf
   - label: 'Medicare.gov — Get Medigap costs (community-rated, issue-age and attained-age pricing)'
     url: https://www.medicare.gov/health-drug-plans/medigap/basics/costs
   - label: 'Medicare.gov — Can I switch or drop my Medigap policy? (30-day free look)'
@@ -63,7 +61,7 @@ Why it matters: if your policy is priced by attained age or has a shrinking disc
 
 ## Can I switch from AARP to another company and keep Plan G in Arizona?
 
-Yes, if the other company approves you. Plan G pays identical benefits at every company because Medigap plan letters are standardized by federal law, so moving your AARP Plan G changes the premium and the company, not your coverage or your doctors. The catch: Arizona has no Medigap birthday rule. The NAIC's state chart, current as of May 11, 2026, lists Arizona as "NO," so a new company can ask health questions and say no.
+Yes, if the other company approves you. Plan G pays identical benefits at every company because Medigap plan letters are standardized by federal law, so moving your AARP Plan G changes the premium and the company, not your coverage or your doctors. The catch: switching to a different company usually means answering health questions, and the company can say no.
 
 That makes the first question "can I qualify?", not "who is cheapest?" Conditions like recent cancer treatment, heart failure or COPD on oxygen often lead to a decline. I list what Arizona applications tend to ask in [what health conditions disqualify you from Medigap](/blog/what-health-conditions-disqualify-you-from-medigap-arizona/). If you can pass, a move is simple. If you can't, keeping the AARP policy may be the right call.
 

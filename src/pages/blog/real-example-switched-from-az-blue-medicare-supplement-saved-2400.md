@@ -11,14 +11,12 @@ image: /blog/real-example-switched-from-az-blue-medicare-supplement-saved-2400-p
 imageAlt: 'A gray-haired man in glasses and a dark blazer sits on a beige couch at home, talking on a mobile phone.'
 faqs:
   - q: Can I switch my AZ Blue Medicare Supplement to another company?
-    a: Yes, if the other company approves your application. Arizona has no Medigap birthday rule, so outside your first six-month Medigap open enrollment a new company can usually ask health questions and decline you. If you qualify, the same plan letter pays the same benefits at any company, so the switch changes your price, not your coverage.
+    a: Yes, if the other company approves your application. Switching to a different company usually means answering health questions, and the company can decline you. If you qualify, the same plan letter pays the same benefits at any company, so the switch changes your price, not your coverage.
   - q: How much can I save by switching Medicare Supplement companies?
     a: It depends on your age, your plan, your current premium and whether you qualify with the new company. In this example the projected savings are over $2,400 a year. Others save less, and some people find their current policy is still the better deal. A quote at your age is the only way to know.
   - q: Should I cancel my old Medicare Supplement before the new one starts?
     a: No. Keep paying your current policy until the new one is approved and in effect, then cancel the old one in writing effective the day the new one begins. Medicare.gov also gives you a 30-day free look on a newly issued Medigap policy.
 sources:
-  - label: 'NAIC — State Medigap rules: "Birthday Rule" and coverage for under 65, as of May 11, 2026'
-    url: https://content.naic.org/sites/default/files/inline-files/medigapbdayruleandunder65chart.pdf
   - label: 'Medicare.gov — Can I switch or drop my Medigap policy? (30-day free look)'
     url: https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies/switch-drop
   - label: 'AZ Blue — What you need to know about 2026 Medicare Supplement renewals'
@@ -46,7 +44,7 @@ AZ Blue raises Medicare Supplement premiums at its renewal each year, and for pe
 
 ## Why this won't work for everyone
 
-Arizona has no Medigap birthday rule. The NAIC's state chart lists Arizona as "NO," so once your first six-month Medigap open enrollment is over, a new company can ask health questions and turn you down. This client qualified. Someone with recent cancer treatment, heart failure or certain other conditions may not. I list what Arizona applications usually ask in [what health conditions disqualify you from Medigap](/blog/what-health-conditions-disqualify-you-from-medigap-arizona/).
+Switching to a different company usually means answering health questions, and the company can turn you down. This client qualified. Someone with recent cancer treatment, heart failure or certain other conditions may not. I list what Arizona applications usually ask in [what health conditions disqualify you from Medigap](/blog/what-health-conditions-disqualify-you-from-medigap-arizona/).
 
 If you don't qualify, you still have choices: a lower-premium plan design such as [High-Deductible Plan G](/blog/switch-from-plan-g-to-high-deductible-plan-g-arizona/), a [household discount](/blog/medicare-supplement-household-discount-arizona/) if a spouse or partner lives with you, or simply keeping the policy you have. A guaranteed-renewable policy is worth a lot when your health has changed.
 
