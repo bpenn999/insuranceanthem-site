@@ -47,6 +47,8 @@ Medicare program.
 ## Coverage
 ${products.map((p) => line(p.fullName, `/${p.slug}/`, p.blurb)).join('\n')}
 ${line('Compare all four', '/medicare-plans/', 'How the four fit together and which one a given situation calls for.')}
+${line('Moving a parent to North Phoenix', '/moving-to-north-phoenix/', 'For adult children relocating a 65+ parent to Anthem, North Peoria or New River: permissions, AHCCCS, Medigap and plan changes after the move.')}
+${line('Term life & mortgage protection', '/term-life-insurance/', 'Plain-English term life vs mortgage protection for new North Valley homeowners, how much coverage, and no-exam options.')}
 
 ## Free tools
 Every tool runs in the browser. No email gate, no sign-up, nothing stored.

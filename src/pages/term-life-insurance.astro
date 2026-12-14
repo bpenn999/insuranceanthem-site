@@ -1,0 +1,147 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Faq from '../components/Faq.astro';
+import site, { abs } from '../config/site';
+
+/**
+ * Term life + mortgage protection (Brian, 2026-12-14), aimed at new homeowners in
+ * the North Valley (85083, 85085, 85086, 85087, 85383, 85310) — many of them
+ * families who relocated for new jobs along the North Phoenix growth corridor.
+ * CLAUDE.md rule for life-adjacent copy: education only — no rates, premiums,
+ * carrier or product names. Never name an employer or cite job numbers.
+ * No TPMO line in the body: the footer renders it exactly once (audit.mjs).
+ */
+
+const PATH = '/term-life-insurance/';
+const title = 'Term Life Insurance & Mortgage Protection in North Phoenix';
+const description =
+  'New home in Anthem, North Peoria or New River? Term life vs mortgage protection in plain English, how much coverage a family needs, and no-exam options.';
+const published = '2026-12-14';
+const modified = '2026-12-14';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Term Life & Mortgage Protection', path: PATH },
+];
+
+const zips = ['85083', '85085', '85086', '85087', '85383', '85310'];
+
+const compare = [
+  { t: 'Level term life', d: 'Pays a fixed amount to your family if you die during the term, usually 10, 20 or 30 years. The payment stays the same every year and your family can use the money for anything: the mortgage, daycare, college or simply time to grieve without selling the house.' },
+  { t: 'Mortgage protection', d: 'A term policy sized and timed to your home loan. Some versions pay a benefit that shrinks as the balance goes down; many current versions keep a level benefit and add riders that pay out early for a serious illness or return premiums if you outlive the term. Either way, the money goes to your family, not to the bank.' },
+  { t: 'Life insurance through work', d: 'Group life from an employer is a useful start, but it is commonly sized at one or two times salary and usually ends when you leave the job. Families who moved here for work often find their only coverage is tied to that employer.' },
+];
+
+const howMuch = [
+  { t: 'Debts', d: 'Car loans, credit cards and anything else your family would have to keep paying.' },
+  { t: 'Income', d: 'The years of paycheck your family would need replaced, often until the youngest child is grown.' },
+  { t: 'Mortgage', d: 'The balance on the new home, so the people living in it can stay there.' },
+  { t: 'Education', d: 'What you hope to set aside for college or trade school for each child.' },
+];
+
+const price = [
+  'Your age when you apply, which is why buying soon after a move or a new baby usually costs less than waiting',
+  'Your health history, height and weight, and any prescriptions',
+  'Tobacco or nicotine use, including vaping',
+  'The amount of coverage and how many years the term runs',
+  'Riders you add, such as a return of premium or an accelerated benefit for serious illness',
+];
+
+const faqs = [
+  { q: 'What is the difference between term life and mortgage protection?', a: 'Mortgage protection is a type of term life insurance built around a home loan. Plain term life pays a set amount for a set number of years. Mortgage protection is usually sold to match the size and length of the mortgage, and some versions add features such as an early payout for a terminal or critical illness or a refund of premiums at the end of the term. Both pay your family, not your lender.' },
+  { q: 'Do I need a medical exam to get term life insurance?', a: 'Not always. Many insurers now offer accelerated or simplified underwriting, where a phone interview and database checks of your prescription and driving history replace the blood draw for healthier applicants. Larger amounts or more complicated health histories may still need an exam. Guaranteed-issue policies with no health questions exist too, but they cover much smaller amounts and are a different product.' },
+  { q: 'How much term life insurance does a family need?', a: 'A common starting point adds up debts, the years of income your family would need replaced, the mortgage balance and education goals, then subtracts savings and any coverage you already have. Ten to twelve times income is a frequently quoted rule of thumb, but your real number depends on your household, and Brian works through it with you line by line.' },
+  { q: 'I already have life insurance through my new job. Is that enough?', a: 'It may not be. Group coverage is often a multiple of salary that falls short of a mortgage plus income replacement, and it usually stops when you leave that employer. A personal policy you own stays in place if you change jobs, relocate again or start your own business.' },
+  { q: 'Do I live in your area if I just bought in a new North Valley neighborhood?', a: `Yes. Brian is based in Anthem and works with homeowners across ${zips.join(', ')} and the rest of the North Valley, by phone, video or at your kitchen table.` },
+  { q: 'What does a review cost?', a: `Nothing. Agents are paid by the insurance company when a policy is issued, and the premium is the same whether you buy through an agent or not. Call ${site.phone.display} or book a call to talk it through, and there is no obligation to apply.` },
+];
+
+const schemaNodes = [
+  {
+    '@type': 'WebPage',
+    '@id': `${abs(PATH)}#webpage`,
+    url: abs(PATH),
+    name: title,
+    description,
+    isPartOf: { '@id': `${site.origin}/#website` },
+    inLanguage: 'en-US',
+    datePublished: published,
+    dateModified: modified,
+    author: { '@id': `${site.origin}/#organization` },
+    reviewedBy: { '@id': `${site.origin}/#brian-penner` },
+    publisher: { '@id': `${site.origin}/#organization` },
+    about: [{ '@type': 'Thing', name: 'Term life insurance' }, { '@type': 'Thing', name: 'Mortgage protection insurance' }],
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs} schemaNodes={schemaNodes} publishedAt={published} modifiedAt={modified}>
+  <PageHero
+    eyebrow={`New North Valley homeowners · ${zips.join(' · ')}`}
+    title="New house, new job, new neighborhood. Is your family protected if something happens to you?"
+    lede="If you just bought in Anthem, North Peoria, New River or the new communities along the I-17 and Loop 303 corridor, here is a plain-English look at term life insurance and mortgage protection, how much coverage makes sense, and how to get it without a long process."
+    breadcrumbs={breadcrumbs}
+  >
+    <div class="tl__actions">
+      <a href="/book/" class="btn">Book a free coverage call →</a>
+      <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
+    </div>
+    <p class="tl__note">Education first. No pressure to apply, and the call is free.</p>
+  </PageHero>
+
+  <section class="section band--tint">
+    <div class="wrap">
+      <SectionHead eyebrow="The three kinds you will hear about" title="Term life, mortgage protection or the policy from work?" />
+      <div class="grid tl__grid">
+        {compare.map((c) => (<div class="card"><h3>{c.t}</h3><p>{c.d}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow="Sizing it" title="How much coverage does your family need?" />
+      <p class="tl__lede">A simple way to start is to add up four things, then subtract savings and any coverage you already own:</p>
+      <ul class="grid tl__grid tl__four">
+        {howMuch.map((c) => (<li class="card"><h3>{c.t}</h3><p>{c.d}</p></li>))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="section band--tint">
+    <div class="wrap">
+      <SectionHead eyebrow="Pricing" title="What decides the price of term life insurance?" />
+      <ul class="tl__list">
+        {price.map((p) => (<li>{p}</li>))}
+      </ul>
+      <p class="tl__lede">Many healthy applicants can now be approved without a medical exam, using a phone interview and records checks instead. Brian compares several insurers so you see which ones fit your health and budget before you apply.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow="Common questions" title="What do new homeowners ask about life insurance?" />
+      <Faq items={faqs} openFirst />
+      <div class="tl__actions" style="margin-top: var(--s-6);">
+        <a href="/book/" class="btn">Book a free coverage call →</a>
+        <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
+      </div>
+      <p class="tl__fine">Moving a parent here too? See <a href="/moving-to-north-phoenix/">the family guide to Medicare when a parent moves to the North Valley</a>. Life insurance is underwritten by the issuing insurer; approval, coverage and price depend on your application. This page is general education, not tax or legal advice.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .tl__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
+  .tl__note { margin-top: var(--s-3); font-size: var(--t-sm); color: var(--ink-muted); }
+  .tl__grid { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: var(--s-5); }
+  .tl__four { list-style: none; padding: 0; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); }
+  .tl__lede { margin-top: var(--s-4); max-width: 62rem; }
+  .tl__list { margin-top: var(--s-4); max-width: 62rem; display: grid; gap: var(--s-2); }
+  .tl__fine { margin-top: var(--s-6); font-size: var(--t-xs); color: var(--ink-muted); max-width: 62rem; }
+</style>

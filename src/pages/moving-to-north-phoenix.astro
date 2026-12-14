@@ -1,0 +1,153 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from '../components/PageHero.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Faq from '../components/Faq.astro';
+import site, { abs } from '../config/site';
+
+/**
+ * Family-relocation page (Brian, 2026-12-14). The North Valley growth corridor
+ * (new jobs along I-17 / Loop 303) is bringing working families here, and many
+ * bring a 65+ parent with them. This page is written for the ADULT CHILD who is
+ * organizing a parent's move. The plan-switching mechanics already live in the
+ * mover blog posts (linked below), so this page does not repeat them; it covers
+ * the family side: who can talk to Medicare for Mom, what does not transfer
+ * (state Medicaid / Medicare Savings Programs), Medigap guaranteed-issue after
+ * leaving an out-of-state Advantage plan, doctors and pharmacies near the new
+ * home, and the family's own coverage (term life link).
+ * Never name an employer or cite job / population numbers here.
+ * No TPMO line in the body: the footer renders it exactly once (audit.mjs).
+ */
+
+const PATH = '/moving-to-north-phoenix/';
+const title = 'Moving a Parent to North Phoenix or Anthem? Medicare Guide';
+const description =
+  'Moving Mom or Dad to Anthem, North Peoria or New River? What happens to their Medicare, Medicaid and drug plan, plus a checklist for the family.';
+const published = '2026-12-14';
+const modified = '2026-12-14';
+
+const breadcrumbs = [
+  { name: 'Home', path: '/' },
+  { name: 'Moving a Parent to North Phoenix', path: PATH },
+];
+
+const whoMoves = [
+  { t: 'Your parent is moving in with you', d: 'A parent who joins your household in Anthem, Sonoran Foothills or North Peoria has a new permanent address, and that address decides which Medicare plans they can use. Their old Advantage or drug plan was built around the county they left, not around yours.' },
+  { t: 'Your parent is buying or renting nearby', d: 'Many families settle a parent ten minutes away in a 55-plus community or a smaller home off the I-17 or Loop 303 corridor. The Medicare steps are the same, but you will want their new doctors close to their new door, not just close to yours.' },
+  { t: 'Your parent is still deciding', d: 'If the move is a year out, nothing has to change yet. The useful thing to do now is learn which local doctors and hospitals their current coverage would reach here, so the decision about the move is made with the health-care piece already known.' },
+];
+
+const checklist = [
+  { t: 'Get permission to speak for them', d: 'Medicare will not discuss your parent’s coverage with you just because you are family. Your parent can name you on Medicare’s authorization form (CMS-10106) so you can call 1-800-MEDICARE for them, and a health care power of attorney covers the bigger decisions. Do this before the move, while everyone is calm.' },
+  { t: 'Change the address with Social Security first', d: 'Medicare takes its address from Social Security. Once the new address is on file, the plan-switching window for the move starts to count. The details and timing are in our guide to changing your address with Medicare after moving to Arizona.' },
+  { t: 'Re-apply for any state help', d: 'Medicaid does not move across state lines. If your parent had Medicaid or a Medicare Savings Program helping with the Part B premium back home, they need to apply to AHCCCS, Arizona’s Medicaid program, once they live here. Extra Help with drug costs is federal and comes with them.' },
+  { t: 'Make the medication and doctor list', d: 'Write down every prescription with the dose, the pharmacy, and any specialist they will need to keep seeing. Every plan comparison here starts from that list, because Arizona is its own drug-plan region and the prices will not match what they paid before.' },
+  { t: 'Check the supplement before canceling anything', d: 'A Medigap (Medicare Supplement) policy keeps working in Arizona, usually at a new rate for the new ZIP. Never cancel it to shop. If your parent is leaving an Advantage plan because of the move, they may be able to buy certain Medigap plans without health questions; see the FAQ below.' },
+  { t: 'Line up a primary care doctor early', d: 'Primary care practices near the new North Valley neighborhoods can have waiting lists for new patients. Booking the first appointment before the move, inside the new plan’s network, saves a scramble when a prescription runs out.' },
+];
+
+const family = [
+  { t: 'The people who moved for the job', d: 'If you relocated for new work, your employer group plan covers you, but group life insurance usually ends when you leave that job. A personal term policy is the piece that stays with your family wherever work goes next.', href: '/term-life-insurance/', cta: 'Term life & mortgage protection' },
+  { t: 'Dental for a parent on Medicare', d: 'Original Medicare pays for almost no routine dental care, and a move is a natural time to fix that. A stand-alone dental plan can sit beside whatever Medicare coverage your parent chooses.', href: '/dental-insurance/', cta: 'Dental coverage for seniors' },
+  { t: 'Parents turning 65 after the move', d: 'If your parent is 64 and moving here, they will sign up for Medicare as an Arizona resident. The sign-up timing and the first-year choices are covered on our turning-65 page.', href: '/turning-65-medicare-help/', cta: 'Turning 65 in Arizona' },
+];
+
+const faqs = [
+  { q: 'Can I call Medicare for my mother or father?', a: 'Only with their written permission. Your parent can name you on Medicare’s authorization to disclose personal health information (form CMS-10106), and then Medicare and their plan can talk to you. A durable or health care power of attorney is broader and is set up with an attorney. Brian can also talk with you and your parent together on one call, with your parent’s OK.' },
+  { q: 'Does my parent’s Medicaid transfer to Arizona?', a: 'No. Medicaid is run by each state, so coverage from another state ends when your parent stops living there, and they apply to AHCCCS once they live here. The same goes for a Medicare Savings Program that paid their Part B premium. Extra Help with prescription costs is a federal program and does not need a new application because of a move.' },
+  { q: 'Does my parent get a new chance to change Medicare plans after moving here?', a: 'Yes. Moving to a new county opens a Special Enrollment Period to join a Medicare Advantage or Part D plan that serves the new address. When it opens and closes depends on when the plan is told about the move; our guide on whether you have to change your Medicare when you move to Arizona walks through the dates.' },
+  { q: 'Can my parent switch from Medicare Advantage to a Medigap plan after the move?', a: 'Often, without health questions. When an Advantage plan ends because your parent moved out of its service area, federal rules give a guaranteed right to buy certain Medigap plans, including Plan G for people who became eligible for Medicare in 2020 or later. The application has to go in within 63 days after the old coverage ends, so this is worth planning before the moving truck, not after.' },
+  { q: 'Will my parent’s Medigap premium change in Arizona?', a: 'Usually. A Medigap policy is guaranteed renewable and keeps paying anywhere Medicare is accepted, but insurers price by where you live, so the rate is reset to the Arizona ZIP. It can go up or down. Comparing the new rate with other Arizona options before deciding anything is a short, free review.' },
+  { q: 'Which hospitals and doctors are near Anthem and North Peoria?', a: 'Most families in the North Valley use hospital campuses down the I-17 corridor in north Phoenix and Deer Valley, plus the medical offices that have grown up around the new neighborhoods. Networks differ by plan, so the useful question is which plans include the specific doctors your parent wants. Brian checks that doctor by doctor during a review.' },
+  { q: 'What does it cost to have 602 Medicare help with a parent’s move?', a: `Nothing. Brian is paid by the insurance company when someone enrolls, and the premium is the same with or without an agent. Call ${site.phone.display} or book a call online, and you and your parent can join from different places.` },
+];
+
+const schemaNodes = [
+  {
+    '@type': 'WebPage',
+    '@id': `${abs(PATH)}#webpage`,
+    url: abs(PATH),
+    name: title,
+    description,
+    isPartOf: { '@id': `${site.origin}/#website` },
+    inLanguage: 'en-US',
+    datePublished: published,
+    dateModified: modified,
+    author: { '@id': `${site.origin}/#organization` },
+    reviewedBy: { '@id': `${site.origin}/#brian-penner` },
+    publisher: { '@id': `${site.origin}/#organization` },
+    about: [{ '@type': 'Thing', name: 'Medicare' }, { '@type': 'Thing', name: 'Relocation' }],
+  },
+  {
+    '@type': 'FAQPage',
+    mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  },
+];
+---
+<BaseLayout title={title} description={description} path={PATH} breadcrumbs={breadcrumbs} schemaNodes={schemaNodes} publishedAt={published} modifiedAt={modified}>
+  <PageHero
+    eyebrow="North Valley families · Anthem · North Peoria · New River"
+    title="Moving a parent to the North Valley? Here is the Medicare side of the move."
+    lede="New jobs are bringing families to the North Phoenix growth corridor, and plenty of them are bringing Mom or Dad along. Their Medicare does not update itself when they arrive. Here is what changes, what does not transfer, and the order to handle it in."
+    breadcrumbs={breadcrumbs}
+  >
+    <div class="mv__actions">
+      <a href="/book/" class="btn">Book a free family call →</a>
+      <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
+    </div>
+    <p class="mv__note">Brian is based in Anthem. You and your parent can join the same call from different states.</p>
+  </PageHero>
+
+  <section class="section band--tint">
+    <div class="wrap">
+      <SectionHead eyebrow="Where your parent is landing" title="Which move is your family making?" />
+      <div class="grid mv__grid">
+        {whoMoves.map((c) => (<div class="card"><h3>{c.t}</h3><p>{c.d}</p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow="Before and after the move" title="A six-step checklist for the family member doing the paperwork" />
+      <ol class="grid mv__grid mv__steps">
+        {checklist.map((st) => (<li class="card"><h3>{st.t}</h3><p>{st.d}</p></li>))}
+      </ol>
+      <p class="mv__more">The plan-switching rules in detail:
+        <a href="/blog/do-i-have-to-change-my-medicare-if-i-move-to-arizona/">Do I have to change my Medicare if I move to Arizona?</a> ·
+        <a href="/blog/how-to-change-your-address-with-medicare-after-moving-to-arizona/">Changing your address with Medicare</a> ·
+        <a href="/blog/turning-65-and-moving-to-arizona-when-to-sign-up-for-medicare/">Turning 65 and moving to Arizona</a>
+      </p>
+    </div>
+  </section>
+
+  <section class="section band--tint">
+    <div class="wrap">
+      <SectionHead eyebrow="The rest of the household" title="What about the rest of the family’s coverage?" />
+      <div class="grid mv__grid">
+        {family.map((c) => (<div class="card"><h3>{c.t}</h3><p>{c.d}</p><p><a href={c.href}>{c.cta} →</a></p></div>))}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <SectionHead eyebrow="Questions families ask" title="What do adult children ask when a parent moves here?" />
+      <Faq items={faqs} openFirst />
+      <div class="mv__actions" style="margin-top: var(--s-6);">
+        <a href="/book/" class="btn">Book a free family call →</a>
+        <a href={site.phone.href} class="btn btn--ghost">Call {site.phone.display}</a>
+      </div>
+      <p class="mv__fine">Moving rules and guaranteed-issue rights are explained on <a href="https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods">Medicare.gov</a> and in Medicare’s <a href="https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy">Medigap buying guide</a>. Arizona Medicaid applications go through <a href="https://www.azahcccs.gov/">AHCCCS</a>.</p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+  .mv__actions { display: flex; flex-wrap: wrap; gap: var(--s-3); align-items: center; }
+  .mv__note { margin-top: var(--s-3); font-size: var(--t-sm); color: var(--ink-muted); }
+  .mv__grid { grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); margin-top: var(--s-5); }
+  .mv__steps { list-style: none; padding: 0; }
+  .mv__more { margin-top: var(--s-5); font-size: var(--t-sm); }
+  .mv__fine { margin-top: var(--s-6); font-size: var(--t-xs); color: var(--ink-muted); max-width: 62rem; }
+</style>
