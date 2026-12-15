@@ -88,7 +88,7 @@ This is the part most national articles leave out. The Arizona Department of Rev
 
 In practice, that means a year with heavy medical costs can help on the state return even when it falls short federally. Be realistic about the size of it, though. Arizona's income tax is a flat [2.5 percent](https://azdor.gov/forms/individual-income-tax-highlights), so $10,000 of extra Arizona deductions saves about $250. That is worth claiming if your preparer is already doing the work. It is not a reason to choose one Medicare plan over another.
 
-Arizona also does not tax Social Security benefits, so the premiums withheld from your benefit were never part of Arizona taxable income in the first place.
+Arizona also does not tax Social Security benefits, so the premiums withheld from your benefit (see [how much Medicare takes out of Social Security in 2027](/blog/how-much-will-medicare-take-out-of-social-security-2027/)) were never part of Arizona taxable income in the first place.
 
 ## Two routes that work better than itemizing
 

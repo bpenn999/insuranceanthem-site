@@ -111,7 +111,7 @@ Medicare mails the bill to the address Social Security has on file. If you spend
 
 ## When you do start Social Security
 
-Nothing about Medicare has to be redone. Once your Social Security benefit starts, the Part B premium and any income surcharges are normally taken out of the payment the way they are for everyone else, and the bills stop. Changing over can take a cycle, so pay any direct bill that still arrives until a premium deduction shows up on your benefit statement. If you set up Easy Pay, check that it stopped drafting once the withholding began.
+Nothing about Medicare has to be redone. Once your Social Security benefit starts, the Part B premium and any income surcharges are normally taken out of the payment the way they are for everyone else ([here is exactly how much Medicare takes out of Social Security in 2027](/blog/how-much-will-medicare-take-out-of-social-security-2027/)), and the bills stop. Changing over can take a cycle, so pay any direct bill that still arrives until a premium deduction shows up on your benefit statement. If you set up Easy Pay, check that it stopped drafting once the withholding began.
 
 If you are deciding between starting Social Security at 65 and waiting, the Medicare premium is not a reason either way. It is the same amount whether it is withheld or billed. Whether your Medicare starts by itself or needs an application is a separate question, answered in [do you automatically get Medicare when you turn 65?](/blog/do-you-automatically-get-medicare-when-you-turn-65/)
 

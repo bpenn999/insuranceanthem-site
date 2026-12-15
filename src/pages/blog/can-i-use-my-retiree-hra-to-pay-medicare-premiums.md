@@ -77,7 +77,7 @@ There is no single list. Each employer writes its own plan document, and the dif
 </div>
 <p class="table-source">Sources: State of Rhode Island retiree HRA page; Nevada PEBP Plan Year 2027 retiree HRA plan document; University of Rochester retiree benefits page. Your own plan document controls.</p>
 
-Two practical points that rarely make it into the letter. First, most retiree HRAs pay you back after you pay. Part B is billed by Medicare or taken from your Social Security check, and your Medigap or drug plan bills you monthly, so you front the money and claim it. Many administrators let you set up recurring premium claims so you are not filing twelve times a year. Second, if your HRA repays Part B, ask whether it also repays an IRMAA surcharge. For a household above {{irmaa.jointStart}} of joint income two years back, that line can be worth more than the base premium difference between two plans.
+Two practical points that rarely make it into the letter. First, most retiree HRAs pay you back after you pay. Part B is billed by Medicare or [taken from your Social Security check](/blog/how-much-will-medicare-take-out-of-social-security-2027/), and your Medigap or drug plan bills you monthly, so you front the money and claim it. Many administrators let you set up recurring premium claims so you are not filing twelve times a year. Second, if your HRA repays Part B, ask whether it also repays an IRMAA surcharge. For a household above {{irmaa.jointStart}} of joint income two years back, that line can be worth more than the base premium difference between two plans.
 
 ## What it cannot do: Part B, Part D and the notice that is going away
 

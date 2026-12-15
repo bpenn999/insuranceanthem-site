@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/BlogLayout.astro
 title: 'How much will Medicare take out of my Social Security in 2027?'
-seoTitle: 'How Much Medicare Takes From Social Security in 2027'
+seoTitle: 'Medicare Deduction From Social Security 2027: $209.40'
 description: '$209.40 a month for most people in 2027, up $6.50 from $202.90. Above $112,000 single or $224,000 joint, Part B is $293.10 to $711.80 plus a Part D add-on.'
 summary: 'CMS published the 2027 Part B premium on November 17, and for most retirees the deduction from Social Security goes up by $6.50 a month. For households paying the income surcharge it goes up by more, the rule that stops a Medicare increase from shrinking a check does not protect them, and a single large year on the 2025 tax return can move the deduction by hundreds. Here is the full 2027 deduction, tier by tier, with the 2026 numbers beside it.'
 category: IRMAA
@@ -12,6 +12,8 @@ imageAlt: 'A couple goes over bills and a calculator together at their kitchen t
 faqs:
   - q: How much is taken out of Social Security for Medicare in 2027?
     a: For most people, the standard Part B premium of $209.40 a month, which CMS announced on November 17, 2026. That is $6.50 more than the $202.90 withheld in 2026. If your 2025 modified adjusted gross income was above $112,000 as a single filer or $224,000 filing jointly, Part B is $293.10 to $711.80 instead, and a separate Part D surcharge of $15.40 to $96.40 is also withheld. Any Part D or Medicare Advantage plan premium you asked to have deducted comes out as well.
+  - q: What is the Medicare deduction from Social Security for 2027?
+    a: The 2027 Medicare deduction is $209.40 a month for most people, which is the standard Part B premium. It is not a percentage or a withholding rate, so it is the same dollar amount whether your benefit is large or small. People whose 2025 income was above $112,000 single or $224,000 joint have a higher Part B deduction ($293.10 to $711.80) plus a Part D surcharge, and any plan premium you chose to have withheld is added on top.
   - q: Will my Social Security check go down because of the Medicare increase?
     a: For most people, no. Federal law limits the Part B increase to the size of the person's cost-of-living raise, so the net deposit cannot fall from December to January because of the standard premium. That protection does not cover people who pay IRMAA, people whose Part B is not deducted from their benefit, or people new to Social Security or Medicare in the year. For an IRMAA household, a move into a higher tier can make the January deposit smaller than December's.
   - q: Does IRMAA come out of my Social Security check?
