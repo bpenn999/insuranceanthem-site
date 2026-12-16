@@ -4,6 +4,7 @@ import PageHero from '../components/PageHero.astro';
 import SectionHead from '../components/SectionHead.astro';
 import CtaBand from '../components/CtaBand.astro';
 import Faq from '../components/Faq.astro';
+import CheatSheetOffer from '../components/CheatSheetOffer.astro';
 import site, { abs } from '../config/site';
 
 /**
@@ -309,6 +310,9 @@ const schemaNodes = [
       </p>
     </div>
   </section>
+
+  <!-- 2026-12-16 capture: free cheat sheet before the FAQ (Brian: capture T65 / movers / leaving-employer leads) -->
+  <section class="section"><div class="wrap wrap--narrow"><CheatSheetOffer variant="end" id="cheat-sheet" place="enroll page" /></div></section>
 
   <!-- ── FAQ ──────────────────────────────────────────────────────────── -->
   <section class="section" data-caustics="0.26">
