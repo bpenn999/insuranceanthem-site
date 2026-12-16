@@ -123,6 +123,8 @@ If you were born in 1963, the return that will price your first Medicare premium
 
 That is the only point in this whole process where a decision can still change the outcome. A Roth conversion, a large IRA distribution, harvesting a gain or taking a bonus in December rather than January all land on the 2026 return. I am not the person to tell you whether any of those is right for your household. A conversion that triggers one year of IRMAA can still be the right call over twenty years. But your tax advisor should see the Medicare consequence before the year closes, not after the letter arrives.
 
+Later in retirement, required minimum distributions become the income line that moves IRMAA most. Here is [whether RMDs count toward IRMAA](/blog/do-rmds-count-toward-irmaa/) and how to plan around them.
+
 If you turn 65 in 2027, the year is already closed. The useful work now is getting the enrollment right and knowing what the first letter is likely to say.
 
 ## What to do this month if you turn 65 in early 2027

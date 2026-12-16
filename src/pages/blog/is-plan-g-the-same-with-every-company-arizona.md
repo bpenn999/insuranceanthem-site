@@ -45,6 +45,8 @@ That spread is what this post is about. Someone in Vistancia turning 65 next spr
 
 A lettered Medigap plan is a federal definition, not a product a company designs. Plan G pays the Part A hospital deductible ({{partA.deductible}} per benefit period in {{figYear}}), Part A coinsurance, skilled nursing coinsurance, Part B coinsurance, Part B excess charges and foreign travel emergency care up to the plan limits. The one Medicare gap it leaves you is the Part B deductible, {{partB.deductible}} in {{figYear}}.
 
+If you move to a cheaper company, do not cancel the old policy first; see [can I have two Medicare supplement plans?](/blog/can-i-have-two-medicare-supplement-plans-arizona/)
+
 None of that changes with the company name on the card. Nor does the doctor list, because a standard Plan G has no network. It pays wherever Medicare pays, which matters to a Peoria retiree who sees a specialist at Arrowhead, has a cardiologist in Sun City and spends August with family in another state. The company cannot add a referral rule, carve out a hospital or cover less than another company's Plan G.
 
 Three states, Massachusetts, Minnesota and Wisconsin, use their own standardized plans instead of the lettered ones. Arizona is not one of them.

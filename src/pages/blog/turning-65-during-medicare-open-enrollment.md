@@ -50,6 +50,8 @@ Two different federal rules are running at once this fall.
 
 For someone new to Medicare, the plan-choice window has its own name too: the **Initial Coverage Election Period**. Under [42 CFR §422.62](https://www.law.cornell.edu/cfr/text/42/422.62) it begins three months before the month you have both Part A and Part B. For most people that is the same day the IEP opens. It does not close on December 7.
 
+Want the dates worked out for one birthday month? Here is [turning 65 in March 2027: when to sign up for Medicare](/blog/turning-65-in-march-2027-when-to-sign-up-for-medicare/).
+
 So the plain answer for a January birthday: you are not "using open enrollment." You are using your own window, which happens to sit on top of it.
 
 ## Your dates if you turn 65 between November and March

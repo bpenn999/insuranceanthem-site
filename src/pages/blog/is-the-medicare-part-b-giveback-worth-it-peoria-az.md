@@ -43,6 +43,8 @@ For a household in north Peoria that drives to Arrowhead or Sun City for its spe
 
 Its proper name is the **Part B premium reduction benefit**. Medicare pays Advantage plans a set amount per member. A plan that bids below its benchmark keeps part of the difference as a rebate, and it can spend that rebate on extras: dental, a gym membership, an over-the-counter card, or a reduction in your Part B premium. That last one is the giveback.
 
+The same rebate also pays for the spending cards on some plans; see [is the Medicare flex card real in Arizona?](/blog/is-the-medicare-flex-card-real-arizona/)
+
 It is legitimate and it is CMS-approved. It is not a government program, not something you apply to Social Security for, and not available on Original Medicare, a [Medicare Supplement](/medicare-supplement/) or a stand-alone Part D plan. Only certain Medicare Advantage plans carry it, the amount is set plan by plan, and it changes every January.
 
 It is also genuinely common now. KFF found that in {{year}}, about a third of all Medicare Advantage enrollees, 31 percent, are in a plan that reduces the Part B premium, and 32 percent of people in individual plans. That is roughly 6.7 million people in individual plans. But the amounts are lopsided:

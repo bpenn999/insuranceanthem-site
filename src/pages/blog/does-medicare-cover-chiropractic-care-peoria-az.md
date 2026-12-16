@@ -58,6 +58,8 @@ On Original Medicare you do not need a referral. For this one service Medicare t
 
 CMS puts it in one sentence in its policy manual. Coverage extends only to manual manipulation of the spine, and all other services furnished or ordered by chiropractors are not covered.
 
+For chronic low back pain, Medicare also covers acupuncture under its own rules; see [does Medicare cover acupuncture in Peoria?](/blog/does-medicare-cover-acupuncture-peoria-az/)
+
 <div class="table-scroll">
 <table>
   <caption class="sr-only">What Medicare covers and does not cover at a chiropractor's office in 2026</caption>

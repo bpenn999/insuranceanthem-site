@@ -94,6 +94,8 @@ The heart benefits that do exist are worth using before you pay for anything:
 
 The third row is the important one. If you have symptoms, the conversation is different. A cardiologist who is working up chest discomfort will usually order a covered test such as a stress test or a CT angiogram, not a stand-alone calcium score, and Part B pays its share. The cholesterol panel and the annual visit also show up in your [yearly wellness visit](/blog/does-medicare-cover-an-annual-physical-peoria-az/), which is where most people first hear about the calcium scan.
 
+Which other lab tests are covered, and how often, is in [does Medicare cover blood work?](/blog/does-medicare-cover-blood-work-peoria-az/)
+
 ## What a calcium score costs out of pocket
 
 GoodRx puts the typical cash price at about $100 to $150, with some places below $100 and some hospital departments at $400 or more. Freestanding imaging centers, the kind along Lake Pleasant Parkway and over toward Arrowhead, tend to sit at the low end. Hospital outpatient departments tend to sit at the top.

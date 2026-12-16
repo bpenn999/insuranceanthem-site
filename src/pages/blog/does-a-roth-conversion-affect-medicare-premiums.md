@@ -49,6 +49,8 @@ Medicare charges an income surcharge called IRMAA, the income-related monthly ad
 
 A Roth conversion is a distribution from a traditional IRA or 401(k). It lands in adjusted gross income the same way a withdrawal would, and the fact that you moved the money into another retirement account rather than into your checking account makes no difference to the calculation. Convert $100,000 and your MAGI rises by $100,000 that year.
 
+Required minimum distributions work the same way once they start; see [do RMDs count toward IRMAA?](/blog/do-rmds-count-toward-irmaa/)
+
 The part that catches people is the delay. Social Security does not look at this year's income. For {{figYear}} premiums it read your **{{irmaaTaxYear}}** tax return. For 2028 premiums it will read your {{year}} return. So the conversion you make this autumn is invisible on your Medicare bill until January 2028, and by then the money is long since moved.
 
 ## The {{figYear}} IRMAA brackets, and what a conversion does to them

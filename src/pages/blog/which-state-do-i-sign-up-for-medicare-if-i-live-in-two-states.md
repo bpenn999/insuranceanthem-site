@@ -103,6 +103,8 @@ Put those together and the question becomes more than paperwork. A couple who ke
 
 That is not a reason to pick a state for its insurance law. Where you live is a bigger decision than that, and it has tax consequences your tax advisor should weigh in on. It is a reason to know which set of rules you are buying under before the window opens.
 
+If the other state is California, here is [what happens to your Medicare when you move from California to Arizona](/blog/moving-from-california-to-arizona-medicare/).
+
 ## What if my 65th birthday falls while I am in Arizona?
 
 Then you enroll from here, on time, at your home address. Your seven-month window is set by your birthday month and it does not wait for you to drive north.

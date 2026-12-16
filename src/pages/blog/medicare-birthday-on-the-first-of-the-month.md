@@ -41,6 +41,8 @@ sources:
 
 This one matters right now for anyone born **January 1, 1962**. Federal rules count you as 65 on December 31, 2026, so Medicare can start December 1, 2026, if you sign up by November 30. It is easy to assume you have until after New Year's, and you do not, not if you want the earliest start.
 
+For a worked example of the whole seven-month window, see [turning 65 in March 2027: when to sign up](/blog/turning-65-in-march-2027-when-to-sign-up-for-medicare/).
+
 ## Why a 1st birthday counts as the month before
 
 The rule is not a Medicare quirk. It sits in the Social Security regulations, at [20 CFR §404.2(c)(4)](https://www.law.cornell.edu/cfr/text/20/404.2): an individual "attains a given age on the first moment of the day preceding" their birthday. Born on March 1, you are legally 65 from the first moment of February 28.

@@ -138,6 +138,8 @@ Then you are looking at the General Enrollment Period, January 1 to March 31, wi
 
 Special Enrollment Periods exist for genuine situations — losing employer coverage, moving out of a plan's service area, and others — and they are the usual way out of a missed deadline. [What counts as a qualifying event](/learn/special-enrollment-periods/) is narrower than most people assume, so it is worth reading rather than hoping.
 
+Just moved here, or moving soon? See [turning 65 and moving to Arizona: when to sign up for Medicare](/blog/turning-65-and-moving-to-arizona-when-to-sign-up-for-medicare/).
+
 ## What should I do right now?
 
 If your 65th birthday is within the next six months, three things, in order:

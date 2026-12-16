@@ -48,6 +48,8 @@ What makes this an Arizona question rather than a generic one is the timing. Ari
 
 Plan G pays everything Original Medicare leaves except the {{partB.deductible}} Part B deductible in {{figYear}}. Plan N pays the same hospital and doctor bills for a lower premium, but you owe up to $20 at some office visits, up to $50 for an ER visit without admission, and any Part B excess charges.
 
+A third option sits between them on price: [high-deductible Plan G vs Plan N in Arizona](/blog/high-deductible-plan-g-vs-plan-n-arizona-2027/), worked out for {{figYear}}.
+
 Medicare Supplement benefits are standardised by federal law. A Plan G from one carrier pays exactly what a Plan G from another pays, so the comparison is never which company, it is which letter, at what premium. Here is the full picture for {{year}}.
 
 <div class="table-scroll">

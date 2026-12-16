@@ -47,6 +47,8 @@ I get this question from people in Anthem, Carefree and north Phoenix more than 
 
 When you sign up for Medicare after your Initial Enrollment Period — because you stayed on an employer plan, or because you simply waited — Social Security does not start your Part A on the day you file. It reaches backward, up to six months, though never earlier than the first month you were eligible. The intent is generous: nobody should sit uninsured in the gap between leaving a job and getting a Medicare card.
 
+People often ask whether they can simply turn Part A down to keep the HSA open. Here is [whether you can decline Medicare Part A](/blog/can-i-decline-medicare-part-a/) and what it costs you.
+
 The side effect is not generous at all. Every month that gets swept into that retroactive window is a month you were enrolled in Medicare, which makes it a month you were not allowed to contribute. The contributions were fine when you made them and became excess afterwards, retroactively, without anyone telling you.
 
 So the number to work with is seven, not six: six months of backdate, and then the last month you were clear.

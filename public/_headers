@@ -6,13 +6,16 @@
 #                                                    fallback when that API fails
 # Nothing else third-party loads anywhere on this site: no scripts, no styles,
 # no fonts, no images.
+# Exception (2026-12-15): the Rampify visit tracker, https://www.rampify.dev, is
+# allowed in script-src and connect-src on EVERY policy below (site-wide tag in
+# BaseLayout + the three static /tools/ pages). Keep it when adding a new policy.
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), interest-cohort=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Google Ads (2026-10-23). The two pages below may load the Google Ads tag
 # AW-1004695098 — but ONLY after the visitor accepts the landing page's tracking
@@ -21,16 +24,16 @@
 # without it Pages sends both and the browser enforces the stricter of the two.
 /turning-65-medicare-help/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://*.doubleclick.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; form-action 'self'; frame-src https://my.gogurux.com https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://*.doubleclick.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 /book/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://*.doubleclick.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; form-action 'self'; frame-src https://my.gogurux.com https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.googleadservices.com https://*.doubleclick.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.google.com https://www.googleadservices.com https://*.doubleclick.net https://www.googletagmanager.com https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Medicare 101 class landing (2026-11-19): Meta pixel "Turning 65" for the class ads.
 /medicare-101-class/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Medicare 101 class room (2026-11-19): the class video is HLS played through
 # Media Source Extensions (hls.js), which hands the <video> a blob: URL. Only
@@ -38,7 +41,7 @@
 # (/class-video/ proxy), so no third-party host is added.
 /medicare-101-class/watch/*
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; media-src 'self' blob:; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; media-src 'self' blob:; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Astro fingerprints these filenames, so they can be cached indefinitely.
 /_astro/*
@@ -78,15 +81,15 @@
 # Medigap rate-check landing (2026-11-19): Meta pixel "Turning 65" + the /book/ picker APIs.
 /medicare-supplement-quote/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 # Brock-style /rate-check/ funnel (2026-12-03): same CSP as the quote page.
 /rate-check/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
 
 
 # 602 AZ /medigap-rate-check/ (2026-12-14): same CSP as the quote page.
 /medigap-rate-check/
   ! Content-Security-Policy
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://connect.facebook.net https://www.rampify.dev; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data: https://www.facebook.com; connect-src 'self' https://roiypxggqlgbzrspkeoo.supabase.co https://backend.leadconnectorhq.com https://www.facebook.com https://connect.facebook.net https://www.rampify.dev; form-action 'self'; frame-src https://my.gogurux.com; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests

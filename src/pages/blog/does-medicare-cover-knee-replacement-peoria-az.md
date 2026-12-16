@@ -96,6 +96,8 @@ Nothing about the operation changed. The anesthesia is the same, the implant is 
 
 Note the surgeon's fee sits in Part B either way. Even a straightforward inpatient knee replacement produces two bills on two different rules, which is the single most common reason a person who "only paid the deductible" is surprised by an envelope six weeks later.
 
+If you want a second surgeon to look at your knee before you commit, [Medicare pays for a second opinion](/blog/does-medicare-pay-for-a-second-opinion-peoria-az/) before surgery that is not an emergency.
+
 ## What does it actually cost me?
 
 On Original Medicare with nothing on top, plan on the deductible plus {{partB.coinsurance}} of the physician side, and more than that if it is billed outpatient. The {{partB.coinsurance}} is the number that should make you sit up: twenty percent of a five-figure facility charge is not a copay, and there is no cap stopping it.

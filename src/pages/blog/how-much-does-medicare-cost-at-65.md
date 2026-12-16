@@ -71,6 +71,8 @@ Notice what is not on that list: a bill from Medicare for drugs, dental, hearing
 
 Part A is the hospital side, and you prepaid it. Forty quarters of work where Medicare tax came out of your paycheck, about ten years, makes it premium-free for life, and a spouse's record counts too. Most people turning 65 in Peoria clear that easily.
 
+One more thing that softens the bill at tax time: premiums can count as a medical expense if you itemize. Here is [whether Medicare premiums are tax deductible in Arizona](/blog/are-medicare-premiums-tax-deductible-arizona/).
+
 The exceptions are real, though, and I see them more often in this part of the Valley than you might guess: someone who spent a career abroad, a spouse who raised children and whose partner's record is the only one available after a divorce, a recent arrival whose work history was mostly self-employed and lightly reported. With 30 to 39 quarters the premium is the reduced rate, and below 30 it is the full {{partA.premiumIfUninsured}} a month. If you are not sure where you stand, [count your quarters](/tools/part-a-premium/) before you count on $0.
 
 Premium-free is not cost-free. A hospital stay still carries the Part A deductible of {{partA.deductible}} per benefit period, and a long one adds daily coinsurance of {{partA.days61to90}} from day 61. That exposure is what the next two sections are really about.

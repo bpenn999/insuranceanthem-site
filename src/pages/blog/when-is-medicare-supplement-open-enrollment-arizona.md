@@ -76,6 +76,8 @@ Three things about that table.
 
 The federal guide, *Choosing a Medigap Policy*, lists what an insurer cannot do during your window. It cannot refuse to sell you any Medigap policy it offers. It cannot use medical underwriting to decide whether to accept you. It cannot charge you more because of health problems. That is the whole value of the period: a heart history, a cancer diagnosis five years back or a knee replacement on the calendar are all irrelevant to the application.
 
+More on what that means for a health history: [does Medicare cover pre-existing conditions at 65?](/blog/does-medicare-cover-pre-existing-conditions-at-65/)
+
 <div class="stat-callout">
   <p class="stat-callout__figure">6 months, once. The federal guide's words are that it "can't be changed or repeated."</p>
   <p class="stat-callout__body">The window opens the first month you have Part B at 65 or older and closes six months later whether you used it or not. It does not reopen each fall, it does not reopen on your birthday in Arizona, and it does not pause because you were traveling, still deciding, or covered by something else. A few states have added yearly switching rights on top of the federal rule. Arizona has not.</p>

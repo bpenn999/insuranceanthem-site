@@ -76,6 +76,8 @@ Two notes on that table. The Advantage limit covers medical care only, not drugs
 
 At 65 you get a one-time, six-month Medigap open enrollment window that starts the month your Part B begins. Inside it, any Medigap insurer in Arizona has to sell you any plan it offers, with no health questions and no extra charge for your history. After it closes, Arizona adds nothing. There is no birthday rule here and no yearly switching right, which KFF's state survey confirms. A Medigap application in year three is a health application.
 
+If you already have a health condition, here is [how Medicare treats pre-existing conditions at 65](/blog/does-medicare-cover-pre-existing-conditions-at-65/), part by part.
+
 Advantage runs on a different clock. Every October 15 to December 7, anyone can move into an Advantage plan with no health questions. So the two directions are not equal:
 
 - **Medigap now, Advantage later:** open every fall.

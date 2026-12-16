@@ -69,6 +69,8 @@ Ask them, in writing, two questions: *how many employees does this plan count fo
 
 For most people Part A costs nothing — you earned it through 40 quarters of Medicare taxes — and taking it while you keep working can quietly pick up some inpatient costs your group plan does not. That is why the default advice is usually "take Part A, delay Part B."
 
+If you are weighing whether to take Part A at all, see [can I decline Medicare Part A?](/blog/can-i-decline-medicare-part-a/)
+
 There are two situations where that default is wrong.
 
 **If you are still contributing to a Health Savings Account.** Any Medicare enrollment, Part A included, ends HSA contribution eligibility, and Part A can be granted retroactively up to six months. Medicare's own guidance is to stop HSA contributions six months before you apply for Medicare or Social Security. Contribute past that line and you are looking at a correction and possibly a tax penalty. I wrote the counting method out in full in [Can I contribute to an HSA while on Medicare?](/blog/can-i-contribute-to-an-hsa-while-on-medicare/) — read that one before you sign anything if there is an HSA in the picture.

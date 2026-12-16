@@ -120,6 +120,8 @@ The distinction matters more in Arizona than almost anywhere, so it is worth bei
 
 You get **one permanent residence**. It should be the address Social Security has, and it should agree with your driver's license, your tax return and your voter registration. That address decides which plans you may enroll in at all — a second home does not give you a second menu.
 
+Two moves have their own guides: [moving from California to Arizona](/blog/moving-from-california-to-arizona-medicare/), and [turning 65 the same year you move to Arizona](/blog/turning-65-and-moving-to-arizona-when-to-sign-up-for-medicare/), where the sign-up timing is the part to get right.
+
 If you are here from October to April and back north for the summer, you have not moved, and the relevant rules are the ones about being temporarily absent from a service area, which I went through in [using a Medicare Advantage plan in another state](/blog/can-i-use-my-medicare-advantage-plan-in-another-state/). If the center of your life is now in Peoria, you have moved, whatever the second house says. Splitting the difference is the thing that does not work.
 
 ## What Medicare itself costs once you are here

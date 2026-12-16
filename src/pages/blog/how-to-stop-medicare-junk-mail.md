@@ -41,6 +41,8 @@ sources:
 
 The other half of the answer is that some of it is legal and some of it is not. Federal rules let Medicare Advantage plans write to you and email you. They do not let plans or their agents cold-call you, text you or turn up on your doorstep. Knowing which is which tells you what to bin, what to report, and which envelopes in the pile you actually need to open.
 
+A lot of that mail, and the TV ads behind it, pushes a "flex card." Here is [whether the Medicare flex card is real in Arizona](/blog/is-the-medicare-flex-card-real-arizona/) and who actually gets one.
+
 ## Why it starts around 64
 
 Your date of birth sits on marketing lists that insurers and agencies buy, and 64 is when you become worth writing to. The mail usually ramps up about six months before your birthday month, peaks during your enrollment window, and spikes again every October when the fall enrollment period opens.

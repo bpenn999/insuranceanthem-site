@@ -146,6 +146,8 @@ Every Advantage plan has to cover the cancer treatment Original Medicare covers.
 
 **A network, and permission.** The oncologist, the infusion center, the radiation clinic and the hospital all have to be in the plan's network, or on a PPO you pay the higher out-of-network share. Plans commonly require prior authorization for chemotherapy and radiation as well. Since January 1, {{year}}, a plan must answer a standard request within seven calendar days and an urgent one within 72 hours, and a denial can be appealed. The [networks explainer](/learn/medicare-advantage-networks/) and the post on [what to do when a doctor leaves your network](/blog/what-if-my-doctor-leaves-my-medicare-advantage-network/) both go further.
 
+Before a big surgery or treatment plan, many people want another specialist to look at the case first. Here is [whether Medicare pays for a second opinion](/blog/does-medicare-pay-for-a-second-opinion-peoria-az/) and what you owe for it.
+
 There is one place the two systems overlap. If you join a qualifying clinical trial while on an Advantage plan, Medicare's booklet notes that certain aspects of clinical trials are covered by Original Medicare even though you are still in the plan. Ask the trial coordinator and the plan how the billing will run before you enroll.
 
 ## Where north Peoria households actually get treated

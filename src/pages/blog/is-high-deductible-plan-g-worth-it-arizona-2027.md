@@ -105,6 +105,8 @@ You do not need a spreadsheet. With quotes for both versions from the same insur
 
 Then look at each insurer's rate history for the past several years, not just this year's price. A low starting premium that rises steeply is worth less than it looks. Not every company that sells Plan G in Arizona sells the high-deductible version, so this is a question for each quote. The [Plan G vs. Plan N comparison](/blog/plan-g-vs-plan-n-arizona-which-should-i-choose/) uses the same logic for the other common choice at 65.
 
+Comparing it with Plan N instead? See [high-deductible Plan G vs Plan N: which costs less](/blog/high-deductible-plan-g-vs-plan-n-arizona-2027/).
+
 ## Paying the deductible from an HSA
 
 This is where the high-deductible version suits people coming off an employer HDHP. IRS Publication 969 lets HSA money pay Medicare premiums once you are 65, "other than premiums for a Medicare supplemental policy, such as Medigap." So the supplement premium comes out of ordinary money. Everything inside the deductible, from the hospital deductible and Part B coinsurance to office bills, is a qualified medical expense, and the HSA can pay it tax-free for the rest of your life.

@@ -86,6 +86,8 @@ The full list on Medicare.gov runs to mammograms, colorectal screening, bone den
 
 The line to understand is preventive versus diagnostic. The same cholesterol test is $0 as a five-year screening and subject to the deductible and coinsurance if it is ordered because you already have a diagnosis being managed. A general chemistry panel run "because it's your annual" with no screening rule and no diagnosis behind it may not be covered at all. Ask which bucket a test falls in before the needle goes in.
 
+For the wider list of lab tests Part B pays for, and when you owe a share, see [does Medicare cover blood work?](/blog/does-medicare-cover-blood-work-peoria-az/)
+
 ## What a Medicare Advantage plan does differently
 
 A Medicare Advantage plan has to cover the Welcome to Medicare visit and the yearly wellness visit at $0, exactly as Original Medicare does. Beyond that, three things change.

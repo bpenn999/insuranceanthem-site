@@ -36,3 +36,10 @@
 # Short link for the Medicare 101 seminar deck (said out loud at seminars).
 /slides                        /guides/602medicare-medicare-101-seminar-slides.pdf  302
 /slides/                       /guides/602medicare-medicare-101-seminar-slides.pdf  302
+
+# Rampify/GSC 12/15: Google holds a "my-" variant of this post's URL that never
+# existed (404). Point it at the real post rather than leave a dead URL.
+/blog/how-much-will-medicare-take-out-of-my-social-security-2027   /blog/how-much-will-medicare-take-out-of-social-security-2027/   301
+/blog/how-much-will-medicare-take-out-of-my-social-security-2027/  /blog/how-much-will-medicare-take-out-of-social-security-2027/   301
+/blog/does-medicare-observation-hospital-stay    /blog/does-medicare-cover-hospital-observation-stay/   301
+/blog/does-medicare-observation-hospital-stay/   /blog/does-medicare-cover-hospital-observation-stay/   301

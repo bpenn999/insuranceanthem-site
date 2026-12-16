@@ -101,6 +101,8 @@ There are exactly two protected situations, and both are federal.
 
 The guaranteed issue rights are built around things that happen to you, not things you decide. A retiree plan that ends, a move out of an Advantage plan's service area, a company that stops selling in Arizona. Wanting a lower premium is not on the list, and neither is a rate increase. I went through each of those situations in [Can I switch from Medicare Advantage to Medigap in Arizona?](/blog/can-i-switch-from-medicare-advantage-to-medigap-in-arizona/), and the same rights apply when you already hold a supplement.
 
+While a new application is pending, keep the old policy. Here is [whether you can have two Medicare supplement plans](/blog/can-i-have-two-medicare-supplement-plans-arizona/) at the same time, and for how long.
+
 ## The October enrollment period does nothing for a supplement
 
 This is the point to put on the refrigerator. The Annual Enrollment Period from October 15 to December 7 is for [Medicare Advantage](/medicare-advantage/) and [Part D](/part-d/) drug plans. Those plans redraw their networks, copays and drug lists each year, send an [Annual Notice of Change](/blog/medicare-annual-notice-of-change-letter-2027/) in September, and give you the fall to react.
