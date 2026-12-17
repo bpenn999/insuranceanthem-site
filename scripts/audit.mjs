@@ -133,7 +133,7 @@ const BOOKING_TENANT_SLUG = 'medicareonmain-com';
 const BOOKING_EMBED = `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/602-medicare?embed=1`;
 // Topic funnels (2026-12-14) each book on their own X calendar under the same tenant.
 // Exact URLs only, same narrowness as above.
-const TOPIC_BOOKING = ['moving-parent-medicare', 'term-life-call', 'retirement-checkup', '602-medigap-rate-review']
+const TOPIC_BOOKING = ['moving-parent-medicare', 'term-life-call', 'retirement-checkup', '602-medigap-rate-review', '602-high-g-guidance']
   .map((slug) => `https://my.gogurux.com/book/${BOOKING_TENANT_SLUG}/${slug}`);
 
 for (const f of htmls) {
