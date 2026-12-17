@@ -23,27 +23,27 @@ const intakeCfg = site.intake;
 interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string }
 const { variant = "end", intake = false, id = `cso-${variant}`, place } = Astro.props;
 const brand = "602 Medicare";
-const pdf = "/guides/602medicare-medicare-cheat-sheet.pdf";
+const pdf = "/guides/602medicare-2027-medicare-guide.pdf";
 const phone = site.phone.display;
 const phoneHref = site.phone.href;
 ---
-<section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} data-place={place} id={id} aria-label="Free Medicare Cheat Sheet">
+<section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} data-place={place} id={id} aria-label="Free guide: Your 2027 Medicare Guide: What to Know Before You Turn 65">
   <div class="cso__card">
     <div class="cso__ask" data-cso-ask>
       <picture class="cso__coverwrap">
-        <source srcset="/guides/602-cheat-sheet-cover.webp" type="image/webp" />
-        <img class="cso__cover" src="/guides/602-cheat-sheet-cover.jpg" alt="Cover of The Medicare Cheat Sheet, 2027 edition, from 602 Medicare" width="480" height="619" loading="lazy" decoding="async" />
+        <source srcset="/guides/602-2027-medicare-guide-cover.webp" type="image/webp" />
+        <img class="cso__cover" src="/guides/602-2027-medicare-guide-cover.jpg" alt="Cover of Your 2027 Medicare Guide: What to Know Before You Turn 65, from 602 Medicare" width="480" height="619" loading="lazy" decoding="async" />
       </picture>
       <div class="cso__body">
-        <p class="cso__eyebrow"><span>Free</span> 2027 edition · 10-page PDF</p>
-        <h2 class="cso__h">{(variant === "inline" || place) ? <>Get the free Medicare <em>Cheat Sheet</em></> : <>Want the short version? Get the <em>Cheat Sheet</em></>}</h2>
-        <p class="cso__tag">The short, simple guide to Medicare decisions</p>
+        <p class="cso__eyebrow"><span>Free</span> Your 2027 Medicare Guide · 10-page PDF</p>
+        <h2 class="cso__h">Turning 65? Don't sign up for Medicare <em>until you read this.</em></h2>
+        <p class="cso__sub">Medicare gives you one 7-month window to enroll. If you miss it, a late penalty can be added to your premium for as long as you have Medicare. This free guide walks you through every deadline, every choice and every costly mistake, in plain English.</p>
         <ul class="cso__list">
-          <li>Key deadlines you can't miss</li>
-          <li>Medicare Advantage vs. Medigap, side by side</li>
-          <li>The penalties that can last for life</li>
-          {variant === "end" && <li>The hidden benefits many people miss</li>}
-          {variant === "end" && <li>How to fill the gaps in care, like at home</li>}
+          <li>The 3 deadlines that matter most when you turn 65</li>
+          <li>The one-time window to get a Medicare Supplement with no health questions, and what happens if you miss it</li>
+          <li>Advantage vs. Supplement, side by side</li>
+          {variant === "end" && <li>The 7 mistakes that cost new enrollees the most money</li>}
+          {variant === "end" && <li>Every 2027 cost and number on one page</li>}
         </ul>
         <form class="cso__form" data-cso-form novalidate>
           <div class="cso__row">
@@ -56,7 +56,8 @@ const phoneHref = site.phone.href;
           </div>
           <input type="text" name="hp" tabindex="-1" autocomplete="off" class="cso__hp" aria-hidden="true" />
           <p class="cso__err" data-cso-err hidden></p>
-          <button type="submit" class="cso__btn">Text me the cheat sheet →</button>
+          <button type="submit" class="cso__btn">Text me my free guide →</button>
+          <p class="cso__fine cso__promise">Free. No obligation. Written by Brian Penner, 22 years helping families through Medicare.</p>
           <p class="cso__fine">We'll text and email it to you right away. By tapping the button, I agree that {brand} and its licensed agents may contact me at the number above by phone call or text message (including by automated means) or by email about Medicare. Consent is not a condition of purchase. Message and data rates may apply. Reply STOP to opt out.</p>
         </form>
       </div>
@@ -72,8 +73,8 @@ const phoneHref = site.phone.href;
         </video>
       </div>
       <div class="cso__acts">
-        <a class="cso__btn" href={pdf} target="_blank" rel="noopener" data-cta="cheat-sheet-download">Open my cheat sheet (PDF)</a>
-        <a class="cso__btn cso__btn--alt" href="/book/?format=phone&topic=cheat-sheet" data-cso-book data-cta="cheat-sheet-book">Book a free call with Brian →</a>
+        <a class="cso__btn" href={pdf} target="_blank" rel="noopener" data-cta="cheat-sheet-download">Open my free guide (PDF)</a>
+        <a class="cso__btn cso__btn--alt" href="/book/?format=phone&topic=medicare-guide" data-cso-book data-cta="cheat-sheet-book">Book a free call with Brian →</a>
       </div>
       {intake && (
         <p class="cso__intake">Already know you need a new plan? <a href={intakeCfg.url} target="_blank" rel="noopener" data-cta="cheat-sheet-intake">Fill out my Medicare intake form</a> (your doctors, prescriptions and pharmacy) and I'll have options ready before we talk.</p>
@@ -120,6 +121,7 @@ const phoneHref = site.phone.href;
   .cso__err{margin:.2rem 0 .5rem;padding:.45rem .65rem;border-radius:6px;background:#fff;color:#b4232a;font-weight:700;font-size:.92rem}
   .cso__done .cso__h{font-size:clamp(1.35rem,2.6vw,1.7rem)}
   .cso__sub{margin:0 0 .9rem;color:#e6ebfa}
+  .cso__promise{font-weight:600;opacity:1;margin-top:.6rem}
   .cso__video{position:relative;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#000c3a;margin-bottom:.9rem}
   .cso__video video{width:100%;height:100%;display:block;object-fit:cover}
   .cso__acts{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
@@ -158,16 +160,16 @@ const phoneHref = site.phone.href;
         first: first, last: last, phone: phone, email: email,
         tool: 'cheat-sheet', site: location.hostname, page: location.pathname,
         source: 'Cheat Sheet — ' + location.hostname.replace(/^www\./, ''),
-        message: 'Requested the free Medicare Cheat Sheet on ' + location.pathname + ' (' + (root.dataset.place || (root.classList.contains('cso--inline') ? 'mid-article' : 'end of page')) + ')',
+        message: 'Requested Your 2027 Medicare Guide on ' + location.pathname + ' (' + (root.dataset.place || (root.classList.contains('cso--inline') ? 'mid-article' : 'end of page')) + ')',
         tags: ['web-cheat-sheet'], consent: 'true', hp: String(d.get('hp') || '')
       };
       fetch('/api/lead', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) })
         .then(function (r) { if (!r.ok) throw new Error('lead ' + r.status); return r.json().catch(function () { return {}; }); })
         .then(function () {
           var id = 'cso-' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-          try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Website cheat sheet' }, { eventID: 'lead-' + id }); } catch (x) {}
+          try { if (window.fbq) fbq('track', 'Lead', { content_name: 'Website 2027 Medicare Guide' }, { eventID: 'lead-' + id }); } catch (x) {}
           try { if (typeof window.__capi === 'function') window.__capi('Lead', 'lead-' + id, { email: email, phone: phone, first: first, last: last }, 'Website cheat sheet'); } catch (x) {}
-          var q = new URLSearchParams({ format: 'phone', topic: 'cheat-sheet', first_name: first, last_name: last, phone: phone });
+          var q = new URLSearchParams({ format: 'phone', topic: 'medicare-guide', first_name: first, last_name: last, phone: phone });
           if (email) q.set('email', email);
           root.querySelector('[data-cso-book]').href = '/book/?' + q.toString();
           if (!email) root.querySelector('[data-cso-em]').textContent = '';
