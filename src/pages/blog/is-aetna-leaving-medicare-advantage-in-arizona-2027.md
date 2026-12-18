@@ -106,6 +106,8 @@ In 2026 Aetna sold at least one general Medicare Advantage plan in six Arizona c
 
 For a Peoria household that is a second-home question, not a first-home one. If you spend summers in Prescott or Flagstaff and chose a plan partly because the same carrier was sold up there, the county you summer in now has fewer carriers than it did, and an Aetna plan bought in Maricopa was never a Yavapai or Coconino plan anyway — the plan is tied to the county of your permanent address, and routine care out of county runs on whatever the plan's out-of-network rules allow. [Which Arizona plans are ending for 2027](/blog/medicare-advantage-plans-ending-arizona-2027/) has the rural table, with Coconino down from six organizations to three and Yavapai from five to three.
 
+Among the carriers people ask about is [Devoted Health Medicare Advantage in Arizona for 2027](/blog/is-devoted-health-a-good-medicare-advantage-plan-arizona-2027/).
+
 ## If you were on Aetna Medicare Elite in Peoria
 
 The Elite PPO is the plan I am hearing about most, so take it as the worked example. You have the usual three doors, and in Peoria the first door has a particular order of checking.

@@ -57,6 +57,8 @@ If the employer was smaller, or the coverage was COBRA or a retiree plan, the ru
 
 **Form CMS-L564, Request for Employment Information.** You fill in Section A. Your employer fills in Section B, confirming when the group coverage started and when it ends or ended. If your coverage came through a spouse's job, it is the spouse's employer who signs. Medicare.gov's instruction is to fax or mail the completed form to your local Social Security office.
 
+You can [fill out CMS-40B and CMS-L564 online](/enroll-in-medicare/forms/) with our form helper.
+
 Section B is the slow part. Large employers often route it through a benefits vendor or an HR center in another state. Ask for it the week you give notice, not the week you leave.
 
 ## The timing rule: when Part B can start

@@ -56,6 +56,8 @@ I hear this question more in north Peoria than anywhere else I work. Households 
 
 Yes. Mayo Clinic in Phoenix and Scottsdale takes Original Medicare (Parts A and B), Part D drug plans and every Medicare Supplement policy. Medicare Advantage is the exception: Mayo says it does not accept Advantage plans it has no contract with, and that includes most individual HMO and PPO plans sold in Maricopa County.
 
+To see which plans most people here carry, read [Arizona's most-enrolled Medicare Advantage plans for 2027](/blog/what-are-the-most-popular-medicare-advantage-plans-in-arizona/).
+
 ## What Mayo Clinic accepts in Arizona, by type of coverage
 
 Mayo publishes its Medicare policy on its billing pages and repeats it to patients each year. In its own words, as reported when it went out of network with some Advantage plans for 2026, Mayo "participates in Traditional Medicare (Parts A, B, and D), and Medicare supplement plans" and is "out of network for most Medicare Advantage plans." Its insurance FAQ is blunter: it does not accept noncontracted Medicare Advantage plans.

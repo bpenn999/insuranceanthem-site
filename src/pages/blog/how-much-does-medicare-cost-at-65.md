@@ -77,6 +77,8 @@ The exceptions are real, though, and I see them more often in this part of the V
 
 Premium-free is not cost-free. A hospital stay still carries the Part A deductible of {{partA.deductible}} per benefit period, and a long one adds daily coinsurance of {{partA.days61to90}} from day 61. That exposure is what the next two sections are really about.
 
+State retirees should also price [ASRS health insurance at 65](/blog/what-happens-to-my-asrs-health-insurance-at-65/).
+
 ## Part B: the one bill almost nobody avoids
 
 Part B is doctors, outpatient care, labs and imaging, and it carries a premium for everyone: {{partB.premium}} a month in {{figYear}}, or {{partB.annual}} over the year. For a married couple both on Medicare, double it. There is a {{partB.deductible}} annual deductible, and after that Original Medicare pays 80 percent and leaves you {{partB.coinsurance}} with no annual ceiling.
@@ -97,6 +99,8 @@ This is the route where you keep Original Medicare and buy two private policies 
 **The supplement.** This is usually the largest line in the household's Medicare budget, and the one I cannot quote in a blog post, because it is not a single price. Supplement carriers in Arizona price by age, ZIP code, sex, tobacco use and their own rate history, and the same lettered plan can differ meaningfully from one carrier to the next even though the coverage is identical by federal law. What you get for that premium is the important part: on Plan G, your yearly exposure for Medicare-covered care is essentially the Part B deductible. [Plan G against Plan N](/blog/plan-g-vs-plan-n-arizona-which-should-i-choose/) is the decision most 65-year-olds on this route end up weighing.
 
 One timing fact changes the cost of this route more than any carrier does. Your six-month Medigap open enrollment starts the month Part B starts, and during it no carrier can decline you or charge more for your health. Arizona has no annual birthday-month do-over, so once that window closes, a supplement can require medical questions for the rest of your life. [When that window opens and closes](/blog/when-is-medicare-supplement-open-enrollment-arizona/) is worth reading before you file for Part B.
+
+If your birthday falls in the fall or winter, see [which window applies when you turn 65 during open enrollment](/blog/turning-65-during-medicare-open-enrollment/).
 
 ## Route two: a Maricopa County Advantage plan
 

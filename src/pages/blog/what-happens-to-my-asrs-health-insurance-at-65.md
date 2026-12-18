@@ -141,6 +141,8 @@ Both plans cover emergency and urgent care abroad at the same copays as at home,
 
 Some retirees look at the individual Medicare market at 65 instead: a Medicare Supplement with a drug plan, or an Advantage plan of their own. That is a legitimate choice. In Maricopa County there are dozens of individual Advantage plans, and your [Medigap open enrollment](/blog/when-is-medicare-supplement-open-enrollment-arizona/) at 65 is the one time you can buy any Supplement without health questions. But be clear about how the ASRS rules work before you go:
 
+Your sign-up timing runs on [your own 7-month window at 65](/blog/turning-65-during-medicare-open-enrollment/), not on open enrollment.
+
 1. **Joining another Medicare Advantage or Part D plan automatically takes you out of the ASRS plan.** The enrollment form says so in plain terms, because Medicare allows only one Advantage or drug plan at a time.
 2. **Getting back in is limited.** The guide says voluntarily dropping coverage is not a qualifying life event. After you leave, the next door back is the November open enrollment, for a January start.
 3. **The premium benefit is tied to ASRS coverage.** The guide describes it as paid to the insurer for ASRS health insurance, or to a former ASRS employer for that employer's non-subsidized plan. Don't assume it follows you to a plan you buy yourself. Ask ASRS first.

@@ -84,6 +84,8 @@ Two situations break the rule, and both are common.
 
 **You are married again.** While you are married to someone else, the former spouse's record is off the table for premium-free Part A. Your current spouse's record takes its place once you have been married a year, which I cover in [Can my spouse get Medicare when I turn 65?](/blog/can-my-spouse-get-medicare-when-i-turn-65/). If neither works and the later marriage ends, the earlier one can count again, because the test is whether you are married now.
 
+Widowed rather than divorced? See [what happens to Medicare when a spouse dies](/blog/what-happens-to-my-medicare-when-my-spouse-dies/).
+
 ## Widowed, or your former spouse has died
 
 Survivors get a more generous version of the rule:

@@ -121,6 +121,8 @@ The Happy Valley Road and Lake Pleasant Parkway corridor in 85383 has a lot of p
 
 The conversation is almost always the same. The person is not sure whether their coverage is "employer coverage", and the answer depends on facts they have never needed before: the headcount over 20 calendar weeks, last year's net earnings from the business, and whether their spouse's plan was available. Get those three facts first, and the Medicare decision usually follows. More on the area is on the [Peoria service-area page](/service-area/peoria-az/).
 
+If your coverage comes from a spouse's job, read [Medicare at 65 when you are on your spouse's plan](/blog/do-i-need-medicare-at-65-if-im-on-my-spouses-insurance/).
+
 ## What to do before your 65th birthday month
 
 1. **Name your coverage.** Is it a policy you bought yourself, your own company's group plan, or your spouse's employer plan?

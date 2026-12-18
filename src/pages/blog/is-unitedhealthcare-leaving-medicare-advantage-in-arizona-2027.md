@@ -95,6 +95,8 @@ Three things to read off that table.
 
 **The caps moved, and the biggest plan moved most.** AZ-002P is the single largest AARP plan in the county, with nearly 40,000 Maricopa members, and it keeps the $0 premium while its in-network cap goes from $2,900 to $3,500. Extras AZ-5 goes from $4,200 to $5,400, a $1,200 move. Essentials AZ-2 is the one that held. The Part D deductible on all four rises from $440 to $685, which on a plan that is "$0 a month" is where the year's cost actually shows up for anyone on a brand-name drug. That is the 33 percent Healthcare Dive measured across the whole book, arriving in Peoria mailboxes.
 
+Travelers should also compare [worldwide emergency coverage in 2027 Medicare Advantage plans](/blog/medicare-advantage-worldwide-emergency-coverage-arizona-2027/).
+
 **The two ended plans are small and rural.** Access AZ-15 was the $295-a-month PPO with a $3,000 cap sold in the twelve counties outside Maricopa, Pima and Pinal — 301 members statewide. CareFlex AZ-17 had 426 across Pima, Graham and Santa Cruz. Those members have the full non-renewal rights described below. Everyone else in the rural counties keeps AZ-0010 at $0 and AZ-0008 at $64, both with a cap now at $7,150, and the Patriot No Rx PPO.
 
 ## If you are on an AARP plan in Peoria: read the notice, not the headlines
@@ -144,5 +146,7 @@ For Access AZ-15 or CareFlex AZ-17 members, and for the Peoria household with a 
 ## If you would rather have someone check it for you
 
 Bring the notice, your cards and the pill bottles, and I will run your doctor list against the 2027 AARP network and everyone else's in your ZIP, and put the new deductible against your own prescriptions, so the decision is arithmetic rather than a headline. It takes about half an hour and there is no charge for the conversation. I am independent, so the answer can be the plan you are on, another on the county list, or none of them.
+
+If Mayo Clinic is on your list, check [whether Mayo Clinic accepts Medicare Advantage](/blog/does-mayo-clinic-arizona-accept-medicare-advantage/) before you choose a replacement.
 
 I work with people across [Peoria](/service-area/peoria-az/) and on the [Glendale](/service-area/glendale-az/) side of the seam, where many of the same specialists are. The office is in Anthem, roughly 25 minutes from north Peoria out the Carefree Highway and down Lake Pleasant Parkway, and most of this gets done by phone. Call **(602) 844-6002** or [book a time](/book/) — and if you call or text, that is your consent for me to reply the same way.

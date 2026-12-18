@@ -145,6 +145,8 @@ Peoria runs nearly thirty miles north to south, and this comparison lands differ
 
 Your **Medigap open enrollment period** is six months long, starts the first month you are 65 or older and enrolled in Part B, and happens once. Inside it, no carrier can refuse you or price you for your health, and you can pick any letter. Outside it, in Arizona, changing from G to N or from N to G is a new application with health questions, and the carrier can decline.
 
+Timing matters as much as the letter; here is [when to apply for a Medicare Supplement in Arizona](/blog/how-early-can-i-apply-for-a-medicare-supplement-plan/).
+
 Three details make this sharper than people expect:
 
 1. **Arizona has no birthday rule.** A handful of states let you move to a plan with equal or lesser benefits each year around your birthday with no underwriting. Arizona does not, and a rule from California or Oregon does not travel with you. Do not let a neighbor's experience from another state set your expectations here.

@@ -43,6 +43,8 @@ I see this most in north Peoria, and for an unremarkable reason: a lot of the ho
 
 Medicare lets you delay Part B without a penalty for one reason only: you or your spouse are *actively working* and covered by that employer's group health plan. Medicare.gov's own working-past-65 page says it in one sentence: you can delay Part B without a penalty until you or your spouse stop working or lose that coverage.
 
+Covered through a working spouse instead? See [whether you need Medicare at 65 on a spouse's insurance](/blog/do-i-need-medicare-at-65-if-im-on-my-spouses-insurance/).
+
 COBRA fails that test by definition. It is continuation coverage you buy after the job ends, which is the moment the "current employment" protection stops. The same page then says the part that catches people: the Special Enrollment Period starts when you stop working or lose the insurance, *even if you choose COBRA or other coverage that is not Medicare*. The eight months run from the job, not from the COBRA.
 
 So the two situations look like this:
@@ -133,6 +135,8 @@ The order of payment is the reason none of the above is optional.
 - **You have Medicare because of End-Stage Renal Disease:** COBRA pays first for a coordination period of up to 30 months, then the order flips.
 
 That second case is rare. The first is everyone else, and it is why a COBRA plan is not a substitute for Part B even on the days it looks like one. Your [Medicare Supplement](/medicare-supplement/) or Advantage decision is downstream of this too: both assume Part A and Part B are in place, and the six-month Medigap open enrollment that gives you a policy without health questions starts the month your Part B begins. Arizona has no birthday rule and no annual re-opening of that window, so delaying Part B to ride out COBRA also delays the one period in which a supplement is yours for the asking. For the seasonal households in Trilogy at Vistancia who are gone four months a year, that window is usually the most valuable thing on the calendar, and it is tied to the Part B date, not the COBRA date.
+
+Leaving employer coverage later means filing [the two Medicare forms for leaving employer coverage](/enroll-in-medicare/forms/).
 
 ## Part D: the one place COBRA can count
 

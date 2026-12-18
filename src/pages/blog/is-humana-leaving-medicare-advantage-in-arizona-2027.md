@@ -60,6 +60,8 @@ I am writing this for Peoria, and for north Peoria in particular, because Humana
 
 Humana told investors on July 29 that its 2027 bids include plan and market exits affecting about 600,000 members, roughly 8% of its 7.2 million Medicare Advantage members. Its chief financial officer, Celeste Mellet, described the approach as cutting the lower tail of profitability and returns rather than thinning benefits evenly across every plan, in service of a sustainable pre-tax margin of at least 3% by 2028. The carrier has said most of the affected plans are rated 3.5 stars or lower, that it expects to move about 40% of those members into other Humana plans, which is the share it kept after its 2025 exits, and that it is not publishing a list: the notice is the letter, dated October 2, to the members concerned. For comparison, its 2026 exits took it out of three states and 194 counties.
 
+For a sense of what your neighbors chose, see [the 10 most popular Medicare Advantage plans in Arizona](/blog/what-are-the-most-popular-medicare-advantage-plans-in-arizona/).
+
 Set against the rest of the industry this is a middle-sized pullback. Healthcare Dive's analysis of the CMS landscape file, published September 29, has Centene departing 344 counties, the most of any carrier, and has Humana *adding* 39 counties for 2027 even as it culls plans elsewhere. None of this is a judgment on the plans or the people in them. A carrier redrawing its map is a business decision made across the country, and in Arizona the map did not move.
 
 ## Plan by plan: Humana in Maricopa County, 2026 against 2027
@@ -133,6 +135,8 @@ All three continue, so members get an Annual Notice of Change and can change dru
 Humana's Arizona footprint outside the Valley is unchanged too: the same number of Humana general plans in every one of the fifteen counties it sold in this year, from four in Apache and Cochise to nine in Mohave and Yavapai. What moved there is caps. The Gold Plus HMO sold in Yavapai goes from $4,900 to $5,999, the Mohave one from $4,900 to $5,400, and the HumanaChoice PPO sold in Mohave, Navajo, Santa Cruz and Yavapai from $5,450 to $5,999.
 
 That matters to a specific kind of Peoria household: the one with a summer place in Prescott, Flagstaff or Lake Havasu. A Maricopa plan was never a Yavapai or Mohave plan, since Advantage plans are tied to the county of your permanent address, but a Humana PPO's out-of-network benefit is often the reason a traveling household chose it, and the out-of-network cap on a PPO is a separate, higher number from the in-network one in the table above. If the months away are the real driver, that is the supplement conversation again, underwriting and all. [Which Arizona plans are ending for 2027](/blog/medicare-advantage-plans-ending-arizona-2027/) has the full rural table for the carriers that did leave counties, and the [Aetna](/blog/is-aetna-leaving-medicare-advantage-in-arizona-2027/), [Wellcare](/blog/is-wellcare-leaving-medicare-advantage-in-arizona-2027/) and [UnitedHealthcare](/blog/is-unitedhealthcare-leaving-medicare-advantage-in-arizona-2027/) pictures are each written up the same way as this one.
+
+Network matters more than premium for some households; see [Mayo Clinic Arizona and Medicare Advantage plans](/blog/does-mayo-clinic-arizona-accept-medicare-advantage/).
 
 ## The dates
 

@@ -136,6 +136,8 @@ So the realistic version is this. If you are healthy and want to move from one s
 
 A move out of your plan's service area opens its own Special Enrollment Period. Moving from Peoria to Prescott, for instance, takes you from Maricopa to Yavapai County and into a much shorter plan list. A move within the Valley usually leaves you in the same county and the same plans, so it does not count. Spending the winter here while your Advantage plan is based in another state is not a move either. If that is your situation, [do I have to change my Medicare plan if I move to Arizona?](/blog/do-i-have-to-change-my-medicare-if-i-move-to-arizona/) is the place to start. People who qualify for Extra Help also have more frequent chances to change drug plans during the year. The full list of special periods is on Medicare.gov's Special Enrollment Periods page, and the [enrollment periods explainer](/learn/medicare-enrollment-periods/) puts them all on one calendar.
 
+New to Medicare this winter? The rules differ if you are [turning 65 during Medicare open enrollment](/blog/turning-65-during-medicare-open-enrollment/).
+
 ## Four weeks left: what to settle before December 7
 
 1. **Work out which row of the table is yours.** If it is the supplement-and-drug-plan row, December 7 is your only routine deadline for the year.

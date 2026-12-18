@@ -43,6 +43,8 @@ The reason it matters right now is the calendar. If you retired in 2026, the let
 
 IRMAA — the income-related monthly adjustment amount — is the extra Medicare charges above the standard premium when your income is over a line. For {{figYear}} the line is {{irmaa.singleStart}} of modified adjusted gross income for a single filer and {{irmaa.jointStart}} for a couple filing jointly. Cross it by a dollar and the Part B premium goes from {{partB.premium}} to {{irmaa.t1.partB}} a month, and Part D picks up its own surcharge of {{irmaa.t1.partD}} on top. Both are per person, so a married couple pays it twice. If you want the full mechanics, [IRMAA explained](/learn/irmaa-explained/) covers the brackets and the cliff.
 
+A common follow-up: [do you pay IRMAA with Medicare Advantage](/blog/do-you-pay-irmaa-with-a-medicare-advantage-plan/)? Yes, on the Part B and Part D portions.
+
 The part that catches retirees is the lookback. Social Security does not ask what you earn now. It takes the most recent tax return the IRS has processed — normally the one from two years earlier — and uses that. Your {{figYear}} premium was set from your {{irmaaTaxYear}} return. The 2027 premium, announced in a letter that usually lands in late November or December, will be set from your 2025 return.
 
 So picture someone who worked all of 2025, retired in the spring of 2026, and now lives on Social Security and a modest draw from an IRA. Their 2025 return shows a full salary. Their 2027 Medicare premium will be priced as though they still earned it. And 2028 is set from the 2026 return — the one with a quarter of a salary and the payout of unused leave in it — which can hold them over the line for a second year. Up to two years of surcharge on income that stopped.
@@ -63,6 +65,8 @@ Social Security will recalculate only for a **life-changing event**, and it list
 8. An employer settlement payment because the employer closed or went bankrupt
 
 Retirement is number four. So is a spouse retiring, which matters for a couple where one income stopped and the other did not — the household return still dropped, and that is the number Social Security prices from. Going from full time to part time, or from running a business to consulting a few days a month, is number five. Selling a business outright is a work stoppage as well.
+
+Death of a spouse is another qualifying event; see [Medicare after the death of a spouse](/blog/what-happens-to-my-medicare-when-my-spouse-dies/).
 
 What is **not** on the list matters just as much. A big year followed by an ordinary one does not qualify. Neither does a [Roth conversion](/blog/does-a-roth-conversion-affect-medicare-premiums/), a [home sale](/blog/does-selling-my-house-affect-medicare-premiums/), or a capital gain you took to fund the move to Arizona. Those surcharges are generally paid for the one year they apply and then they go away. The exception is when a genuine event happened in the same window — you retired *and* sold the house — because then you file for the retirement and the income estimate you give covers the whole picture.
 

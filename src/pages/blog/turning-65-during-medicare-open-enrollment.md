@@ -50,6 +50,8 @@ Two different federal rules are running at once this fall.
 
 For someone new to Medicare, the plan-choice window has its own name too: the **Initial Coverage Election Period**. Under [42 CFR §422.62](https://www.law.cornell.edu/cfr/text/42/422.62) it begins three months before the month you have both Part A and Part B. For most people that is the same day the IEP opens. It does not close on December 7.
 
+A different set of rules applies to [Medicare at 65 when you are already on disability](/blog/what-happens-to-medicare-at-65-if-on-disability/).
+
 Want the dates worked out for one birthday month? Here is [turning 65 in March 2027: when to sign up for Medicare](/blog/turning-65-in-march-2027-when-to-sign-up-for-medicare/).
 
 So the plain answer for a January birthday: you are not "using open enrollment." You are using your own window, which happens to sit on top of it.
@@ -93,6 +95,8 @@ New enrollees get more room than they usually realize, with one important except
 **If you miss your IEP entirely,** the General Enrollment Period runs January 1 to March 31 each year, with Part B starting the month after you sign up. The late-enrollment penalty can follow you for life, though, so this is a backstop, not a plan.
 
 **The Medicare Supplement window is the one that does not come back.** Your six-month Medigap Open Enrollment starts the month your Part B starts and you are 65. During those six months, an Arizona insurer has to sell you any Medigap plan it offers, without health questions. For a January 2027 start it runs through June 30, 2027. Arizona has **no birthday rule** and no annual Medigap switching right, so after June 30 a move into Plan G or Plan N usually means medical underwriting. ([More on Arizona's Medigap rules.](/blog/when-is-medicare-supplement-open-enrollment-arizona/)) If you are leaning toward a Supplement, or even unsure, make that decision inside the six months.
+
+If a supplement is the plan, read about [applying for a Medicare Supplement before Part B starts](/blog/how-early-can-i-apply-for-a-medicare-supplement-plan/).
 
 ## The north Peoria angle: where your doctors are
 

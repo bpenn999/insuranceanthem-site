@@ -60,6 +60,8 @@ The VA's CHAMPVA Guidebook puts the instructions plainly: enroll in Medicare abo
 
 Almost everyone reading this falls in the last row. The earlier rows exist because CHAMPVA did not cover anyone over 65 until October 2001, and people who were already 65 then were grandfathered.
 
+Already on Medicare because of disability? See [what changes at 65 if you already have Medicare through disability](/blog/what-happens-to-medicare-at-65-if-on-disability/).
+
 <div class="table-scroll">
 <table>
   <caption class="sr-only">Whether Medicare Part B is required to keep CHAMPVA, from the VA CHAMPVA Guidebook</caption>

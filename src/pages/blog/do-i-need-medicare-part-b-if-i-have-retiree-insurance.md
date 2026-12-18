@@ -55,6 +55,8 @@ Secondary. Medicare.gov's who-pays-first rules put it in one line for a retired 
 
 Paying second has a practical meaning. On a doctor's bill, Part B normally pays 80% of the approved amount after the {{partB.deductible}} annual deductible, and the retiree plan works on what is left. If you never enrolled in Part B, there is no first payment for the plan to follow. Medicare.gov's wording is that retiree coverage "might not pay your medical costs during any period when you were eligible for Medicare" and did not sign up, and that you may need both Part A and Part B to get full benefits from the plan.
 
+Arizona State Retirement System members have their own rules: [ASRS retiree health insurance and Medicare](/blog/what-happens-to-my-asrs-health-insurance-at-65/).
+
 So the usual outcome of skipping Part B is not that the retiree plan quietly steps up and pays everything. It is that the plan pays its 20% and you are handed the other 80%.
 
 ## What does skipping Part B cost if I guess wrong?
@@ -62,6 +64,8 @@ So the usual outcome of skipping Part B is not that the retiree plan quietly ste
 Two things, and the second lasts longer than the first.
 
 **A gap.** There is no Special Enrollment Period for someone who simply had a retiree plan. If you pass your seven-month [Initial Enrollment Period](/tools/enrollment-timeline/) without enrolling, the next door is the General Enrollment Period, January 1 through March 31, with Part B starting the month after you sign up. Someone who realizes the mistake in May is looking at most of a year with a plan that is paying second to coverage that does not exist.
+
+When you sign up for Part B after leaving job coverage, you will need [Medicare forms CMS-40B and CMS-L564](/enroll-in-medicare/forms/).
 
 **A permanent surcharge.** The Part B late-enrollment penalty is 10% of the standard premium for each full 12 months you were eligible and not enrolled. Two years late is 20% more, and it stays on the premium for as long as you have Part B. It is also recalculated each year against the new standard premium, so it grows with it. The mechanics, and the separate Part D penalty, are laid out in the [late-enrollment penalties explainer](/learn/late-enrollment-penalties/).
 

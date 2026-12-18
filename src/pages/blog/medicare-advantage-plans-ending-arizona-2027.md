@@ -62,6 +62,8 @@ The headline from CMS is the opposite of alarming: Arizona has 148 Medicare Adva
 
 A "general" plan here means an ordinary Medicare Advantage plan — not a Special Needs Plan for people with Medicaid, a chronic condition or an institutional stay. These eight were on the Maricopa County shelf in 2026 and are absent from the entire 2027 file, in every county and every state:
 
+Living with diabetes or a heart condition? Look at [2027 diabetes C-SNP plans in Arizona](/blog/what-is-a-c-snp-medicare-plan-arizona-2027/) as well.
+
 <div class="table-scroll">
 <table>
   <caption class="sr-only">Maricopa County Medicare Advantage plans sold in 2026 that are not offered anywhere for 2027, from the CMS landscape files</caption>
@@ -162,6 +164,8 @@ The **non-renewal notice** comes only from a plan that is ending. Federal rules 
 3. **Original Medicare plus a drug plan, no supplement.** Lowest premium, no network, no annual cap on your 20% share. Price it against your own health before accepting it.
 
 If December 7 passes, a discontinued plan gives you a **Special Enrollment Period from December 8 through February 28, 2027** to join another Advantage plan. The catch is the start date: a plan chosen by December 31 starts January 1, but a plan chosen in January starts February 1, and you spend January in Original Medicare — with no drug coverage if your old plan had Part D. [Special Enrollment Periods](/learn/special-enrollment-periods/) explains the clock; treat this one as a safety net.
+
+Considering a newer carrier? See [Devoted Health's 2027 plans and star ratings in Arizona](/blog/is-devoted-health-a-good-medicare-advantage-plan-arizona-2027/).
 
 ## The numbers that do not change with your plan
 

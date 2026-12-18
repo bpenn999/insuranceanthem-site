@@ -52,6 +52,8 @@ Maricopa County, home to about half of Arizona's Medicare Advantage members, has
 
 CMS publishes a file every month that counts members by contract, plan and county. The September 2026 file is the latest one taken before this year's enrollment period opened, and it is the source of every member count below. The ranking covers general Medicare Advantage plans sold to individuals. It leaves out employer retiree plans, which you cannot join on your own, and special needs plans, which require a qualifying condition, Medicaid or a nursing-home stay.
 
+Special needs plans are counted separately; here is [what a C-SNP is and who qualifies in Arizona](/blog/what-is-a-c-snp-medicare-plan-arizona-2027/).
+
 <div class="table-scroll">
 <table>
   <caption class="sr-only">The ten general Medicare Advantage plans with the most members in Maricopa County, Arizona, September 2026</caption>
@@ -119,6 +121,8 @@ If both groups of members stay put, the renamed HealthSpring Preferred would hol
 A plan gets large in Maricopa County for understandable reasons. It has been sold here a long time, it has a $0 premium, it is an HMO with a big local network, and a neighbor or a television advertisement recommended it. None of those tells you whether it suits you, and three things decide that.
 
 **Your doctors.** Nine of the ten largest plans are HMOs or HMO-POS plans, and about 88% of general Medicare Advantage members in the county are in one. An HMO works well when your doctors are in it, and poorly when they are not. North Peoria makes this sharper than most of the Valley. A household in 85383 often has its primary care near Lake Pleasant Parkway and its specialists down at Arrowhead or over in Sun City, and the Peoria–Glendale–Sun City seam is exactly where network lists start to differ. Check every doctor by name in each plan's 2027 directory, and if the plan matters enough, call the office. The [Peoria service-area page](/service-area/peoria-az/) and the [Glendale page](/service-area/glendale-az/) have the local detail.
+
+Popular does not mean accepted everywhere: [does Mayo Clinic take Medicare Advantage](/blog/does-mayo-clinic-arizona-accept-medicare-advantage/)? For most plans, no.
 
 **Your prescriptions.** With every large plan raising its deductible, a drug list run through Plan Finder for 2027 is the only honest comparison. A plan that cost the least for your prescriptions in 2026 may not be in 2027.
 

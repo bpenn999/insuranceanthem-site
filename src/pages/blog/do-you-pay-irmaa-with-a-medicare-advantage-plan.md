@@ -52,6 +52,8 @@ I hear the opposite assumption every fall in north Peoria. A couple in Vistancia
 
 Yes. In {{figYear}} a Medicare Advantage member whose {{irmaaTaxYear}} income passed {{irmaa.singleStart}} single or {{irmaa.jointStart}} joint pays a Part B total of {{irmaa.t1.partB}} to {{irmaa.t5.partB}} a month instead of {{partB.premium}}, plus {{irmaa.t1.partD}} to {{irmaa.t5.partD}} a month on top of the plan's drug premium. Social Security sets and bills IRMAA; the Advantage plan has no say in it.
 
+IRMAA payers were one of the groups covered in [who was left out of the $90 Medicare rebate](/blog/why-didnt-i-get-the-90-medicare-rebate/).
+
 Those surcharges are part of your Medicare premiums at tax time too; see [are Medicare premiums tax deductible in Arizona?](/blog/are-medicare-premiums-tax-deductible-arizona/)
 
 ## Which IRMAA charge follows which kind of coverage

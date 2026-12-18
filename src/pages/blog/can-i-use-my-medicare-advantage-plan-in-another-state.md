@@ -45,6 +45,8 @@ Three different things are going on, and it helps to separate them.
 
 **Emergency and urgent care travels.** This one is federal and it is not optional. A Medicare Advantage plan has to cover emergency care and urgently needed care anywhere in the United States, at your in-network cost sharing, whether or not the hospital is in the plan's network. Nobody has to talk you into an ambulance.
 
+Traveling outside the country is a different question: check [whether your Medicare Advantage plan covers emergencies abroad](/blog/medicare-advantage-worldwide-emergency-coverage-arizona-2027/).
+
 **Routine care depends on the plan type.** A follow-up with a cardiologist, an infusion, a scheduled scan, physical therapy after a knee — that is routine, and it is where the network rules apply:
 
 - **HMO.** Generally no coverage out of network except emergency and urgent care. Care you schedule somewhere else is usually yours to pay for in full.

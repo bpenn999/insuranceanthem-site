@@ -107,7 +107,11 @@ Two separate surcharges, two separate triggers:
 
 Choosing an Advantage plan does not make either one go away. According to CMS's 2027 plan landscape files, 67 of the 85 Medicare Advantage plans with drug coverage offered in Maricopa County for 2027 carry a $0 premium, counting special needs plans (39 of the 45 general plans). A higher-income Peoria household on one of them still pays the Part B surcharge and, if the plan includes drugs, the Part D surcharge. A Part B giveback plan reduces the standard premium only. It never touches the income-related part.
 
+Choosing an Advantage plan does not change this; see [whether you pay IRMAA with a Medicare Advantage plan](/blog/do-you-pay-irmaa-with-a-medicare-advantage-plan/).
+
 Surcharges are per person. A married couple filing jointly is measured against the joint threshold, and each spouse who has Medicare pays their own surcharge. A younger spouse who is not on Medicare yet pays nothing until they enroll.
+
+Filing status matters too: read [how a spouse's death changes IRMAA](/blog/what-happens-to-my-medicare-when-my-spouse-dies/).
 
 ## If your income has already dropped: you can ask in year one
 
@@ -116,6 +120,8 @@ There is a myth that new enrollees have to sit through their first year of IRMAA
 What does not qualify on its own: a home sale, a Roth conversion, or a one-time capital gain that simply will not repeat. Those are real income in the year they happened, and the surcharge for that year usually stands.
 
 The mechanics of the form, the eight events and the evidence are in [how do I appeal IRMAA after retirement](/blog/how-do-i-appeal-irmaa-after-retirement/). For the brackets themselves, see [IRMAA explained](/learn/irmaa-explained/), and the [IRMAA estimator](/tools/irmaa-estimator/) will show which tier a given income lands in.
+
+Income also decided [the $90 Medicare rebate and who received it](/blog/why-didnt-i-get-the-90-medicare-rebate/).
 
 ## Turning 65 in 2028? Your year closes December 31
 

@@ -64,6 +64,8 @@ Social Security withholds the Part B premium first, then any Part D surcharge, t
 
 The "change" column compares the same tier in both years, which is the right comparison only if your income stayed in the same band. Joint filers double the first four lines (the surcharge starts above {{irmaa.jointStart}}) and the top band begins at {{irmaa.topJoint}}. The thresholds themselves rose about 2.75% for {{figYear}}: the first one moved from $109,000 to {{irmaa.singleStart}} single and from $218,000 to {{irmaa.jointStart}} joint.
 
+The surcharge follows you into any plan type, as we explain in [IRMAA and Medicare Advantage](/blog/do-you-pay-irmaa-with-a-medicare-advantage-plan/).
+
 ## The same numbers for a married couple, over a year
 
 Everything above is per person, and a couple on Medicare pays it twice. Here is what the {{figYear}} increase adds up to across twelve months for two people who stay in the same tier, Part B and the Part D surcharge together. I worked these out from the two CMS fact sheets; I have not seen them published this way, and they are the number couples actually ask me for.
@@ -90,6 +92,8 @@ So a couple at the top pays about four times the standard couple's increase, and
 ## Who the "hold harmless" rule protects, and who it leaves out
 
 Section 1839(f) of the Social Security Act says a rise in the standard Part B premium cannot push a person's net Social Security payment below what it was the year before. If someone's cost-of-living raise in dollars is smaller than the premium increase, their premium goes up only by the size of the raise. For {{figYear}}, with the raise Social Security announced in October, that will rarely bind: $6.50 is small next to almost any benefit's adjustment. For most people the January deposit will simply be larger than December's.
+
+Expecting money back instead? See [why some people did not get the $90 Medicare rebate](/blog/why-didnt-i-get-the-90-medicare-rebate/).
 
 The protection has three gaps, and they matter here:
 
