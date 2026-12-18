@@ -100,7 +100,7 @@ This is the route where you keep Original Medicare and buy two private policies 
 
 One timing fact changes the cost of this route more than any carrier does. Your six-month Medigap open enrollment starts the month Part B starts, and during it no carrier can decline you or charge more for your health. Arizona has no annual birthday-month do-over, so once that window closes, a supplement can require medical questions for the rest of your life. [When that window opens and closes](/blog/when-is-medicare-supplement-open-enrollment-arizona/) is worth reading before you file for Part B.
 
-If your birthday falls in the fall or winter, see [which window applies when you turn 65 during open enrollment](/blog/turning-65-during-medicare-open-enrollment/).
+If your birthday falls in the fall or winter, see which window applies when you [turn 65 during open enrollment](/blog/turning-65-during-medicare-open-enrollment/).
 
 ## Route two: a Maricopa County Advantage plan
 

@@ -93,7 +93,7 @@ So a couple at the top pays about four times the standard couple's increase, and
 
 Section 1839(f) of the Social Security Act says a rise in the standard Part B premium cannot push a person's net Social Security payment below what it was the year before. If someone's cost-of-living raise in dollars is smaller than the premium increase, their premium goes up only by the size of the raise. For {{figYear}}, with the raise Social Security announced in October, that will rarely bind: $6.50 is small next to almost any benefit's adjustment. For most people the January deposit will simply be larger than December's.
 
-Expecting money back instead? See [why some people did not get the $90 Medicare rebate](/blog/why-didnt-i-get-the-90-medicare-rebate/).
+Expecting money back instead? See why some people [did not get the $90 Medicare rebate](/blog/why-didnt-i-get-the-90-medicare-rebate/).
 
 The protection has three gaps, and they matter here:
 
