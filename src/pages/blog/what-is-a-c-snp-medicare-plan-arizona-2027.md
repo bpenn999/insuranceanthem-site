@@ -6,7 +6,7 @@ description: 'A C-SNP is a Medicare Advantage plan for one chronic condition. Ar
 summary: 'While the ordinary Medicare Advantage shelf in Maricopa County shrank by a plan for 2027, the chronic-condition shelf grew from 20 plans to 25. Here is what a C-SNP is, which diagnoses the Valley plans actually accept, the two that ended, the enrollment rule that lets you join outside the fall window, and how a Peoria household with diabetes, heart disease or kidney disease should weigh one against a Medicare Supplement.'
 category: Medicare Advantage
 publishedAt: 2026-10-13
-updatedAt: 2026-12-14
+updatedAt: 2026-12-26
 readMinutes: 9
 image: /blog/what-is-a-c-snp-medicare-plan-arizona-2027-photo.jpg
 imageAlt: 'A gray-bearded man and a woman in a pink headscarf laugh over a plate of fresh greens in a bright kitchen with oranges on the counter.'
@@ -28,7 +28,7 @@ faqs:
   - q: Is a C-SNP based on income?
     a: No. That is the dual-eligible plan, the D-SNP, which requires Medicaid. A C-SNP asks about your diagnosis, your Medicare Parts A and B, and your county. A retired couple in Vistancia with a pension and investment income qualifies on exactly the same terms as anyone else with the condition.
   - q: What happens if my C-SNP is discontinued for 2027?
-    a: Your coverage under that plan ends December 31, 2026 and your Medicare continues. You can pick a new plan through February 28, 2027, and because the plan left Medicare you also have a guaranteed right to buy a Medicare Supplement Plan A, B, D, G, K or L with no health questions from November 1, 2026 through March 4, 2027. Two Maricopa County chronic-condition plans are in that position, SCAN Strive and Aetna Medicare Prime Chronic Care.
+    a: Your coverage under that plan ends December 31, 2026 and your Medicare continues. You can pick a new plan through February 28, 2027, and because the plan left Medicare you also have a guaranteed right to buy a Medicare Supplement Plan A, B, D, G, K or L with no health questions from November 1, 2026 through March 4, 2027. In Maricopa County that is Aetna Medicare Prime Chronic Care. SCAN Strive is not in that position. CMS's 2027 crosswalk merges it into SCAN Balance, so its members are moved automatically and have the January 1 to March 31 window if they want to change.
 sources:
   - label: 'CMS — CY2027 Medicare Advantage / Part D Landscape file (Arizona rows, SNP type "Chronic or Disabling Condition")'
     url: https://www.cms.gov/files/zip/cy2027-landscape-202609-1.zip
@@ -113,9 +113,9 @@ Four things stand out.
 
 **Ratings are by contract and are not a measure of your own doctors.** They range from 2.5 to 4.5 here. [What the 2027 Star Ratings do and do not tell you](/blog/are-there-any-5-star-medicare-advantage-plans-in-arizona-2027/) has the detail.
 
-## The two that ended, and the seven that are new
+## The one that ended, the one that merged, and the seven that are new
 
-Two chronic-condition plans sold in Maricopa County this year are absent from the entire {{nextYear}} file: **SCAN Strive (HMO C-SNP), H1822-006**, and **Aetna Medicare Prime Chronic Care (HMO C-SNP), H3931-188**. Members of either should have a non-renewal letter dated October 2.
+Two chronic-condition plan numbers sold in Maricopa County this year are absent from the entire {{nextYear}} file, and they are not in the same position. **Aetna Medicare Prime Chronic Care (HMO C-SNP), H3931-188**, is a terminated plan in CMS's 2027 crosswalk, and its members should have a non-renewal letter dated October 2. **SCAN Strive (HMO C-SNP), H1822-006**, about 1,000 Maricopa members in September, is a consolidated renewal into **SCAN Balance (HMO C-SNP), H1822-002**, which keeps a $2,000 cap and a $0 premium for {{nextYear}}. Strive members are moved automatically and got an Annual Notice of Change, not a non-renewal letter. (Corrected December 26, 2026; an earlier version listed Strive as ended.)
 
 Aetna has a new plan with a similar name, Aetna Medicare Chronic Care (HMO C-SNP), on a different contract, H8332-010. Whether a member is moved into it automatically or has to choose is stated in the letter and nowhere else. A shared name does not mean a shared network or drug list, so check both before letting anything happen by default. The [week-by-week plan for a discontinued plan](/blog/medicare-advantage-plan-discontinued-what-to-do-peoria-az-2027/) covers the dates.
 

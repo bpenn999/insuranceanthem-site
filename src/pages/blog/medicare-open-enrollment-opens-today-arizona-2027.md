@@ -6,6 +6,7 @@ description: 'Medicare open enrollment opened today, October 15, and runs to Dec
 summary: 'Enrollment for 2027 opened this morning across Maricopa and Yavapai counties. For most Peoria households the job this week is short: find two letters, write down two lists, and decide whether you have a reason to move at all. For anyone whose plan is one of the eight ending in Maricopa County, today is the first day the fix can be made.'
 category: Enrollment
 publishedAt: 2026-10-15
+updatedAt: 2026-12-26
 readMinutes: 8
 image: /blog/medicare-open-enrollment-opens-today-arizona-2027-v2-photo.jpg
 imageAlt: 'A hand circles a date on a paper calendar with a red marker.'
@@ -60,13 +61,13 @@ Arizona as a whole is not losing Medicare Advantage. CMS's state fact sheet coun
     <tr><td>Aetna Medicare Signature Extra</td><td>H3931-129</td></tr>
     <tr><td>Wellcare Giveback</td><td>H0351-064</td></tr>
     <tr><td>Wellcare Simple Value</td><td>H0351-065</td></tr>
-    <tr><td>HealthSpring Preferred</td><td>H0354-001</td></tr>
+    <tr><td>HealthSpring Preferred (merged into H0354-028, see note)</td><td>H0354-001</td></tr>
     <tr><td>eternalHealth Grand Give Back</td><td>H3551-002</td></tr>
   </tbody>
 </table>
 </div>
 
-<p class="table-source">Source: CMS CY2026 and CY2027 Medicare Advantage landscape files, compared by contract and plan ID. Your own letter is the final word.</p>
+<p class="table-source">Source: CMS CY2026 and CY2027 Medicare Advantage landscape files, compared by contract and plan ID. Your own letter is the final word. <strong>Note added December 26, 2026:</strong> CMS's 2027 plan crosswalk lists HealthSpring Preferred H0354-001 as a consolidated renewal into H0354-028, so its members are moved rather than dropped; seven of these plans actually end.</p>
 
 The non-renewal letters are dated October 2, which is the federal 90-day notice. A new **Aetna Medicare Prime** plan does exist for 2027 under a different plan number. A matching name doesn't tell you whether you've been moved into it, and only your letter does. Don't assume either way.
 

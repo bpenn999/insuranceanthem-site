@@ -3,10 +3,10 @@ layout: ../../layouts/BlogLayout.astro
 title: 'Which Medicare Advantage plans are ending in Arizona for 2027?'
 seoTitle: 'Medicare Advantage Plans Ending in Arizona for 2027'
 description: '21 Arizona Medicare Advantage plans from 2026 are not offered for 2027, 8 of them in Maricopa County. Letters are dated October 2. The list and what to do.'
-summary: 'Arizona gained plans overall for 2027 — 148 against 133 — and still, 21 plans sold here in 2026 are not offered anywhere next year, including eight general plans in Maricopa County from Aetna, Wellcare, HealthSpring and eternalHealth. The letters are dated October 2. Here is which plans, what replaced them, why rural counties feel it more, and the three doors a discontinued plan opens.'
+summary: 'Arizona gained plans overall for 2027 — 148 against 133 — and still, 21 plans sold here in 2026 are not offered anywhere next year, including seven general plans in Maricopa County from Aetna, Wellcare and eternalHealth (an eighth, HealthSpring Preferred, is merged into another HealthSpring plan). The letters are dated October 2. Here is which plans, what replaced them, why rural counties feel it more, and the three doors a discontinued plan opens.'
 category: Medicare Advantage
 publishedAt: 2026-10-03
-updatedAt: 2026-12-08
+updatedAt: 2026-12-26
 readMinutes: 11
 image: /blog/medicare-advantage-plans-ending-arizona-2027-photo.jpg
 imageAlt: 'Tall saguaro cactuses stand across the Sonoran desert under a golden sunset sky filled with soft clouds.'
@@ -14,7 +14,7 @@ faqs:
   - q: Are Medicare Advantage plans going away in Arizona in 2027?
     a: Not as a category. CMS's Arizona fact sheet counts 148 Medicare Advantage plans available in 2027 against 133 in 2026, and every Arizonan with Medicare has access to a $0-premium plan. What is true is that specific plans are ending. Comparing the CMS 2026 and 2027 landscape files by plan number, 21 plans sold in Arizona in 2026 do not appear anywhere in the 2027 file, and their members have to choose something else for January 1.
   - q: Which Medicare Advantage plans are ending in Maricopa County for 2027?
-    a: Eight general plans sold in Maricopa County in 2026 are not offered anywhere for 2027, per the CMS landscape files — Aetna Medicare Prime (H4835-001), Aetna Medicare Prime Extra, Aetna Medicare Signature Extra, Aetna Medicare Elite (PPO), Wellcare Giveback, Wellcare Simple Value, HealthSpring Preferred and eternalHealth Grand Give Back. Two Special Needs Plans also end. Eight new general plans arrive, so the county's menu goes from 46 plans to 45.
+    a: Seven general plans sold in Maricopa County in 2026 end for 2027, per the CMS landscape and crosswalk files — Aetna Medicare Prime (H4835-001), Aetna Medicare Prime Extra, Aetna Medicare Signature Extra, Aetna Medicare Elite (PPO), Wellcare Giveback, Wellcare Simple Value and eternalHealth Grand Give Back. An eighth plan number, HealthSpring Preferred H0354-001, disappears too, but CMS's crosswalk merges its members into H0354-028 rather than ending their coverage. Eight new general plans arrive, so the county's menu goes from 46 plans to 45.
   - q: How do I know if my Medicare Advantage plan is being discontinued?
     a: Your plan has to tell you in writing. Federal rules require a non-renewal notice by mail at least 90 days before the plan ends; for a December 31 end the notice is dated October 2, 2026, and UnitedHealthcare and Humana have both said their letters carry that date. It is a separate letter from the Annual Notice of Change, which every plan sends by September 30. If you are not sure, the plan name and number on your ID card can be checked against Medicare.gov's plan finder for 2027.
   - q: What happens if my Medicare Advantage plan is discontinued and I do nothing?
@@ -77,7 +77,7 @@ Living with diabetes or a heart condition? Look at [2027 diabetes C-SNP plans in
     <tr><td>Aetna Medicare Signature Extra</td><td>H3931-129</td><td>HMO</td><td>$0</td><td>$4,900</td><td>3.0</td></tr>
     <tr><td>Wellcare Giveback</td><td>H0351-064</td><td>HMO</td><td>$0</td><td>$7,600</td><td>3.5</td></tr>
     <tr><td>Wellcare Simple Value</td><td>H0351-065</td><td>HMO</td><td>$0</td><td>$3,000</td><td>3.5</td></tr>
-    <tr><td>HealthSpring Preferred</td><td>H0354-001</td><td>HMO</td><td>$0</td><td>$2,750</td><td>3.5</td></tr>
+    <tr><td>HealthSpring Preferred (merged, not ended: see correction below)</td><td>H0354-001</td><td>HMO</td><td>$0</td><td>$2,750</td><td>3.5</td></tr>
     <tr><td>eternalHealth Grand Give Back</td><td>H3551-002</td><td>HMO</td><td>$0</td><td>$4,550</td><td>n/a</td></tr>
   </tbody>
 </table>
@@ -85,7 +85,9 @@ Living with diabetes or a heart condition? Look at [2027 diabetes C-SNP plans in
 
 <p class="table-source">Source: CMS CY2026 and CY2027 landscape files, Maricopa County, MA-PD rows with the SNP indicator set to No, compared by Contract Plan ID on October 3, 2026. Star ratings are the 2026 overall ratings; 2027 ratings are not yet published. Plan names are listed for factual reporting and are not endorsements.</p>
 
-Two Special Needs Plans also leave the county: Wellpoint's CareMore Home Care institutional plan and SCAN Strive, a chronic-condition plan. And a plan can be discontinued in Maricopa County while continuing elsewhere — none of the eight above is that case, but it happens, and the letter will say which.
+**Correction, December 26, 2026:** HealthSpring Preferred H0354-001 is in this table because its plan number is missing from the 2027 landscape file, but CMS's 2027 plan crosswalk, released October 1, lists it as a consolidated renewal into H0354-028, the plan that takes the HealthSpring Preferred name for 2027. Its members are moved automatically rather than dropped, so seven general Maricopa plans actually end. The same applies to two Special Needs Plans named below. [Look up any 2026 plan number](/blog/what-happened-to-my-medicare-advantage-plan-number-2027-arizona/) to see where it went.
+
+Two Special Needs Plan numbers also disappear from the county, Wellpoint's CareMore Home Care institutional plan H1423-008 and SCAN Strive H1822-006, but the crosswalk merges both: CareMore Home Care into H1423-007 under the same name, and Strive into SCAN Balance. And a plan can be discontinued in Maricopa County while continuing elsewhere — none of the plans above is that case, but it happens, and the letter will say which.
 
 A note on what the table does not mean. Aetna is not leaving Arizona: it keeps four general plans in Maricopa County for 2027, including a new Aetna Medicare Prime under a different contract number, H8332-008, with a $3,000 cap. The old Prime, H4835-001, and the new Prime are different plans with the same name, and whether members of one are moved into the other or must enroll is exactly what the October 2 letter is for. Do not assume from the name.
 
