@@ -5,20 +5,18 @@ import HeroFunnel from '../components/HeroFunnel.astro';
 import TrustBar from '../components/TrustBar.astro';
 import SectionHead from '../components/SectionHead.astro';
 import ServicesGrid from '../components/ServicesGrid.astro';
-import ToolsPreview from '../components/ToolsPreview.astro';
 import Testimonials from '../components/Testimonials.astro';
 import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import CheatSheetOffer from '../components/CheatSheetOffer.astro';
-import PostCard from '../components/PostCard.astro';
 import site from '../config/site';
-import { homeFaqs } from '../data/faqs';
+import { homeFaqs as allHomeFaqs } from '../data/faqs';
+const homeFaqs = allHomeFaqs.slice(0, 5);
 import { serviceAreaRows, serviceAreaListText } from '../data/locations';
-import { posts } from '../data/posts';
 
-const title = `Phoenix-Metro Medicare Help | ${site.name}`;
+const title = `Medicare Agent in Anthem & Phoenix | ${site.name}`;
 const description =
-  "Independent Medicare help from a 22-year advisor in Anthem, AZ — Advantage, Supplement & Part D across Scottsdale, Glendale & the Valley. (602) 844-6002.";
+  "Independent Medicare agent in Anthem, AZ, 22+ years. Compare Advantage, Supplement & Part D plans across the Phoenix area. Free call: (602) 844-6002.";
 
 const faqSchema = {
   '@type': 'FAQPage',
@@ -82,17 +80,10 @@ const faqSchema = {
           <a href={site.phone.href} class="btn btn--lg" data-magnetic="0.3" data-cta="hero-call">
             Call {site.phone.display}
           </a>
-          <a href={site.consult.url} class="btn btn--ghost btn--lg" data-magnetic="0.22">
-            Get a free plan review
-          </a>
-          <a href="/medicare-supplement-quote/" class="btn btn--light btn--lg" data-cta="hero-quote">
-            Check my Medigap rate
+          <a href={site.consult.url} class="btn btn--ghost btn--lg" data-magnetic="0.22" data-cta="hero-book">
+            Book a free call
           </a>
         </div>
-
-        <p class="hero__enroll">
-          <a href="/enroll-in-medicare/">New to Medicare? Follow our step-by-step enrollment guide →</a>
-        </p>
 
         <p class="hero__meta">
           <strong>{site.agent.name}</strong> · {site.agent.title} · NPN {site.agent.npn}
@@ -139,12 +130,12 @@ const faqSchema = {
       <SectionHead
         eyebrow="What we do"
         title="Medicare, and everything around it."
-        lede="These four are where most conversations start. Around them sits the rest of what a household actually needs after 65 — dental-vision-hearing, cancer, heart attack and stroke plans, hospital indemnity, short-term home health care and final expense — plus retirement income and Social Security planning for households with $250,000 or more in investable assets."
+        lede="These four are where most conversations start. I also help with dental-vision-hearing, cancer, heart and stroke plans, hospital indemnity, home health care, final expense and retirement income."
       />
       <ServicesGrid />
       <p class="services__foot" data-rise data-armed>
         Not sure which of these you need? That is the normal starting point.
-        <a href="/tools/plan-type-finder/" class="link">Answer six questions</a> and we will narrow it down.
+        <a href="/tools/plan-type-finder/" class="link">Answer six questions</a> and we will narrow it down, or <a href="/tools/" class="link">browse all free tools</a>.
       </p>
     </div>
   </section>
@@ -189,21 +180,6 @@ const faqSchema = {
     </div>
   </section>
 
-  <!-- ── Free tools ───────────────────────────────────────────────────── -->
-  <section class="section" data-caustics="0.42">
-    <div class="wrap">
-      <SectionHead
-        eyebrow="Free tools"
-        title="Want to work some of it out yourself first?"
-        lede="No email gate, no sign-up, nothing saved. Use them, close the tab, and call only if you want to."
-      />
-      <ToolsPreview />
-      <p class="services__foot" data-rise data-armed>
-        <a href="/tools/" class="link">See all free tools</a>
-      </p>
-    </div>
-  </section>
-
   <!-- ── Advisor ──────────────────────────────────────────────────────── -->
   <section class="section band--tint-deep" data-caustics="0.26">
     <div class="wrap advisor">
@@ -227,6 +203,7 @@ const faqSchema = {
           </p>
         </div>
         <div class="advisor__actions" data-rise data-armed style="--rise-delay:320ms">
+          <a href={site.consult.url} class="btn" data-magnetic="0.24" data-cta="advisor-book">Book a free call</a>
           <a href="/about/" class="btn btn--ghost" data-magnetic="0.24">More about Brian</a>
         </div>
       </div>
@@ -276,7 +253,7 @@ const faqSchema = {
         title="What Brian's Clients Say"
         align="center"
       />
-      <Testimonials />
+      <Testimonials variant="slim" />
     </div>
   </section>
 
@@ -326,35 +303,13 @@ const faqSchema = {
         title="What does everybody ask first?"
       />
       <Faq items={homeFaqs} openFirst />
+      <p class="services__foot" data-rise data-armed>
+        <a href="/blog/" class="link">Latest Arizona Medicare news</a>
+      </p>
     </div>
   </section>
 
-  <!-- ── Latest from the blog ────────────────────────────────────────── -->
-  {/* The three newest posts, same cards as /blog/ (Brian, 2026-10-24 — "like
-      MOM"). Gives the daily autoblogger's new posts a link from the home page
-      the day they publish, so Google finds them without waiting on the hub. */}
-  {posts.length > 0 && (
-    <section class="section band--tint" data-caustics="0.3">
-      <div class="wrap">
-        <SectionHead
-          eyebrow="From the blog"
-          title="What's new in Arizona Medicare?"
-        />
-        <ul class="latest">
-          {posts.slice(0, 3).map((p, i) => (
-            <li data-rise data-armed style={`--rise-delay:${i * 90}ms`}>
-              <PostCard post={p} as="h3" />
-            </li>
-          ))}
-        </ul>
-        <p class="services__foot" data-rise data-armed>
-          <a href="/blog/" class="link">See all blog posts</a>
-        </p>
-      </div>
-    </section>
-  )}
-
-  <CtaBand />
+  <CtaBand cta="Book a free call" />
 </BaseLayout>
 
 <style>
@@ -475,9 +430,6 @@ const faqSchema = {
     margin-top: var(--s-7);
   }
 
-  .hero__enroll { margin-top: var(--s-4); font-size: var(--t-base); }
-  .hero__enroll a { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-color: rgba(255,255,255,.45); text-underline-offset: 4px; }
-  .hero__enroll a:hover { text-decoration-color: #fff; }
   .hero__meta {
     margin-top: var(--s-6);
     padding-top: var(--s-5);
@@ -631,15 +583,6 @@ const faqSchema = {
   }
 
   /* ── shared ───────────────────────────────────────────────────────── */
-  /* ── latest posts ─────────────────────────────────────────────── */
-  .latest {
-    list-style: none;
-    padding: 0;
-    display: grid;
-    gap: var(--s-4);
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
-  }
-  .latest > li { display: flex; }
 
   .services__foot {
     margin-top: var(--s-6);
