@@ -23,6 +23,7 @@ const intakeCfg = site.intake;
 interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string }
 const { variant = "end", intake = false, id = `cso-${variant}`, place } = Astro.props;
 const brand = "602 Medicare";
+import GuideVideo from "./GuideVideo.astro";
 const pdf = "/guides/602medicare-2027-medicare-guide.pdf";
 const phone = site.phone.display;
 const phoneHref = site.phone.href;
@@ -30,20 +31,20 @@ const phoneHref = site.phone.href;
 <section class={`cso cso--${variant}`} data-cso data-site={brand} data-pdf={pdf} data-place={place} id={id} aria-label="Free guide: Your 2027 Medicare Guide: What to Know Before You Turn 65">
   <div class="cso__card">
     <div class="cso__ask" data-cso-ask>
-      <picture class="cso__coverwrap">
-        <source srcset="/guides/602-2027-medicare-guide-cover.webp" type="image/webp" />
-        <img class="cso__cover" src="/guides/602-2027-medicare-guide-cover.jpg" alt="Cover of Your 2027 Medicare Guide: What to Know Before You Turn 65, from 602 Medicare" width="480" height="619" loading="lazy" decoding="async" />
-      </picture>
+      <div class="gx__vid"><GuideVideo name="medicare" label="Look inside the free 2027 Medicare guide" /></div>
       <div class="cso__body">
-        <p class="cso__eyebrow"><span>Free</span> Your 2027 Medicare Guide · 10-page PDF</p>
+        <p class="cso__eyebrow"><span>Free</span> 2027 Medicare Guide · 20 illustrated pages</p>
         <h2 class="cso__h">Turning 65? Don't sign up for Medicare <em>until you read this.</em></h2>
-        <p class="cso__sub">Medicare gives you one 7-month window to enroll. If you miss it, a late penalty can be added to your premium for as long as you have Medicare. This free guide walks you through every deadline, every choice and every costly mistake, in plain English.</p>
-        <ul class="cso__list">
-          <li>The 3 deadlines that matter most when you turn 65</li>
-          <li>The one-time window to get a Medicare Supplement with no health questions, and what happens if you miss it</li>
-          <li>Advantage vs. Supplement, side by side</li>
-          {variant === "end" && <li>The 7 mistakes that cost new enrollees the most money</li>}
-          {variant === "end" && <li>Every 2027 cost and number on one page</li>}
+        <p class="gx__proof">Written by <b>Brian Penner</b>, licensed Medicare agent for 22 years, Anthem, AZ</p>
+        <p class="cso__sub">One missed deadline can add a penalty to your premium for as long as you have Medicare. This guide shows every date, every choice and the mistakes that cost people the most, in plain English with pictures.</p>
+        <p class="gx__inside">What's inside</p>
+        <ul class="gx__toc">
+          <li><b>P. 9</b><span>Your 7-month sign-up window</span></li>
+          <li><b>P. 11</b><span>The Part B penalty that never goes away</span></li>
+          <li><b>P. 8</b><span>Advantage vs. Supplement, side by side</span></li>
+          <li><b>P. 16</b><span>What Medicare won't pay for</span></li>
+          <li><b>P. 18</b><span>Six costly mistakes</span></li>
+          <li><b>P. 19</b><span>Your turning-65 checklist</span></li>
         </ul>
         <form class="cso__form" data-cso-form novalidate>
           <div class="cso__row">
@@ -92,8 +93,8 @@ const phoneHref = site.phone.href;
     background:radial-gradient(120% 90% at 100% 0%,rgba(209,10,15,.22) 0%,rgba(209,10,15,0) 55%),linear-gradient(160deg,#0a2470 0%,#011459 55%,#000c3a 100%);
     box-shadow:0 18px 40px rgba(1,20,89,.28)}
   .cso__card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#D10A0F,#ff3b3f 60%,#D10A0F)}
-  .cso__ask{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start}
-  .cso--inline .cso__ask{grid-template-columns:170px 1fr}
+  .cso__ask{display:block}
+  
   /* 12/8 Brian: navy cover blended into the navy card, so it sits on a light spotlight tile */
   .cso__coverwrap{display:block;margin-top:.3rem;padding:20px 18px 24px;border-radius:14px;background:radial-gradient(120% 90% at 50% 35%,#ffffff 0%,#eef3fc 55%,#d3ddf3 100%);box-shadow:0 0 0 1px rgba(255,255,255,.6),0 14px 34px rgba(0,0,0,.4)}
   .cso__cover{display:block;width:100%;height:auto;border-radius:6px;border:3px solid #fff;transform:rotate(-3deg);box-shadow:0 16px 26px rgba(1,20,89,.38),0 3px 6px rgba(1,20,89,.25)}
@@ -136,6 +137,15 @@ const phoneHref = site.phone.href;
     .cso__body{text-align:left}
     .cso__row,.cso__acts{grid-template-columns:1fr}
   }
+
+  .gx__vid{margin:-1.6rem -1.7rem 1.2rem;overflow:hidden}
+  .gx__proof{margin:.1rem 0 .8rem;font-size:.92rem;color:#c9d3f2}
+  .gx__proof b{color:#fff}
+  .gx__inside{margin:0 0 .5rem;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ff8a8d}
+  .gx__toc{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1rem}
+  .gx__toc li{display:flex;gap:.6rem;align-items:baseline;font-size:1rem;line-height:1.35;font-weight:600}
+  .gx__toc b{flex:none;font-size:.7rem;letter-spacing:.06em;background:#D10A0F;color:#fff;border-radius:999px;padding:.18rem .55rem}
+  @media (max-width:720px){ .gx__vid{margin:-1.4rem -1.1rem 1rem} .gx__toc{grid-template-columns:1fr} }
 </style>
 
 <script is:inline>

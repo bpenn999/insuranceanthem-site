@@ -10,6 +10,7 @@ const intakeCfg = site.intake;
 interface Props { variant?: "inline" | "end"; intake?: boolean; id?: string; place?: string; city?: string }
 const { variant = "end", intake = false, id = `mgo-${variant}`, place } = Astro.props;
 const brand = "602 Medicare";
+import GuideVideo from "./GuideVideo.astro";
 const pdf = "/guides/602medicare-medigap-guide.pdf";
 const city = Astro.props.city || "";
 const phone = site.phone.display;
@@ -18,23 +19,19 @@ const phoneHref = site.phone.href;
 <section class={`cso mgo cso--${variant}`} data-mgo data-site={brand} data-pdf={pdf} data-place={place} id={id} aria-label="Free Medigap guide">
   <div class="cso__card">
     <div class="cso__ask" data-cso-ask>
-      <div class="mgo__vis" aria-hidden="true">
-        <div class="mgo__stack">
-          <img class="mgo__peek mgo__peek--a" src="/guides/medigap-guide-p3.webp" alt="Medigap guide sample page" width="360" height="466" loading="lazy" decoding="async" />
-          <img class="mgo__peek mgo__peek--b" src="/guides/medigap-guide-p4.webp" alt="Medigap guide sample page" width="360" height="466" loading="lazy" decoding="async" />
-          <div class="mgo__book"><img src="/guides/medigap-guide-cover.webp" alt="Medigap guide cover" width="560" height="725" loading="lazy" decoding="async" /></div>
-        </div>
-        <p class="mgo__badge">FREE · 8 pages · 2027</p>
-      </div>
+      <div class="gx__vid"><GuideVideo name="medigap" label="Look inside the free Medigap guide" /></div>
       <div class="cso__body">
-        <p class="cso__eyebrow">Free guide from Brian Penner · 2027 edition</p>
-        <h2 class="cso__h">{city ? `The ${city} Medigap Secret Hack` : "The Medigap Secret Hack"}</h2>
+        <p class="cso__eyebrow">Free Medigap Guide · 11 illustrated pages · 2027</p>
+        <h2 class="cso__h">Got a Medigap rate increase letter? Don't pay it until you read this.</h2>
+        <p class="gx__proof">Written by <b>Brian Penner</b>, licensed Medicare agent for 22 years, Anthem, AZ</p>
         <p class="mgo__sub">Same plan. Same benefits. Why pay more? How to keep your Medicare Supplement affordable for the next 20 years.</p>
-        <ul class="cso__list mgo__list">
-          <li>Why your premium keeps climbing, and the one choice that decides it</li>
-          <li>Plan G vs. Plan N vs. High-Deductible G, in plain English</li>
-          <li>The High-Deductible G + critical illness pairing that can lower what you pay</li>
-          <li>5 moves that keep your supplement affordable year after year</li>
+        <p class="gx__inside">What's inside</p>
+        <ul class="gx__toc">
+          <li><b>P. 6</b><span>Why your rate keeps climbing</span></li>
+          <li><b>P. 7</b><span>The trap nobody warns you about</span></li>
+          <li><b>P. 8</b><span>Got a rate letter? Do this first</span></li>
+          <li><b>P. 3</b><span>Plan G, N or High-Deductible G?</span></li>
+          <li><b>P. 9</b><span>The pairing that can cut your cost</span></li>
         </ul>
         <form class="cso__form" data-cso-form novalidate>
           <div class="cso__row">
@@ -76,7 +73,7 @@ const phoneHref = site.phone.href;
     background:radial-gradient(120% 90% at 100% 0%,rgba(209,10,15,.22) 0%,rgba(209,10,15,0) 55%),linear-gradient(160deg,#0a2470 0%,#011459 55%,#000c3a 100%);
     box-shadow:0 18px 40px rgba(1,20,89,.28)}
   .cso__card::before{content:"";position:absolute;left:0;right:0;top:0;height:5px;background:linear-gradient(90deg,#D10A0F,#ff3b3f 60%,#D10A0F)}
-  .cso__ask{display:grid;grid-template-columns:200px 1fr;gap:1.6rem;align-items:start}
+  .cso__ask{display:block}
   .cso--inline .cso__ask{grid-template-columns:170px 1fr}
   .cso__coverwrap{display:block;margin-top:.6rem}
   .cso__cover{display:block;width:100%;height:auto;border-radius:6px;transform:rotate(-3deg);box-shadow:0 2px 0 rgba(255,255,255,.25),0 22px 38px rgba(0,0,0,.45)}
@@ -148,7 +145,16 @@ const phoneHref = site.phone.href;
     .mgo .cso__ask,.mgo.cso--inline .cso__ask{grid-template-columns:1fr;gap:.6rem}
     .mgo__stack{width:180px}
     .mgo .cso__h,.mgo__sub,.mgo .cso__eyebrow{text-align:center}
-  }</style>
+  }
+  .gx__vid{margin:-1.6rem -1.7rem 1.2rem;overflow:hidden}
+  .gx__proof{margin:.1rem 0 .8rem;font-size:.92rem;color:#c9d3f2}
+  .gx__proof b{color:#fff}
+  .gx__inside{margin:0 0 .5rem;font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#ff8a8d}
+  .gx__toc{list-style:none;margin:0 0 1.1rem;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:.5rem 1rem}
+  .gx__toc li{display:flex;gap:.6rem;align-items:baseline;font-size:1rem;line-height:1.35;font-weight:600}
+  .gx__toc b{flex:none;font-size:.7rem;letter-spacing:.06em;background:#D10A0F;color:#fff;border-radius:999px;padding:.18rem .55rem}
+  @media (max-width:720px){ .gx__vid{margin:-1.4rem -1.1rem 1rem} .gx__toc{grid-template-columns:1fr} }
+</style>
 
 <script is:inline>
 (function () {

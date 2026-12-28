@@ -1,0 +1,33 @@
+---
+/**
+ * GuideVideo — "look inside" loop of the free guide (12/28, same as Medicare On Main's 12/24 v2):
+ * readable close-ups of real guide pages. Wide (16:9) for desktop, tall (3:4) for phones; CSS
+ * shows one, and only the visible one loads (no src until it nears the viewport; preload="none").
+ * Reduced-motion users get the poster only. Built by ~/Claude/Projects/illustrated-guides/video/flip2.py.
+ */
+interface Props { name: 'medicare' | 'medigap'; label: string }
+const { name, label } = Astro.props;
+const g = (s: string) => `/guides/look-602-${name}-${s}`;
+---
+<div class="gvid">
+  <video class="gvid__v gvid__v--wide" data-gvid={g('wide.mp4')} poster={g('wide-poster.webp')} muted loop playsinline preload="none" width="1280" height="720" aria-label={label}></video>
+  <video class="gvid__v gvid__v--tall" data-gvid={g('tall.mp4')} poster={g('tall-poster.webp')} muted loop playsinline preload="none" width="720" height="960" aria-label={label}></video>
+</div>
+<style>
+  .gvid{background:#0b1f45}
+  .gvid__v{display:block;width:100%;height:auto}
+  .gvid__v--wide{aspect-ratio:16/9}
+  .gvid__v--tall{aspect-ratio:3/4;display:none}
+  @media (max-width:720px){ .gvid__v--wide{display:none} .gvid__v--tall{display:block} }
+</style>
+<script is:inline>
+(function(){ if (window.__gvid) return; window.__gvid = 1;
+  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function go(){ if (rm || !('IntersectionObserver' in window)) return;
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+      if (e.isIntersecting) { if (!v.src) v.src = v.dataset.gvid; var p = v.play(); if (p && p.catch) p.catch(function(){}); }
+      else if (v.src) v.pause(); }); }, { rootMargin: '300px 0px' });
+    document.querySelectorAll('video[data-gvid]').forEach(function(v){ io.observe(v); }); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+</script>
