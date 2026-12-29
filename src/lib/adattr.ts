@@ -73,7 +73,8 @@ export function readAdAttr(cookieHeader: string | null | undefined, fields: Reco
   return a;
 }
 
-export const hasAdTrail = (a: AdAttr) => !!(a.fbclid || a.fbc || a.utm_source || a.ad_id || a.campaign_id);
+export const hasAdTrail = (a: AdAttr) =>
+  !!(a.fbclid || a.fbc || a.utm_source || a.utm_medium || a.utm_campaign || a.utm_content || a.ad_id || a.adset_id || a.campaign_id);
 
 /** "ATTR: src=facebook/paid | camp=… | content=… | ad=… adset=… cid=… | fbclid=IwAR1a2b…(fbc) | fbp" */
 export function adAttrNote(a: AdAttr): string {
@@ -124,11 +125,17 @@ export function xContactIdFrom(body: unknown): string {
   return typeof v === 'string' && /^[A-Za-z0-9_-]{8,64}$/.test(v) ? v : '';
 }
 
+/** Test submissions (fake 555-01xx phones, @example.* emails, "test" in the name) stay out of every count. */
+export function looksLikeTest(l: { email?: string; phone?: string; name?: string }): boolean {
+  const d = String(l.phone || '').replace(/\D/g, '').slice(-10);
+  return /@example\./i.test(l.email || '') || /^\d{3}55501\d{2}$/.test(d) || /^0{10}$/.test(d) || /\b(test|smoke)\b/i.test(l.name || '');
+}
+
 export interface AttrEnv { ATTR_URL?: string; ATTR_KEY?: string }
 
 /** Report one lead to the ledger. Never throws; unset secrets = off. */
 export async function reportAdLead(env: AttrEnv, lead: {
-  site: string; form?: string; email?: string; phone?: string; attr: AdAttr; x_contact_id?: string; test?: boolean;
+  site: string; form?: string; email?: string; phone?: string; name?: string; attr: AdAttr; x_contact_id?: string; test?: boolean;
 }): Promise<boolean> {
   if (!env?.ATTR_URL || !env?.ATTR_KEY) return false;
   try {
@@ -137,7 +144,7 @@ export async function reportAdLead(env: AttrEnv, lead: {
     const r = await fetch(env.ATTR_URL, {
       method: 'POST',
       headers: { 'content-type': 'application/json', 'x-attr-key': env.ATTR_KEY },
-      body: JSON.stringify({ site: lead.site, form: lead.form, em_hash, ph_hash, x_contact_id: lead.x_contact_id || undefined, test: lead.test, ...lead.attr }),
+      body: JSON.stringify({ site: lead.site, form: lead.form, em_hash, ph_hash, x_contact_id: lead.x_contact_id || undefined, test: lead.test || looksLikeTest(lead), ...lead.attr }),
       signal: AbortSignal.timeout(5000),
     });
     return r.ok;
