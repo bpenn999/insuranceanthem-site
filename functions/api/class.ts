@@ -11,8 +11,9 @@
  * TRACK_URL/TRACK_KEY as for /api/lead. Spec: ~/Claude/Projects/medigap-webinar/CONTRACT.md
  */
 import { isBot, readAttribution, reportConversion, attributionNote, type TrackEnv } from '../../src/lib/attribution.ts';
+import { adAttrNote, readAdAttr, reportAdLead, type AttrEnv } from '../../src/lib/adattr.ts';
 
-interface Env extends TrackEnv { CLASS_KEY?: string; CLASS_ENGINE_URL?: string }
+interface Env extends TrackEnv, AttrEnv { CLASS_KEY?: string; CLASS_ENGINE_URL?: string }
 interface Context { request: Request; env: Env; waitUntil?: (p: Promise<unknown>) => void }
 
 const BRAND = '602';
@@ -75,7 +76,8 @@ export const onRequest = async (context: Context): Promise<Response> => {
     if (ua && isBot(ua)) return json(403, { error: 'bot' });
     if (b.website) return json(200, { ok: true }); // honeypot
     const attr = readAttribution(request.headers.get('cookie'));
-    const src = [s(b.src, 120), ...attributionNote(attr)].filter(Boolean).join(' · ');
+    const ad = readAdAttr(request.headers.get('cookie'), {});
+    const src = [s(b.src, 120), ...attributionNote(attr), adAttrNote(ad)].filter(Boolean).join(' · ');
     const r = await fetch(`${base}/register`, {
       method: 'POST', headers: hdr,
       body: JSON.stringify({
@@ -91,6 +93,8 @@ export const onRequest = async (context: Context): Promise<Response> => {
         contact: { first: s(b.first, 60), last: s(b.last, 60), phone: s(b.phone, 30), email: s(b.email, 120) },
       });
       if (context.waitUntil) context.waitUntil(job); else await job;
+      const led = reportAdLead(env, { site: SITE, form: 'Medicare 101 Class', email: s(b.email, 120), phone: s(b.phone, 30), attr: ad });
+      if (context.waitUntil) context.waitUntil(led); else await led;
     }
     // Hand back only what the confirmation screen needs.
     return json(r.status, body?.ok ? { ok: true, id: body.id, label: body.label, watch_url: body.watch_url } : body);

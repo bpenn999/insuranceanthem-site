@@ -27,7 +27,7 @@
     el.hidden = false; document.documentElement.classList.add('ck-open');
     function pick(x) { try { localStorage.setItem(KEY, x); } catch (e) {} el.hidden = true; document.documentElement.classList.remove('ck-open'); }
     el.querySelector('[data-ck-yes]').addEventListener('click', function () { pick('accept'); });
-    el.querySelector('[data-ck-no]').addEventListener('click', function () { pick('decline'); });
+    el.querySelector('[data-ck-no]').addEventListener('click', function () { pick('decline'); document.cookie = 'adattr_v1=; Path=/; Max-Age=0'; });
   })();
 </script>
 

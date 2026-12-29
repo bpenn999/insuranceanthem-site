@@ -27,8 +27,11 @@ import {
   attributionNote, isBot, readAttribution, reportConversion, type TrackEnv,
 } from '../../src/lib/attribution.ts';
 import { leadProfile } from '../../src/lib/lead-profile.ts';
+import {
+  adAttrNote, readAdAttr, reportAdLead, xContactIdFrom, xCustomFields, type AttrEnv,
+} from '../../src/lib/adattr.ts';
 
-interface Env extends TrackEnv {
+interface Env extends TrackEnv, AttrEnv {
   /** GoGuruX inbound webhook. Secret — set in the Pages dashboard, never here. */
   GOGURUX_WEBHOOK_URL?: string;
   /** Seminar RSVPs (source "602 Medicare 101 Seminar") go to their own GoGuruX
@@ -235,6 +238,10 @@ export const onRequest = async (context: Context): Promise<Response> => {
   // source on the contact itself, and reported to the lead scoreboard once the
   // CRM has accepted the lead.
   const attr = readAttribution(request.headers.get('cookie'));
+  // Ad trail (Hyros-lite, 2026-12-29): fbclid/fbc/fbp, utm_*, Meta ad ids.
+  // src/lib/adattr.ts. Goes on the X note as one ATTR: line, into X custom
+  // fields, and (after X says yes) into the ad-attribution ledger.
+  const ad = readAdAttr(request.headers.get('cookie'), fields);
 
   const named = splitName(clean(fields.name));
   const first = clean(fields.first || fields.first_name) || named.first;
@@ -249,8 +256,10 @@ export const onRequest = async (context: Context): Promise<Response> => {
       zip: clean(fields.zip),
     },
     source: clean(fields.source) || DEFAULT_SOURCE,
-    notes: buildNotes(fields, attributionNote(attr)),
+    notes: buildNotes(fields, [...attributionNote(attr), adAttrNote(ad)]),
   };
+  const adFields = xCustomFields(ad);
+  if (Object.keys(adFields).length) (payload.contact as Record<string, unknown>).custom_fields = adFields;
   // City/state/county from the ZIP + gender, tobacco, coverage → X contact fields (2026-12-05).
   Object.assign(payload.contact, await leadProfile(fields));
 
@@ -309,6 +318,11 @@ export const onRequest = async (context: Context): Promise<Response> => {
     //  nothing at all until TRACK_URL and TRACK_KEY are set.
     const ua = request.headers.get('user-agent');
     if (!/review/i.test(payload.source) && !(ua && isBot(ua))) {
+      const upBody = await upstream.json().catch(() => null);
+      const ledger = reportAdLead(env, {
+        site: DEFAULT_SOURCE, form: payload.source, email, phone, attr: ad, x_contact_id: xContactIdFrom(upBody),
+      });
+      if (context.waitUntil) context.waitUntil(ledger); else await ledger;
       const job = reportConversion(env, {
         site: DEFAULT_SOURCE,
         type: 'lead',

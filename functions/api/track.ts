@@ -24,10 +24,11 @@
 import {
   isBot, readAttribution, reportConversion, type Conversion, type TrackEnv,
 } from '../../src/lib/attribution.ts';
+import { readAdAttr, reportAdLead, type AttrEnv } from '../../src/lib/adattr.ts';
 
 interface Context {
   request: Request;
-  env: TrackEnv;
+  env: TrackEnv & AttrEnv;
   waitUntil?: (p: Promise<unknown>) => void;
 }
 
@@ -73,6 +74,15 @@ export const onRequest = async (context: Context): Promise<Response> => {
 
   const job = reportConversion(env ?? {}, event);
   if (context.waitUntil) context.waitUntil(job); else await job;
+  // Bookings go browser → X, so this beacon is the only place the ad trail of a
+  // booking can reach the ad-attribution ledger (hashed phone/email only).
+  if (type === 'booking' && event.contact) {
+    const led = reportAdLead(env ?? {}, {
+      site: SITE, form: `booking${event.form ? ': ' + event.form : ''}`, email: event.contact.email, phone: event.contact.phone,
+      attr: readAdAttr(request.headers.get('cookie'), {}), x_contact_id: text(b.contact?.id || b.contact_id, 64),
+    });
+    if (context.waitUntil) context.waitUntil(led); else await led;
+  }
   return done();
 };
 

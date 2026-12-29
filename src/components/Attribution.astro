@@ -14,7 +14,14 @@
 // ⚠️ SESSION COOKIE ONLY — no Max-Age. /privacy/ tells visitors this cookie is
 // cleared when the browser closes. Do not lengthen it without a consent
 // mechanism and a matching edit to that page.
+//
+// adattr_v1 (2026-12-29, Hyros-lite): the ad trail (fbclid/utm_*/ad ids), also
+// session-only, skipped + cleared when the visitor chose "No thanks"
+// (ia_ads_consent=decline). Read by /api/lead — see src/lib/adattr.ts.
+import { adAttrSnippet } from '../lib/adattr';
+const AD_ATTR = adAttrSnippet("(function(){try{return localStorage.getItem('ia_ads_consent')==='decline'}catch(e){return false}})()");
 ---
+<script is:inline set:html={AD_ATTR} />
 <script>
   import {
     classify, encodeCookie, readAttribution, shouldReplace,
