@@ -431,7 +431,9 @@ for (const f of htmls) {
 
     // Compliance block
     if (!footer.includes('Licensed in 13 states')) note(`FOOTER: no licensing line on ${r}`);
-    if (!/&copy; 2026|© 2026/.test(footer)) note(`FOOTER: no 2026 copyright on ${r}`);
+    // Footer.astro renders the build year, so require the current year, not a literal.
+    const copyYear = new Date().getFullYear();
+    if (!new RegExp(`(?:&copy;|©) ${copyYear}`).test(footer)) note(`FOOTER: no ${copyYear} copyright on ${r}`);
   }
 
   // ── the TPMO disclaimer: exactly once per page, in the footer ──────────────

@@ -1326,7 +1326,7 @@ for (const path of ['/', '/medicare-advantage/', '/tools/cost-of-care/',
       ctaHref: el.querySelector('a.btn')?.getAttribute('href') || '',
       ctaLabel: el.querySelector('a.btn')?.textContent.trim() || '',
       license: t.includes('Licensed in 13 states'),
-      copyright: /© 2026 602 Medicare/i.test(raw),
+      copyright: t.includes('© ' + new Date().getFullYear() + ' 602 Medicare'),
       tpmoInFooter: count(raw, TPMO),
       tpmoInPage: count(body, TPMO),
       nonAffInPage: count(body, NONAFF),
@@ -1348,7 +1348,7 @@ for (const path of ['/', '/medicare-advantage/', '/tools/cost-of-care/',
   ok('booking CTA', f.ctaHref === site.consult.url && /1-hour/.test(f.ctaLabel),
     `${f.ctaLabel} → ${f.ctaHref}`);
   ok('licensing line', f.license);
-  ok('2026 copyright', f.copyright);
+  ok('current-year copyright', f.copyright);
   ok('TPMO exactly once, in the footer', f.tpmoInPage === 1 && f.tpmoInFooter === 1,
      `page ${f.tpmoInPage}, footer ${f.tpmoInFooter}`);
   ok('non-affiliation exactly once', f.nonAffInPage === 1, String(f.nonAffInPage));
