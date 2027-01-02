@@ -613,11 +613,17 @@ export const locations: Location[] = [
         q: 'Will you meet me in Surprise, or is it all by phone?',
         a: 'Most Surprise reviews are done by phone or video, because the office is in Anthem, about 35 miles away by way of Loop 303. In-person meetings are available by arrangement. Either way the review covers the same things: your doctors, your prescriptions, your pharmacy, and whether an employer plan or a part-year schedule changes what fits.',
       },
+      {
+        q: 'Is there a Medicare office in Surprise?',
+        a: 'No. Medicare doesn\'t run walk-in offices, in Surprise or anywhere else. Who you call depends on what you need. To sign up for Part A or Part B, go to Social Security: apply online at ssa.gov or call 1-800-772-1213. If you\'d rather go in person, enter your ZIP code in Social Security\'s office locator (linked under Sources), and call before you drive over. For a question about a claim or your Medicare card, call Medicare at 1-800-633-4227, day or night except some federal holidays. For help choosing a Supplement, Advantage or drug plan, that\'s what I do. I\'m a licensed agent, not a government office, and my help is free. Call 602-844-6002 and we can go over it by phone or video.',
+      },
     ],
     sources: [
       { label: 'Census QuickFacts: Surprise city, Arizona', url: 'https://www.census.gov/quickfacts/fact/table/surprisecityarizona/PST045224' },
       { label: 'Working past 65: delaying Part B with job-based coverage', url: 'https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/working-past-65' },
       { label: 'Special Enrollment Periods, including after job-based coverage ends', url: 'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods' },
+      { label: 'Social Security: find your local office by ZIP code', url: 'https://www.ssa.gov/locator/' },
+      { label: 'Medicare.gov: who to call for what', url: 'https://www.medicare.gov/talk-to-someone' },
       { label: 'Emergency department services', url: 'https://www.medicare.gov/coverage/emergency-department-services' },
       { label: 'VA health care and Medicare or other insurance', url: 'https://www.va.gov/resources/va-health-care-and-other-insurance/' },
     ],
@@ -633,7 +639,7 @@ export const locations: Location[] = [
       { slug: 'peoria-az', note: 'Peoria to the east, including Vistancia and the north Peoria corridor.' },
       { slug: 'glendale-az', note: 'Glendale, for TRICARE For Life and the Luke Air Force Base retirees.' },
     ],
-    reviewed: '2026-12-06',
+    reviewed: '2027-01-02',
     proximity:
       'About 35 miles by road from the Anthem office, most of it on Loop 303, so Surprise reviews are usually by phone or video. In person by arrangement.',
   },
