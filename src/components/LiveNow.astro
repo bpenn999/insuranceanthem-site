@@ -1,0 +1,60 @@
+---
+/**
+ * LiveNow — "Brian is available now" card (2027-01-02, Brian: on every page that makes sense, only
+ * when he is live and not on a call, without slowing pages down).
+ *
+ * Costs the page nothing until it has finished loading: then one tiny request to the mom-walkin
+ * Worker (~/Claude/Projects/walkin). Not live → nothing is added. Live → a card (phone: a slim bar)
+ * links to that Worker's /talk page, where the video call happens. Re-checked every 30 s, so it
+ * goes away when he takes a call or goes Away. Styles and photo load only when it shows.
+ * Not on paid landing pages (BaseLayout `landing`) or rate-check pages: those keep the survey first.
+ */
+---
+<script is:inline>
+(function () {
+  var H = 'https://live.602medicare.com', p = location.pathname, el;
+  if (/^\/(rate-check|medigap-rate-|medigap-strategy|medicare-supplement-quote|privacy|terms|accessibility|license-verification|leave-a-review|webinar-registered|medicare-101-class|retirement-intake|404)/.test(p)) return;
+  var S = { get: function () { try { return sessionStorage.getItem('live-min'); } catch (e) {} }, set: function () { try { sessionStorage.setItem('live-min', '1'); } catch (e) {} } };
+  function css() {
+    var s = document.createElement('style');
+    s.textContent = '.ln{position:fixed;z-index:77;left:1.1rem;bottom:5.4rem;width:310px;background:#fff;color:#111827;border:1px solid #d9dee5;border-radius:18px;box-shadow:0 24px 60px -18px rgba(10,25,50,.5);padding:.8rem;text-align:left;font-size:1rem;line-height:1.35}'
+      + '.ln img{float:left;width:68px;height:68px;margin:0 .75rem .6rem 0;object-fit:cover;object-position:50% 30%;border-radius:50%;background:#d1d5db}.ln b{display:block;overflow:hidden;font-size:1.05rem;line-height:1.25;margin:.2rem 0 .7rem;color:#111827}'
+      + '.ln-on{display:block;margin:.1rem 1.6rem 0 0;color:#15803d;font-weight:700;font-size:.95rem}.ln-on i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e;margin-right:.4rem}'
+      + '.ln a{display:block;clear:both;text-align:center;background:#011459;color:#fff!important;text-decoration:none!important;border-radius:12px;padding:.75rem .6rem;font-weight:800;font-size:1.08rem}.ln a small{display:block;font-weight:500;font-size:.88rem;color:#fff}'
+      + '.ln button{position:absolute;top:.2rem;right:.2rem;width:44px;height:44px;border:0;background:none;cursor:pointer;padding:0}.ln button span{display:block;width:30px;height:30px;line-height:28px;margin:7px;border-radius:50%;background:#e5e7eb;color:#111827;font-size:20px;text-align:center}'
+      + '.ln a:focus-visible,.ln button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}.ln-min{width:auto;padding:0;border-radius:999px}.ln-min>*:not(a){display:none}.ln-min a{border-radius:999px;padding:.8rem 1.1rem}.ln-min a small{display:none}'
+      + '@media(max-width:999px){.ln{display:flex;align-items:center;gap:.6rem;left:.6rem;right:.6rem;width:auto;padding:.5rem;border-radius:14px;text-align:left}.ln img{float:none;margin:0;width:46px;height:46px;flex:none}.ln b,.ln a small{display:none}.ln-on{flex:1;margin:0;line-height:1.2}.ln a{padding:.75rem .9rem;font-size:1rem;white-space:nowrap}.ln button{position:static;flex:none;width:40px}.ln button span{margin:7px 5px}.ln-min{display:none}}'
+      + '@media print{.ln{display:none}}';
+    document.head.appendChild(s);
+  }
+  // Sit just above whatever already holds the bottom edge (call bar, cookie card, bubbles).
+  function place() {
+    if (!el) return;
+    var b = 0, me = el.getBoundingClientRect();
+    document.querySelectorAll('.callbar,.consent,.ck,.help-btn,.a11y-btn,.ax-btn').forEach(function (x) {
+      var r = x.getBoundingClientRect(); if (r.height && r.top > innerHeight / 2 && r.left < me.right && r.right > me.left) b = Math.max(b, innerHeight - r.top);
+    });
+    el.style.bottom = (b + 8) + 'px';
+  }
+  function show() {
+    if (el) { place(); return; }
+    css();
+    el = document.createElement('aside'); el.className = 'ln' + (S.get() ? ' ln-min' : ''); el.setAttribute('aria-label', 'Talk with Brian now');
+    el.innerHTML = '<img src="/img/brian-live.webp" alt="" width="640" height="480"><span class="ln-on"><i></i>Brian is live now</span><b>Medicare question? Let\u2019s talk.</b><a rel="nofollow"><span>Talk to Brian Now</span><small>Free live video \u00b7 your camera stays off</small></a><button type="button" aria-label="Close"><span>\u00d7</span></button>';
+    el.querySelector('a').href = H + '/talk?from=' + encodeURIComponent(p);
+    el.querySelector('button').onclick = function () { S.set(); el.classList.add('ln-min'); };
+    document.body.appendChild(el); place();
+  }
+  function hide() { if (el) { el.remove(); el = null; } }
+  function check() {
+    if (document.hidden) return;
+    fetch(H + '/status', { credentials: 'omit' }).then(function (r) { return r.json(); }).then(function (s) { s.sites ? show() : hide(); }).catch(hide);
+  }
+  function start() {
+    setTimeout(check, 1500); setInterval(check, 30000);
+    document.addEventListener('visibilitychange', check);
+    addEventListener('resize', place); setInterval(place, 1000); // the cookie card can arrive or leave later
+  }
+  if (document.readyState === 'complete') start(); else addEventListener('load', start);
+})();
+</script>
